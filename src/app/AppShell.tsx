@@ -50,7 +50,7 @@ function TopBar({ pathname }: { pathname: string }) {
   const d = useDerived()
   return (
     <header className="border-b border-white/10 pt-safe text-frame-ink">
-      <div className="mx-auto flex h-16 w-full max-w-[1680px] items-center gap-3 px-4 sm:h-[4.75rem] sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-16 w-full max-w-[1180px] items-center gap-3 px-4 sm:h-[4.75rem] sm:px-8 lg:px-10">
         <NavLink to="/" className="flex shrink-0 items-center gap-2.5 rounded-[14px]" aria-label="Kundalik Ingliz — bosh sahifa">
           <img src="/favicon.svg" alt="" width={40} height={40} className="rounded-[12px] ring-2 ring-white/15" />
           <span className="hidden font-display text-lg font-extrabold leading-none lg:inline">Kundalik Ingliz</span>

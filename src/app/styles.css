@@ -5,20 +5,20 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /* ---------- Dizayn tokenlari ----------
- * 1-rang — to'q yashil: fon hamma joyda bir xil (#0C3A22), kartalar biroz ochroq yashil.
+ * 1-rang — to'q yashil: fon hamma joyda bir xil (#0C3A22), kartalar undan chuqurroq qarag'ay yashili (#0A301D) — ingichka och chegara bilan ajraladi.
  * 2-rang — oq: matn va faol tanlovlar. 3-rang — mandarin: asosiy tugmalar, aksent va faol menyu.
  */
 :root {
   color-scheme: dark;
   --bg: #0c3a22;
   --bg-deep: #082c19;
-  --surface: #155232;
-  --surface-2: rgb(255 255 255 / 0.08);
+  --surface: #0a301d;
+  --surface-2: rgb(255 255 255 / 0.07);
   --surface-3: rgb(255 255 255 / 0.16);
   --ink: #ffffff;
   --ink-2: rgb(255 255 255 / 0.88);
-  --ink-3: rgb(255 255 255 / 0.72);
-  --line: rgb(255 255 255 / 0.13);
+  --ink-3: rgb(255 255 255 / 0.8);
+  --line: rgb(255 255 255 / 0.12);
   --line-strong: rgb(255 255 255 / 0.26);
 
   --brand: #f28c28;
@@ -62,7 +62,7 @@
 .dark {
   --bg: #082d1a;
   --bg-deep: #062313;
-  --surface: #0f4428;
+  --surface: #062213;
   --frame: #082d1a;
 }
 

@@ -90,6 +90,17 @@
     "exampleUz": "Uydan soat sakkiz yarimda chiqaman."
   },
   {
+    "id": "walk",
+    "en": "walk",
+    "uz": "yurmoq, piyoda bormoq",
+    "partOfSpeech": "verb",
+    "topic": "routine",
+    "level": 1,
+    "emoji": "🚶",
+    "exampleEn": "I usually walk to work.",
+    "exampleUz": "Odatda ishga piyoda boraman."
+  },
+  {
     "id": "work-from-home",
     "en": "work from home",
     "uz": "uydan ishlamoq",
@@ -110,6 +121,17 @@
     "emoji": "☕",
     "exampleEn": "Let's take a break for ten minutes.",
     "exampleUz": "O'n daqiqaga tanaffus qilaylik."
+  },
+  {
+    "id": "wait",
+    "en": "wait",
+    "uz": "kutmoq",
+    "partOfSpeech": "verb",
+    "topic": "routine",
+    "level": 1,
+    "emoji": "⏳",
+    "exampleEn": "Can you wait a minute?",
+    "exampleUz": "Bir daqiqa kutib tura olasizmi?"
   },
   {
     "id": "get-home",
@@ -420,17 +442,6 @@
     "exampleUz": "Kunora soqol olaman."
   },
   {
-    "id": "iron",
-    "en": "iron",
-    "uz": "dazmollamoq",
-    "partOfSpeech": "verb",
-    "topic": "routine",
-    "level": 3,
-    "emoji": "👔",
-    "exampleEn": "I need to iron my shirt for tomorrow.",
-    "exampleUz": "Ertaga uchun ko'ylagimni dazmollashim kerak."
-  },
-  {
     "id": "water-the-plants",
     "en": "water the plants",
     "uz": "gullarga suv quymoq",
@@ -473,17 +484,6 @@
     "emoji": "🛋️",
     "exampleEn": "You look tired, you should rest.",
     "exampleUz": "Charchagan ko'rinasiz, dam olishingiz kerak."
-  },
-  {
-    "id": "stretch",
-    "en": "stretch",
-    "uz": "kerishmoq, cho'zilish mashqi qilmoq",
-    "partOfSpeech": "verb",
-    "topic": "routine",
-    "level": 3,
-    "emoji": "🧘",
-    "exampleEn": "I stretch for five minutes every morning.",
-    "exampleUz": "Har ertalab besh daqiqa cho'zilish mashqini qilaman."
   },
   {
     "id": "do-homework",

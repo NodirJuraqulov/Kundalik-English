@@ -89,6 +89,17 @@
     "exampleUz": "Bugun tugatishim kerak bo'lgan uchta vazifa bor."
   },
   {
+    "id": "write",
+    "en": "write",
+    "uz": "yozmoq",
+    "partOfSpeech": "verb",
+    "topic": "work",
+    "level": 1,
+    "emoji": "✍️",
+    "exampleEn": "Can you write your email here?",
+    "exampleUz": "Emailingizni shu yerga yozib bera olasizmi?"
+  },
+  {
     "id": "deadline",
     "en": "deadline",
     "uz": "muddat (oxirgi)",
@@ -109,6 +120,17 @@
     "emoji": "📊",
     "exampleEn": "I'm still working on the report.",
     "exampleUz": "Hali ham hisobot ustida ishlayapman."
+  },
+  {
+    "id": "study",
+    "en": "study",
+    "uz": "o'qimoq, o'rganmoq",
+    "partOfSpeech": "verb",
+    "topic": "work",
+    "level": 1,
+    "emoji": "📚",
+    "exampleEn": "I study English every evening.",
+    "exampleUz": "Har kuni kechqurun ingliz tilini o'rganaman."
   },
   {
     "id": "client",
@@ -175,17 +197,6 @@
     "emoji": "🌴",
     "exampleEn": "I'm taking a day off on Monday.",
     "exampleUz": "Dushanba kuni javob olaman."
-  },
-  {
-    "id": "overtime",
-    "en": "overtime",
-    "uz": "qo'shimcha ish vaqti",
-    "partOfSpeech": "noun",
-    "topic": "work",
-    "level": 3,
-    "emoji": "🌙",
-    "exampleEn": "I worked overtime all last week.",
-    "exampleUz": "O'tgan hafta bo'yi qo'shimcha ishladim."
   },
   {
     "id": "schedule",
@@ -516,17 +527,6 @@
     "emoji": "✔️",
     "exampleEn": "Did the manager approve your vacation?",
     "exampleUz": "Menejer ta'tilingizni tasdiqladimi?"
-  },
-  {
-    "id": "retire",
-    "en": "retire",
-    "uz": "nafaqaga chiqmoq",
-    "partOfSpeech": "verb",
-    "topic": "work",
-    "level": 3,
-    "emoji": "🧓",
-    "exampleEn": "My father retired two years ago.",
-    "exampleUz": "Dadam ikki yil oldin nafaqaga chiqdi."
   },
   {
     "id": "career",

@@ -13,6 +13,12 @@ self.addEventListener('message', (event) => {
   if (event.data && event.data.type === 'SKIP_WAITING') void self.skipWaiting()
 })
 
+// Birinchi o'rnatishda ochiq sahifani darhol nazoratga olamiz — qayta yuklamasdan offline ishlaydi.
+// Yangilanishlar baribir "Yangilash" tugmasi (SKIP_WAITING) bosilgandagina faollashadi.
+self.addEventListener('activate', (event) => {
+  event.waitUntil(self.clients.claim())
+})
+
 // ---- Yumshoq eslatma (Periodic Background Sync, faqat o'rnatilgan PWA va ruxsat bo'lsa) ----
 function readLastActiveDay(): Promise<string | null> {
   return new Promise((resolve) => {

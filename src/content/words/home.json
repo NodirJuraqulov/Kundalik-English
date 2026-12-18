@@ -101,6 +101,17 @@
     "exampleUz": "Derazani sal ochib qo'ya olasizmi?"
   },
   {
+    "id": "close",
+    "en": "close",
+    "uz": "yopmoq",
+    "partOfSpeech": "verb",
+    "topic": "home",
+    "level": 1,
+    "emoji": "🚪",
+    "exampleEn": "Could you close the window, please?",
+    "exampleUz": "Derazani yopib qo'ya olasizmi?"
+  },
+  {
     "id": "key",
     "en": "key",
     "uz": "kalit",
@@ -188,6 +199,28 @@
     "emoji": "🪑",
     "exampleEn": "Take a chair and sit down.",
     "exampleUz": "Stul olib o'tiring."
+  },
+  {
+    "id": "sit",
+    "en": "sit",
+    "uz": "o'tirmoq",
+    "partOfSpeech": "verb",
+    "topic": "home",
+    "level": 1,
+    "emoji": "💺",
+    "exampleEn": "Can I sit here?",
+    "exampleUz": "Shu yerga o'tirsam bo'ladimi?"
+  },
+  {
+    "id": "stand",
+    "en": "stand",
+    "uz": "turmoq, tik turmoq",
+    "partOfSpeech": "verb",
+    "topic": "home",
+    "level": 1,
+    "emoji": "🧍",
+    "exampleEn": "I stood in line for an hour.",
+    "exampleUz": "Bir soat navbatda turdim."
   },
   {
     "id": "sofa",
@@ -412,17 +445,6 @@
     "exampleUz": "Ijara haqini dushanbagacha to'lash kerak."
   },
   {
-    "id": "landlord",
-    "en": "landlord",
-    "uz": "uy egasi",
-    "partOfSpeech": "noun",
-    "topic": "home",
-    "level": 3,
-    "emoji": "🗝️",
-    "exampleEn": "I called the landlord about the heating.",
-    "exampleUz": "Isitish masalasida uy egasiga qo'ng'iroq qildim."
-  },
-  {
     "id": "clean",
     "en": "clean",
     "uz": "tozalamoq",
@@ -478,17 +500,6 @@
     "exampleUz": "Plitani o'chirishni unutmang."
   },
   {
-    "id": "heating",
-    "en": "heating",
-    "uz": "isitish tizimi",
-    "partOfSpeech": "noun",
-    "topic": "home",
-    "level": 3,
-    "emoji": "♨️",
-    "exampleEn": "The heating doesn't work in my room.",
-    "exampleUz": "Xonamda isitish ishlamayapti."
-  },
-  {
     "id": "air-conditioner",
     "en": "air conditioner",
     "uz": "konditsioner",
@@ -509,17 +520,6 @@
     "emoji": "🧺",
     "exampleEn": "I need to do the laundry today.",
     "exampleUz": "Bugun kir yuvishim kerak."
-  },
-  {
-    "id": "vacuum",
-    "en": "vacuum",
-    "uz": "changyutgich bilan tozalamoq",
-    "partOfSpeech": "verb",
-    "topic": "home",
-    "level": 3,
-    "emoji": "🧹",
-    "exampleEn": "I'll vacuum the living room later.",
-    "exampleUz": "Keyinroq mehmonxonani changyutgichda tozalayman."
   },
   {
     "id": "fix",

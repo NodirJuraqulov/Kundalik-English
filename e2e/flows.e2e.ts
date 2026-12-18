@@ -9,7 +9,7 @@ test('Tanaffus mashg‘uloti boshidan oxirigacha', async ({ page }) => {
   const steps = await playSession(page)
   expect(steps).toBeGreaterThan(10)
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-  await expect(page.getByText('Endi siz ayta olasiz').or(page.getByText('XP').first())).toBeVisible()
+  await expect(page.getByText('Endi siz ayta olasiz').or(page.getByText('XP')).first()).toBeVisible()
   await dismissCelebrations(page)
   await page.getByRole('button', { name: 'Bosh sahifaga' }).click()
   await expect(page.getByText(/kunlik streak/)).toBeVisible()
@@ -45,14 +45,16 @@ test('sessiyani yarmida qoldirib, sahifa yangilanganda davom ettirish', async ({
 test('Studiyada gap tuzish va “Mening gaplarim”ga saqlash', async ({ page }) => {
   await freshApp(page, '/studio?p=i-want')
   await page.getByRole('radiogroup', { name: 'So‘zlar' }).getByRole('radio').first().waitFor()
-  await page.getByRole('searchbox', { name: 'So‘z qidirish' }).fill('coffee')
+  await page.getByRole('searchbox', { name: 'So‘z qidirish' }).fill('buy')
   await page.getByRole('radiogroup', { name: 'So‘zlar' }).getByRole('radio').first().click()
-  await page.getByRole('textbox', { name: '1-bo‘sh joy' }).fill('with milk')
-  await expect(page.getByTestId('studio-sentence')).toContainText('with milk')
+  await page.getByRole('textbox', { name: '1-bo‘sh joy' }).fill('a coffee with milk')
+  await expect(page.getByTestId('studio-sentence')).toContainText('a coffee with milk')
   const sentence = (await page.getByTestId('studio-sentence').textContent())?.trim() ?? ''
   await page.getByLabel('O‘zbekcha ma’nosi (ixtiyoriy)').fill('Sutli qahva xohlayman.')
   await page.getByTestId('studio-save').click()
   await expect(page.getByTestId('studio-save')).toHaveText(/Saqlandi/)
+  await expect(page.getByRole('dialog', { name: /Yangi nishon/ })).toBeVisible()
+  await dismissCelebrations(page)
   await page.getByRole('link', { name: 'Mening gaplarim' }).click()
   await expect(page.getByTestId('notebook-list')).toContainText(sentence)
   // sevimli va tahrirlash
@@ -88,6 +90,8 @@ test('eksport va import', async ({ page }) => {
   // Tozalash
   await page.getByRole('button', { name: 'Progressni tozalash' }).click()
   await page.getByRole('button', { name: 'Ha, tozalash' }).click()
+  await expect(page.getByText(/Progress tozalandi/)).toBeVisible()
+  await expect(page).toHaveURL(/\/$/)
   await page.goto('/learn/topic/basics')
   // Hamma bosqichlar yuklanguncha kutamiz: 50 ta so'zning hammasi yana "yangi"
   await expect(page.getByRole('button', { name: /Bilaman/ })).toHaveCount(50)
@@ -102,12 +106,7 @@ test('eksport va import', async ({ page }) => {
 
 test('offline: o‘rnatilgandan keyin internetsiz ochiladi', async ({ page, context }) => {
   await freshApp(page)
-  await page.waitForFunction(async () => {
-    const reg = await navigator.serviceWorker.getRegistration()
-    return !!reg?.active
-  })
-  await page.reload()
-  await page.waitForFunction(() => !!navigator.serviceWorker.controller)
+  await page.waitForFunction(() => !!navigator.serviceWorker.controller, undefined, { timeout: 30_000 })
   await context.setOffline(true)
   await page.reload()
   await expect(page.getByRole('heading', { name: 'Bugun nima qilamiz?' })).toBeVisible()

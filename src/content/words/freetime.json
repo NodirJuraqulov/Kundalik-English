@@ -22,6 +22,17 @@
     "exampleUz": "Bugun kechqurun film ko'raylik."
   },
   {
+    "id": "watch",
+    "en": "watch",
+    "uz": "tomosha qilmoq, ko'rmoq",
+    "partOfSpeech": "verb",
+    "topic": "freetime",
+    "level": 1,
+    "emoji": "🍿",
+    "exampleEn": "We watched a great movie last night.",
+    "exampleUz": "Kecha kechqurun zo'r film ko'rdik."
+  },
+  {
     "id": "tv-show",
     "en": "TV show",
     "uz": "teleko'rsatuv, serial",
@@ -110,17 +121,6 @@
     "exampleUz": "Spoyler qilmang, iltimos! Hali ko'rmadim."
   },
   {
-    "id": "trailer",
-    "en": "trailer",
-    "uz": "treyler (film anonsi)",
-    "partOfSpeech": "noun",
-    "topic": "freetime",
-    "level": 3,
-    "emoji": "📽️",
-    "exampleEn": "The trailer looks really good.",
-    "exampleUz": "Treyleri juda zo'r ko'rinyapti."
-  },
-  {
     "id": "comedy",
     "en": "comedy",
     "uz": "komediya",
@@ -163,6 +163,17 @@
     "emoji": "🎵",
     "exampleEn": "What kind of music do you like?",
     "exampleUz": "Qanday musiqani yoqtirasiz?"
+  },
+  {
+    "id": "listen",
+    "en": "listen",
+    "uz": "tinglamoq, quloq solmoq",
+    "partOfSpeech": "verb",
+    "topic": "freetime",
+    "level": 1,
+    "emoji": "🎧",
+    "exampleEn": "Listen to this song, it's amazing.",
+    "exampleUz": "Bu qo'shiqni eshitib ko'r, ajoyib."
   },
   {
     "id": "song",
@@ -276,6 +287,17 @@
     "exampleUz": "Bu yoz suzishni o'rganmoqchiman."
   },
   {
+    "id": "run",
+    "en": "run",
+    "uz": "yugurmoq",
+    "partOfSpeech": "verb",
+    "topic": "freetime",
+    "level": 1,
+    "emoji": "🏃",
+    "exampleEn": "I run in the park every morning.",
+    "exampleUz": "Har kuni ertalab parkda yuguraman."
+  },
+  {
     "id": "hiking",
     "en": "hiking",
     "uz": "tog' sayohati, piyoda sayr",
@@ -285,17 +307,6 @@
     "emoji": "🥾",
     "exampleEn": "We go hiking in the mountains in spring.",
     "exampleUz": "Bahorda tog'larga piyoda sayrga chiqamiz."
-  },
-  {
-    "id": "camping",
-    "en": "camping",
-    "uz": "chodirda dam olish",
-    "partOfSpeech": "noun",
-    "topic": "freetime",
-    "level": 3,
-    "emoji": "⛺",
-    "exampleEn": "We went camping near the lake.",
-    "exampleUz": "Ko'l bo'yida chodir tikib dam oldik."
   },
   {
     "id": "fishing",
@@ -539,16 +550,5 @@
     "emoji": "🍿",
     "exampleEn": "Let's get popcorn before the movie.",
     "exampleUz": "Filmdan oldin popkorn olaylik."
-  },
-  {
-    "id": "documentary",
-    "en": "documentary",
-    "uz": "hujjatli film",
-    "partOfSpeech": "noun",
-    "topic": "freetime",
-    "level": 3,
-    "emoji": "🎞️",
-    "exampleEn": "I watched a great documentary about space.",
-    "exampleUz": "Koinot haqida zo'r hujjatli film ko'rdim."
   }
 ]
