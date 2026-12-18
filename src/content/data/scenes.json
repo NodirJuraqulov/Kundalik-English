@@ -1,0 +1,4439 @@
+[
+  {
+    "id": "cafe-order",
+    "title": "Kafeda buyurtma",
+    "emoji": "☕",
+    "place": "Kafe",
+    "level": 1,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Barista",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Aziz",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi there! What can I get you?",
+        "uz": "Salom! Sizga nima beray?"
+      },
+      {
+        "speaker": "B",
+        "en": "Hi. Can I get a large latte, please?",
+        "uz": "Salom. Bitta katta latte bera olasizmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Sure. Do you want any syrup in it?",
+        "uz": "Albatta. Ichiga sirop qo'shaymi?"
+      },
+      {
+        "speaker": "B",
+        "en": "No, thanks. Just regular milk.",
+        "uz": "Yo'q, rahmat. Oddiy sut bilan."
+      },
+      {
+        "speaker": "A",
+        "en": "For here or to go?",
+        "uz": "Shu yerdami yoki olib ketasizmi?"
+      },
+      {
+        "speaker": "B",
+        "en": "To go, please. I'm kind of in a hurry.",
+        "uz": "Olib ketaman. Biroz shoshib turibman."
+      },
+      {
+        "speaker": "A",
+        "en": "No problem. That's four fifty.",
+        "uz": "Muammo yo'q. To'rt ellik bo'ldi."
+      },
+      {
+        "speaker": "B",
+        "en": "Here you go. Keep the change.",
+        "uz": "Mana, oling. Qaytimi qolsin."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "What can I get you?",
+        "uz": "Sizga nima beray?"
+      },
+      {
+        "en": "For here or to go?",
+        "uz": "Shu yerdami yoki olib ketasizmi?"
+      },
+      {
+        "en": "Keep the change",
+        "uz": "Qaytimi qolsin"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "kinda",
+        "full": "kind of",
+        "example": "I'm kinda in a hurry.",
+        "uz": "\"biroz, qandaydir\" — \"kind of\" tez aytilganda \"kayndə\" bo'lib qoladi."
+      },
+      {
+        "form": "d'you",
+        "full": "do you",
+        "example": "D'you want any syrup?",
+        "uz": "\"Do you\" savol boshida \"dyu\" bo'lib qisqaradi."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Aziz qanday kofe buyurtma qildi?",
+        "options": [
+          "Kichik espresso",
+          "Katta latte",
+          "Sharbat"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "\"To go\" nima degani?",
+        "options": [
+          "Olib ketish",
+          "Shu yerda ichish",
+          "Bekor qilish"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Aziz nega shoshyapti?",
+        "options": [
+          "Sababini aytmadi, shunchaki shoshyapti",
+          "Avtobusga kechikyapti",
+          "Puli yo'q"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "lost-keys",
+    "title": "Kalit qayerda?",
+    "emoji": "🔑",
+    "place": "Uy, ertalab",
+    "level": 1,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Dilnoza",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Timur",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Have you seen my keys? I can't find them anywhere.",
+        "uz": "Kalitlarimni ko'rmadingmi? Hech qayerdan topolmayapman."
+      },
+      {
+        "speaker": "B",
+        "en": "Did you check your jacket?",
+        "uz": "Kurtkangni tekshirdingmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, twice. They're not there.",
+        "uz": "Ha, ikki marta. U yerda yo'q."
+      },
+      {
+        "speaker": "B",
+        "en": "What about the kitchen table?",
+        "uz": "Oshxona stolida-chi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Nope. I'm gonna be late for work!",
+        "uz": "Yo'q. Ishga kechikaman!"
+      },
+      {
+        "speaker": "B",
+        "en": "Calm down. Let me look in the car.",
+        "uz": "Tinchlan. Mashinaga qarab chiqay."
+      },
+      {
+        "speaker": "B",
+        "en": "Got 'em! They were on the seat.",
+        "uz": "Topdim! O'rindiqda ekan."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, thank you! You're a lifesaver.",
+        "uz": "Voy, rahmat! Qutqarib qolding."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "I can't find them anywhere",
+        "uz": "Hech qayerdan topolmayapman"
+      },
+      {
+        "en": "Calm down",
+        "uz": "Tinchlan"
+      },
+      {
+        "en": "You're a lifesaver",
+        "uz": "Qutqarib qolding"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "gonna",
+        "full": "going to",
+        "example": "I'm gonna be late!",
+        "uz": "\"going to\" kelajak ma'nosida deyarli doim \"gonna\" eshitiladi."
+      },
+      {
+        "form": "'em",
+        "full": "them",
+        "example": "Got 'em!",
+        "uz": "\"them\" tez nutqda \"əm\" bo'lib qoladi."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Kalitlar qayerdan topildi?",
+        "options": [
+          "Kurtkadan",
+          "Mashina o'rindig'idan",
+          "Oshxona stolidan"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "\"You're a lifesaver\" nima degani?",
+        "options": [
+          "Sen hayotimni qutqarding (juda yordam berding)",
+          "Sen shifokorsan",
+          "Sen kechikding"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "airport-checkin",
+    "title": "Aeroportda",
+    "emoji": "🛫",
+    "place": "Aeroport",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Agent",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Malika",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Good morning. Where are you flying today?",
+        "uz": "Xayrli tong. Bugun qayerga uchyapsiz?"
+      },
+      {
+        "speaker": "B",
+        "en": "To Istanbul. Here's my passport.",
+        "uz": "Istanbulga. Mana pasportim."
+      },
+      {
+        "speaker": "A",
+        "en": "Thank you. Do you have any bags to check?",
+        "uz": "Rahmat. Topshiradigan yukingiz bormi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Just this suitcase. Is it too heavy?",
+        "uz": "Faqat shu chamadon. Juda og'ir emasmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Let me see... It's twenty-two kilos. You're fine.",
+        "uz": "Ko'raychi... Yigirma ikki kilo. Hammasi joyida."
+      },
+      {
+        "speaker": "B",
+        "en": "Great. Can I get a window seat?",
+        "uz": "Zo'r. Deraza yonidan joy bera olasizmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Sure. Boarding starts at nine, gate fourteen.",
+        "uz": "Albatta. Posadka soat to'qqizda, o'n to'rtinchi yo'lak."
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks a lot!",
+        "uz": "Katta rahmat!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Do you have any bags to check?",
+        "uz": "Topshiradigan yukingiz bormi?"
+      },
+      {
+        "en": "You're fine",
+        "uz": "Hammasi joyida"
+      },
+      {
+        "en": "Can I get a window seat?",
+        "uz": "Deraza yonidan joy bera olasizmi?"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "lemme",
+        "full": "let me",
+        "example": "Lemme see...",
+        "uz": "\"let me\" tez aytilganda \"lemmi\" bo'ladi."
+      },
+      {
+        "form": "gonna",
+        "full": "going to",
+        "example": "Boarding's gonna start at nine.",
+        "uz": "Rejalar haqida \"gonna\" juda keng ishlatiladi."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Malika qayerga uchyapti?",
+        "options": [
+          "Dubayga",
+          "Istanbulga",
+          "Moskvaga"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Chamadon necha kilo chiqdi?",
+        "options": [
+          "22",
+          "32",
+          "12"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Posadka qaysi yo'lakda?",
+        "options": [
+          "4",
+          "40",
+          "14"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "office-monday",
+    "title": "Dushanba, ofis",
+    "emoji": "🏢",
+    "place": "Ofis",
+    "level": 1,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Sardor",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Kate",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Morning, Kate! How was your weekend?",
+        "uz": "Xayrli tong, Keyt! Dam olish kunlaring qanday o'tdi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Pretty good, thanks. I just relaxed at home. You?",
+        "uz": "Yaxshi, rahmat. Uyda dam oldim. O'zingchi?"
+      },
+      {
+        "speaker": "A",
+        "en": "We went to the mountains. It was amazing.",
+        "uz": "Tog'ga bordik. Ajoyib bo'ldi."
+      },
+      {
+        "speaker": "B",
+        "en": "Nice! Hey, do you know what time the meeting is?",
+        "uz": "Zo'r! Aytgancha, yig'ilish soat nechada bilasanmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Ten, I think. But I dunno where.",
+        "uz": "O'nda, menimcha. Lekin qayerdaligini bilmayman."
+      },
+      {
+        "speaker": "B",
+        "en": "It's in the small room upstairs.",
+        "uz": "Yuqoridagi kichik xonada."
+      },
+      {
+        "speaker": "A",
+        "en": "Got it. I gotta grab a coffee first.",
+        "uz": "Tushundim. Avval kofe olib kelishim kerak."
+      },
+      {
+        "speaker": "B",
+        "en": "Get me one too, please!",
+        "uz": "Menga ham bittasini ol, iltimos!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "How was your weekend?",
+        "uz": "Dam olish kunlaring qanday o'tdi?"
+      },
+      {
+        "en": "Pretty good",
+        "uz": "Ancha yaxshi"
+      },
+      {
+        "en": "Got it",
+        "uz": "Tushundim"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "dunno",
+        "full": "don't know",
+        "example": "I dunno where.",
+        "uz": "\"I don't know\" tez nutqda \"ay dənou\" — \"dunno\"."
+      },
+      {
+        "form": "gotta",
+        "full": "got to (have to)",
+        "example": "I gotta grab a coffee.",
+        "uz": "\"got to\" = \"have to\"; tez nutqda \"gatə\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Sardor dam olish kunlari qayerga bordi?",
+        "options": [
+          "Tog'ga",
+          "Dengizga",
+          "Hech qayerga"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Yig'ilish qayerda bo'ladi?",
+        "options": [
+          "Pastdagi katta zalda",
+          "Yuqoridagi kichik xonada",
+          "Kafeda"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Keyt Sardordan nima so'radi?",
+        "options": [
+          "Unga ham kofe olib kelishni",
+          "Yig'ilishni bekor qilishni",
+          "Hisobot yozishni"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "phone-late",
+    "title": "Telefonda: kechikyapman",
+    "emoji": "📞",
+    "place": "Telefon qo'ng'irog'i",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Jasur",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Lola",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hey, where are you? Everyone's here.",
+        "uz": "Salom, qayerdasan? Hamma shu yerda."
+      },
+      {
+        "speaker": "A",
+        "en": "I'm so sorry, I'm stuck in traffic.",
+        "uz": "Juda uzr, tirbandlikda qolib ketdim."
+      },
+      {
+        "speaker": "B",
+        "en": "How long are you gonna be?",
+        "uz": "Qancha vaqtda kelasan?"
+      },
+      {
+        "speaker": "A",
+        "en": "Maybe fifteen minutes? There's an accident on the main road.",
+        "uz": "Balki o'n besh daqiqada? Katta yo'lda avariya bo'libdi."
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, no worries. Should we order without you?",
+        "uz": "Mayli, xavotir olma. Sensiz buyurtma beraveraylikmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, go ahead. Get me the chicken, please.",
+        "uz": "Ha, beraveringlar. Menga tovuq olib qo'y, iltimos."
+      },
+      {
+        "speaker": "B",
+        "en": "Will do. Drive safe!",
+        "uz": "Xo'p. Ehtiyot bo'lib hayda!"
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks. See you soon.",
+        "uz": "Rahmat. Hozir ko'rishamiz."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "I'm stuck in traffic",
+        "uz": "Tirbandlikda qolib ketdim"
+      },
+      {
+        "en": "Go ahead",
+        "uz": "Beraveringlar, marhamat"
+      },
+      {
+        "en": "Drive safe",
+        "uz": "Ehtiyot bo'lib hayda"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "gonna",
+        "full": "going to",
+        "example": "How long are you gonna be?",
+        "uz": "Qancha vaqt ketishini so'rashda ham \"gonna\" eshitiladi."
+      },
+      {
+        "form": "ya",
+        "full": "you",
+        "example": "See ya soon.",
+        "uz": "\"you\" norasmiy nutqda \"ya\" bo'lib qoladi."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Jasur nega kechikyapti?",
+        "options": [
+          "Uxlab qolgan",
+          "Tirbandlik va avariya sabab",
+          "Mashinasi buzilgan"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Jasur qanday ovqat buyurtma qilishni so'radi?",
+        "options": [
+          "Baliq",
+          "Salat",
+          "Tovuq"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "neighbors-noise",
+    "title": "Qo'shni va shovqin",
+    "emoji": "🔊",
+    "place": "Uy yo'lagi",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Mr. Hill",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Bekzod",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi, sorry to bother you. I live downstairs.",
+        "uz": "Salom, bezovta qilganim uchun uzr. Men pastki qavatda yashayman."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, hi! Is everything okay?",
+        "uz": "Salom! Hammasi joyidami?"
+      },
+      {
+        "speaker": "A",
+        "en": "Well, the music is kinda loud. My baby is trying to sleep.",
+        "uz": "Gap shundaki, musiqa ancha baland. Chaqalog'im uxlashga harakat qilyapti."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh no, I'm really sorry. I didn't realize.",
+        "uz": "Voy, juda uzr. Sezmabman."
+      },
+      {
+        "speaker": "A",
+        "en": "It's okay. It's just a bit late.",
+        "uz": "Hechqisi yo'q. Shunchaki biroz kech bo'lib qoldi."
+      },
+      {
+        "speaker": "B",
+        "en": "I'll turn it down right now.",
+        "uz": "Hoziroq pasaytiraman."
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks, I appreciate it. Have a good night.",
+        "uz": "Rahmat, minnatdorman. Xayrli tun."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Sorry to bother you",
+        "uz": "Bezovta qilganim uchun uzr"
+      },
+      {
+        "en": "I didn't realize",
+        "uz": "Sezmabman"
+      },
+      {
+        "en": "I appreciate it",
+        "uz": "Minnatdorman"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "kinda",
+        "full": "kind of",
+        "example": "It's kinda loud.",
+        "uz": "\"kind of\" — \"biroz, ancha\" ma'nosida, \"kayndə\" deb eshitiladi."
+      },
+      {
+        "form": "gonna",
+        "full": "going to",
+        "example": "I'm gonna turn it down.",
+        "uz": "Tez va'da berishda ham \"gonna\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Qo'shni nega keldi?",
+        "options": [
+          "Shakar so'ragani",
+          "Musiqa baland bo'lgani uchun",
+          "Kalit yo'qotgani uchun"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Bekzod nima qilishga va'da berdi?",
+        "options": [
+          "Musiqani pasaytirishga",
+          "Ertaga ko'chishga",
+          "Ziyofatga taklif qilishga"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "doctor-visit",
+    "title": "Shifokor qabulida",
+    "emoji": "🩺",
+    "place": "Klinika",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Doctor",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Nodira",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "So, what seems to be the problem?",
+        "uz": "Xo'sh, nima bezovta qilyapti?"
+      },
+      {
+        "speaker": "B",
+        "en": "I've had a sore throat for three days.",
+        "uz": "Uch kundan beri tomog'im og'riyapti."
+      },
+      {
+        "speaker": "A",
+        "en": "Any fever or cough?",
+        "uz": "Isitma yoki yo'tal bormi?"
+      },
+      {
+        "speaker": "B",
+        "en": "A little fever last night, but no cough.",
+        "uz": "Kecha biroz isitmam bor edi, lekin yo'tal yo'q."
+      },
+      {
+        "speaker": "A",
+        "en": "Let me take a look. Open your mouth, please.",
+        "uz": "Bir ko'ray. Og'zingizni oching, iltimos."
+      },
+      {
+        "speaker": "A",
+        "en": "It's just a cold. Drink lots of warm tea and rest.",
+        "uz": "Shunchaki shamollash. Ko'p iliq choy iching va dam oling."
+      },
+      {
+        "speaker": "B",
+        "en": "Do I need any medicine?",
+        "uz": "Biror dori kerakmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Take this for the pain, twice a day. You'll feel better soon.",
+        "uz": "Og'riq uchun buni kuniga ikki marta iching. Tez orada yaxshi bo'lasiz."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "What seems to be the problem?",
+        "uz": "Nima bezovta qilyapti?"
+      },
+      {
+        "en": "Let me take a look",
+        "uz": "Bir ko'ray"
+      },
+      {
+        "en": "You'll feel better soon",
+        "uz": "Tez orada yaxshi bo'lasiz"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "lemme",
+        "full": "let me",
+        "example": "Lemme take a look.",
+        "uz": "Shifokorlar ham norasmiy \"lemme\" deyishadi."
+      },
+      {
+        "form": "gonna",
+        "full": "going to",
+        "example": "You're gonna feel better.",
+        "uz": "Kelajak bashoratida \"gonna\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Nodiraning nimasi og'riyapti?",
+        "options": [
+          "Boshi",
+          "Tomog'i",
+          "Oyog'i"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Shifokor nima maslahat berdi?",
+        "options": [
+          "Ko'p iliq choy ichib, dam olishni",
+          "Kasalxonaga yotishni",
+          "Sport bilan shug'ullanishni"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Dorini kuniga necha marta ichish kerak?",
+        "options": [
+          "Bir",
+          "Ikki",
+          "Uch"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "friends-weekend",
+    "title": "Dam olish rejasi",
+    "emoji": "🗓️",
+    "place": "Xabarlar / qo'ng'iroq",
+    "level": 1,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Rustam",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Anvar",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, what are you up to this weekend?",
+        "uz": "Salom, dam olish kunlari nima qilmoqchisan?"
+      },
+      {
+        "speaker": "B",
+        "en": "Nothing much. Why?",
+        "uz": "Unchalik hech narsa. Nima edi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Wanna go hiking on Saturday?",
+        "uz": "Shanba kuni tog'ga chiqamizmi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Sounds good! What time?",
+        "uz": "Zo'r! Soat nechada?"
+      },
+      {
+        "speaker": "A",
+        "en": "Let's leave at seven, before it gets hot.",
+        "uz": "Soat yettida chiqaylik, havo isimasidan oldin."
+      },
+      {
+        "speaker": "B",
+        "en": "Seven? That's early, but okay.",
+        "uz": "Yettidami? Erta-ku, lekin mayli."
+      },
+      {
+        "speaker": "A",
+        "en": "I'll pick you up. Bring some water and snacks.",
+        "uz": "Men olib ketaman. Suv va yengil ovqat olib ol."
+      },
+      {
+        "speaker": "B",
+        "en": "Count me in! See you Saturday.",
+        "uz": "Men ham borman! Shanba ko'rishamiz."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "What are you up to?",
+        "uz": "Nima qilmoqchisan?"
+      },
+      {
+        "en": "Sounds good",
+        "uz": "Kelishdik, zo'r"
+      },
+      {
+        "en": "Count me in",
+        "uz": "Men ham qo'shilaman"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "wanna",
+        "full": "want to",
+        "example": "Wanna go hiking?",
+        "uz": "\"Do you want to\" so'zlashuvda shunchaki \"Wanna...?\" bo'lib qoladi."
+      },
+      {
+        "form": "gonna",
+        "full": "going to",
+        "example": "It's gonna get hot.",
+        "uz": "\"going to\" — \"gonna\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Ular qachon tog'ga borishmoqchi?",
+        "options": [
+          "Juma",
+          "Shanba",
+          "Yakshanba"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Nega erta chiqishmoqchi?",
+        "options": [
+          "Havo isimasidan oldin",
+          "Tirbandlik bo'lmasligi uchun",
+          "Kechqurun ishlari bor"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "\"Count me in\" nima degani?",
+        "options": [
+          "Meni ham qo'shing",
+          "Pulimni sanang",
+          "Men bormayman"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "taxi-ride",
+    "title": "Taksida",
+    "emoji": "🚕",
+    "place": "Taksi",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Driver",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Shoira",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi, where to?",
+        "uz": "Salom, qayerga?"
+      },
+      {
+        "speaker": "B",
+        "en": "To the central train station, please.",
+        "uz": "Markaziy vokzalga, iltimos."
+      },
+      {
+        "speaker": "A",
+        "en": "Sure. Are you in a hurry?",
+        "uz": "Xo'p. Shoshyapsizmi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Kind of. My train leaves in thirty minutes.",
+        "uz": "Biroz. Poyezdim o'ttiz daqiqadan keyin jo'naydi."
+      },
+      {
+        "speaker": "A",
+        "en": "Don't worry, I know a shortcut.",
+        "uz": "Xavotir olmang, qisqa yo'lni bilaman."
+      },
+      {
+        "speaker": "B",
+        "en": "Great. How much will it be, roughly?",
+        "uz": "Zo'r. Taxminan qancha bo'ladi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Around twenty thousand.",
+        "uz": "Yigirma mingga yaqin."
+      },
+      {
+        "speaker": "B",
+        "en": "Perfect. Could you stop right by the entrance?",
+        "uz": "Ajoyib. Aynan kirish joyi oldida to'xtata olasizmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "No problem. Here we are!",
+        "uz": "Muammo yo'q. Mana, yetib keldik!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Where to?",
+        "uz": "Qayerga?"
+      },
+      {
+        "en": "I know a shortcut",
+        "uz": "Qisqa yo'lni bilaman"
+      },
+      {
+        "en": "Here we are",
+        "uz": "Mana, yetib keldik"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "gonna",
+        "full": "going to",
+        "example": "How much is it gonna be?",
+        "uz": "Narx so'rashda \"gonna be\" ko'p eshitiladi."
+      },
+      {
+        "form": "wanna",
+        "full": "want to",
+        "example": "Where d'you wanna go?",
+        "uz": "Haydovchilar \"Where do you want to go?\" ni tez aytadi."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Shoira qayerga ketyapti?",
+        "options": [
+          "Aeroportga",
+          "Vokzalga",
+          "Bozorga"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Poyezd qachon jo'naydi?",
+        "options": [
+          "30 daqiqadan keyin",
+          "1 soatdan keyin",
+          "Ertaga"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "shop-return",
+    "title": "Do'konga qaytarish",
+    "emoji": "🛍️",
+    "place": "Kiyim do'koni",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Clerk",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Kamola",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hi, I'd like to return this shirt.",
+        "uz": "Salom, bu ko'ylakni qaytarmoqchiman."
+      },
+      {
+        "speaker": "A",
+        "en": "Sure. Is something wrong with it?",
+        "uz": "Albatta. Unga biror nima bo'ldimi?"
+      },
+      {
+        "speaker": "B",
+        "en": "It doesn't fit. It's too small.",
+        "uz": "To'g'ri kelmadi. Juda kichik."
+      },
+      {
+        "speaker": "A",
+        "en": "Do you have the receipt?",
+        "uz": "Chekingiz bormi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, here it is. I bought it on Monday.",
+        "uz": "Ha, mana. Uni dushanba kuni olganman."
+      },
+      {
+        "speaker": "A",
+        "en": "Would you like a refund or a different size?",
+        "uz": "Pulingizni qaytaraylikmi yoki boshqa o'lcham beraylikmi?"
+      },
+      {
+        "speaker": "B",
+        "en": "A bigger size, please, if you have one.",
+        "uz": "Kattaroq o'lchami bo'lsa, o'shani bering."
+      },
+      {
+        "speaker": "A",
+        "en": "Let me check in the back. Just a moment.",
+        "uz": "Omborda tekshirib ko'ray. Bir daqiqa."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "I'd like to return this",
+        "uz": "Buni qaytarmoqchiman"
+      },
+      {
+        "en": "It doesn't fit",
+        "uz": "To'g'ri kelmadi"
+      },
+      {
+        "en": "Just a moment",
+        "uz": "Bir daqiqa"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "lemme",
+        "full": "let me",
+        "example": "Lemme check in the back.",
+        "uz": "Do'konda \"Let me check\" — \"lemme check\"."
+      },
+      {
+        "form": "d'you",
+        "full": "do you",
+        "example": "D'you have the receipt?",
+        "uz": "\"Do you\" — \"dyu\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Kamola nima uchun ko'ylakni qaytaryapti?",
+        "options": [
+          "Rangi yoqmadi",
+          "Kichiklik qildi",
+          "Yirtilgan"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "U nimani tanladi?",
+        "options": [
+          "Pulini qaytarib olishni",
+          "Kattaroq o'lchamni",
+          "Boshqa rangni"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "hotel-checkin",
+    "title": "Mehmonxonada",
+    "emoji": "🏨",
+    "place": "Mehmonxona qabulxonasi",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Receptionist",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Alisher",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Good evening! Welcome to the Silk Hotel.",
+        "uz": "Xayrli kech! \"Silk Hotel\"ga xush kelibsiz."
+      },
+      {
+        "speaker": "B",
+        "en": "Hi. I have a reservation under Alisher Karimov.",
+        "uz": "Salom. Alisher Karimov nomiga bron bor."
+      },
+      {
+        "speaker": "A",
+        "en": "Let me see... Yes, a double room for three nights.",
+        "uz": "Ko'raychi... Ha, uch kechaga ikki kishilik xona."
+      },
+      {
+        "speaker": "B",
+        "en": "That's right. Is breakfast included?",
+        "uz": "To'g'ri. Nonushta narxga kiradimi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, from seven to ten in the restaurant.",
+        "uz": "Ha, ertalab yettidan o'ngacha restoranda."
+      },
+      {
+        "speaker": "B",
+        "en": "Great. And what's the Wi-Fi password?",
+        "uz": "Zo'r. Wi-Fi paroli qanday?"
+      },
+      {
+        "speaker": "A",
+        "en": "It's on your key card. You're in room 512.",
+        "uz": "U kalit-kartangizda yozilgan. Xonangiz 512."
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks. Could I get a wake-up call at six?",
+        "uz": "Rahmat. Soat oltida uyg'otish qo'ng'irog'i qila olasizmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Of course. Enjoy your stay!",
+        "uz": "Albatta. Yaxshi dam oling!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "I have a reservation",
+        "uz": "Bron qilganman"
+      },
+      {
+        "en": "Is breakfast included?",
+        "uz": "Nonushta narxga kiradimi?"
+      },
+      {
+        "en": "Enjoy your stay",
+        "uz": "Yaxshi dam oling"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "lemme",
+        "full": "let me",
+        "example": "Lemme see...",
+        "uz": "Qidirayotganda \"lemme see\" — \"ko'raychi\"."
+      },
+      {
+        "form": "couldja",
+        "full": "could you",
+        "example": "Couldja give me a wake-up call?",
+        "uz": "\"Could you\" tez aytilganda \"kudjə\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Alisher necha kecha qoladi?",
+        "options": [
+          "Bir",
+          "Ikki",
+          "Uch"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Wi-Fi paroli qayerda yozilgan?",
+        "options": [
+          "Kalit-kartada",
+          "Devorda",
+          "Menyuda"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Alisher soat nechada uyg'otishni so'radi?",
+        "options": [
+          "5",
+          "6",
+          "7"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "job-interview",
+    "title": "Ish suhbati",
+    "emoji": "💼",
+    "place": "Ofis",
+    "level": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Manager",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Farrukh",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Thanks for coming in. Tell me a little about yourself.",
+        "uz": "Kelganingiz uchun rahmat. O'zingiz haqingizda biroz gapirib bering."
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. I'm a web developer. I've been working in Tashkent for five years.",
+        "uz": "Albatta. Men veb-dasturchiman. Besh yildan beri Toshkentda ishlayman."
+      },
+      {
+        "speaker": "A",
+        "en": "Why do you want to join our team?",
+        "uz": "Nega jamoamizga qo'shilmoqchisiz?"
+      },
+      {
+        "speaker": "B",
+        "en": "I like your products, and I wanna work on bigger projects.",
+        "uz": "Mahsulotlaringiz menga yoqadi va kattaroq loyihalarda ishlamoqchiman."
+      },
+      {
+        "speaker": "A",
+        "en": "What's your biggest strength?",
+        "uz": "Eng kuchli tomoningiz nima?"
+      },
+      {
+        "speaker": "B",
+        "en": "I'm good at solving problems, and I learn fast.",
+        "uz": "Muammolarni hal qilishni yaxshi bilaman va tez o'rganaman."
+      },
+      {
+        "speaker": "A",
+        "en": "Great. Do you have any questions for us?",
+        "uz": "Zo'r. Bizga biror savolingiz bormi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes. Is it possible to work from home sometimes?",
+        "uz": "Ha. Ba'zan uydan ishlash mumkinmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Absolutely, two days a week.",
+        "uz": "Albatta, haftada ikki kun."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Tell me a little about yourself",
+        "uz": "O'zingiz haqingizda biroz gapirib bering"
+      },
+      {
+        "en": "I'm good at solving problems",
+        "uz": "Muammolarni hal qilishni yaxshi bilaman"
+      },
+      {
+        "en": "Do you have any questions for us?",
+        "uz": "Bizga biror savolingiz bormi?"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "wanna",
+        "full": "want to",
+        "example": "I wanna work on bigger projects.",
+        "uz": "Rasmiy suhbatda ham og'zaki \"wanna\" eshitilishi mumkin."
+      },
+      {
+        "form": "hafta",
+        "full": "have to",
+        "example": "Do I hafta come every day?",
+        "uz": "\"have to\" — \"hæftə\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Farrux necha yildan beri ishlaydi?",
+        "options": [
+          "2",
+          "5",
+          "10"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Haftada necha kun uydan ishlash mumkin?",
+        "options": [
+          "Bir",
+          "Ikki",
+          "Besh"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Farruxning kuchli tomoni nima?",
+        "options": [
+          "Muammolarni hal qilish va tez o'rganish",
+          "Chiroyli dizayn",
+          "Erta kelish"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "birthday-surprise",
+    "title": "Syurpriz tug'ilgan kun",
+    "emoji": "🎂",
+    "place": "Ofis oshxonasi",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Zara",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Otabek",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Psst! Tomorrow is Nigora's birthday. Let's do a surprise.",
+        "uz": "Pst! Ertaga Nigoraning tug'ilgan kuni. Syurpriz qilaylik."
+      },
+      {
+        "speaker": "B",
+        "en": "Great idea! What should we get her?",
+        "uz": "Zo'r fikr! Unga nima olaylik?"
+      },
+      {
+        "speaker": "A",
+        "en": "She loves flowers. And maybe a small cake?",
+        "uz": "U gullarni yaxshi ko'radi. Balki kichkina tort ham?"
+      },
+      {
+        "speaker": "B",
+        "en": "I'll get the cake. You get the flowers.",
+        "uz": "Tortni men olaman. Sen gul ol."
+      },
+      {
+        "speaker": "A",
+        "en": "Deal. Let's meet here at nine, before she comes.",
+        "uz": "Kelishdik. Soat to'qqizda shu yerda uchrashamiz, u kelishidan oldin."
+      },
+      {
+        "speaker": "B",
+        "en": "Okay. But don't tell anyone, okay? It's a secret.",
+        "uz": "Xo'p. Lekin hech kimga aytma, xo'pmi? Bu sir."
+      },
+      {
+        "speaker": "A",
+        "en": "My lips are sealed.",
+        "uz": "Og'zim berk."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Let's do a surprise",
+        "uz": "Syurpriz qilaylik"
+      },
+      {
+        "en": "Deal",
+        "uz": "Kelishdik"
+      },
+      {
+        "en": "My lips are sealed",
+        "uz": "Og'zim berk (hech kimga aytmayman)"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "gimme",
+        "full": "give me",
+        "example": "Gimme a minute.",
+        "uz": "\"give me\" — \"gimmi\"."
+      },
+      {
+        "form": "gotcha",
+        "full": "got you (understood)",
+        "example": "Gotcha, nine o'clock.",
+        "uz": "\"I got you\" — \"tushundim\" — \"gacha\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Ular Nigoraga nima olishmoqchi?",
+        "options": [
+          "Gul va tort",
+          "Kitob",
+          "Telefon"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "\"My lips are sealed\" nima degani?",
+        "options": [
+          "Hech kimga aytmayman",
+          "Lablarim og'riyapti",
+          "Gapira olmayman"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "bus-directions",
+    "title": "Yo'l so'rash",
+    "emoji": "🚌",
+    "place": "Avtobus bekati",
+    "level": 1,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Tourist",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Local",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Excuse me, does this bus go to the museum?",
+        "uz": "Kechirasiz, bu avtobus muzeyga boradimi?"
+      },
+      {
+        "speaker": "B",
+        "en": "No, you need the number twelve.",
+        "uz": "Yo'q, sizga o'n ikkinchi avtobus kerak."
+      },
+      {
+        "speaker": "A",
+        "en": "Where can I catch it?",
+        "uz": "Uni qayerdan olsam bo'ladi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Across the street, next to the bakery.",
+        "uz": "Ko'chaning narigi tomonida, novvoyxona yonida."
+      },
+      {
+        "speaker": "A",
+        "en": "How long does it take?",
+        "uz": "Qancha vaqt ketadi?"
+      },
+      {
+        "speaker": "B",
+        "en": "About ten minutes. Get off at the fourth stop.",
+        "uz": "Taxminan o'n daqiqa. To'rtinchi bekatda tushing."
+      },
+      {
+        "speaker": "A",
+        "en": "Thank you so much!",
+        "uz": "Katta rahmat!"
+      },
+      {
+        "speaker": "B",
+        "en": "You're welcome. Enjoy the museum!",
+        "uz": "Arzimaydi. Muzey yoqsin!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Does this bus go to the museum?",
+        "uz": "Bu avtobus muzeyga boradimi?"
+      },
+      {
+        "en": "Get off at the fourth stop",
+        "uz": "To'rtinchi bekatda tushing"
+      },
+      {
+        "en": "You're welcome",
+        "uz": "Arzimaydi"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "d'you",
+        "full": "do you",
+        "example": "D'you know where it stops?",
+        "uz": "\"Do you\" savollarda \"dyu\"."
+      },
+      {
+        "form": "'bout",
+        "full": "about",
+        "example": "It's 'bout ten minutes.",
+        "uz": "\"about\" ning boshidagi \"a\" tushib qoladi."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Muzeyga qaysi avtobus boradi?",
+        "options": [
+          "2",
+          "12",
+          "20"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Qaysi bekatda tushish kerak?",
+        "options": [
+          "Ikkinchi",
+          "Uchinchi",
+          "To'rtinchi"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "dinner-guests",
+    "title": "Mehmonlar kelyapti",
+    "emoji": "🍽️",
+    "place": "Uy, oshxona",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Madina",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Sherzod",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "The guests are coming at seven. Are we ready?",
+        "uz": "Mehmonlar soat yettida keladi. Tayyormizmi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Almost. The plov needs twenty more minutes.",
+        "uz": "Deyarli. Oshga yana yigirma daqiqa kerak."
+      },
+      {
+        "speaker": "A",
+        "en": "Can you set the table? I'll make the salad.",
+        "uz": "Dasturxon yoza olasanmi? Men salat qilaman."
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. How many plates do we need?",
+        "uz": "Albatta. Nechta tarelka kerak?"
+      },
+      {
+        "speaker": "A",
+        "en": "Eight. Oh no, we're out of bread!",
+        "uz": "Sakkizta. Voy, non tugabdi!"
+      },
+      {
+        "speaker": "B",
+        "en": "No worries, I'll run to the bakery.",
+        "uz": "Xavotir olma, novvoyxonaga yugurib boraman."
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks! Hurry up, they'll be here soon.",
+        "uz": "Rahmat! Tezroq, ular hozir kelib qolishadi."
+      },
+      {
+        "speaker": "B",
+        "en": "I'll be right back.",
+        "uz": "Hozir qaytaman."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Can you set the table?",
+        "uz": "Dasturxon yoza olasanmi?"
+      },
+      {
+        "en": "We're out of bread",
+        "uz": "Non tugabdi"
+      },
+      {
+        "en": "I'll be right back",
+        "uz": "Hozir qaytaman"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "gonna",
+        "full": "going to",
+        "example": "They're gonna be here soon.",
+        "uz": "\"going to be\" — \"gonna be\"."
+      },
+      {
+        "form": "gotta",
+        "full": "got to",
+        "example": "I gotta run to the bakery.",
+        "uz": "Shoshilinch ish — \"gotta\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Mehmonlar soat nechada keladi?",
+        "options": [
+          "6",
+          "7",
+          "8"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Nima tugab qolgan?",
+        "options": [
+          "Non",
+          "Guruch",
+          "Choy"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Nechta tarelka kerak?",
+        "options": [
+          "6",
+          "8",
+          "10"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "broken-laptop",
+    "title": "Noutbuk ishlamayapti",
+    "emoji": "💻",
+    "place": "Ofis, IT bo'limi",
+    "level": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Nilufar",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "IT Support",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi, my laptop just crashed again.",
+        "uz": "Salom, noutbukim yana qotib qoldi."
+      },
+      {
+        "speaker": "B",
+        "en": "Okay. What were you doing when it happened?",
+        "uz": "Xo'p. Bu sodir bo'lganda nima qilayotgan edingiz?"
+      },
+      {
+        "speaker": "A",
+        "en": "Just a video call and a few browser tabs.",
+        "uz": "Shunchaki video qo'ng'iroq va bir nechta brauzer oynasi."
+      },
+      {
+        "speaker": "B",
+        "en": "Have you tried restarting it?",
+        "uz": "Qayta ishga tushirib ko'rdingizmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, twice. It's still really slow.",
+        "uz": "Ha, ikki marta. Hali ham juda sekin."
+      },
+      {
+        "speaker": "B",
+        "en": "Lemme check... You haven't updated it in months.",
+        "uz": "Ko'raychi... Uni oylab yangilamagansiz."
+      },
+      {
+        "speaker": "A",
+        "en": "Oops. Sorta forgot about that.",
+        "uz": "Voy. Buni biroz unutib qo'yibman."
+      },
+      {
+        "speaker": "B",
+        "en": "No worries. It'll take about twenty minutes. Back up your files first.",
+        "uz": "Hechqisi yo'q. Taxminan yigirma daqiqa ketadi. Avval fayllaringizni zaxiralang."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Have you tried restarting it?",
+        "uz": "Qayta ishga tushirib ko'rdingizmi?"
+      },
+      {
+        "en": "Back up your files",
+        "uz": "Fayllaringizni zaxiralang"
+      },
+      {
+        "en": "It'll take about twenty minutes",
+        "uz": "Taxminan yigirma daqiqa ketadi"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "sorta",
+        "full": "sort of",
+        "example": "Sorta forgot.",
+        "uz": "\"sort of\" — \"qisman, biroz\" — \"sortə\"."
+      },
+      {
+        "form": "lemme",
+        "full": "let me",
+        "example": "Lemme check.",
+        "uz": "IT mutaxassislari sevimli iborasi: \"Lemme check\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Noutbukda asosiy muammo nima edi?",
+        "options": [
+          "Oylab yangilanmagan",
+          "Ekrani singan",
+          "Batareyasi yo'q"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Yangilash qancha vaqt oladi?",
+        "options": [
+          "5 daqiqa",
+          "20 daqiqa",
+          "2 soat"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Avval nima qilish kerak?",
+        "options": [
+          "Fayllarni zaxiralash",
+          "Yangi noutbuk olish",
+          "Uyga ketish"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "restaurant-bill",
+    "title": "Hisobni bo'lish",
+    "emoji": "🧾",
+    "place": "Restoran",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Ilhom",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Gulnora",
+        "voice": "b"
+      },
+      {
+        "id": "C",
+        "name": "Waiter",
+        "voice": "a"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "That was delicious. Could we get the check, please?",
+        "uz": "Juda mazali bo'ldi. Hisobni olib kelsangiz."
+      },
+      {
+        "speaker": "C",
+        "en": "Of course. Together or separate?",
+        "uz": "Albatta. Birga yoki alohida?"
+      },
+      {
+        "speaker": "B",
+        "en": "Separate, please.",
+        "uz": "Alohida, iltimos."
+      },
+      {
+        "speaker": "A",
+        "en": "Come on, let me pay this time.",
+        "uz": "Qo'ysang-chi, bu safar men to'lay."
+      },
+      {
+        "speaker": "B",
+        "en": "No way, you paid last time!",
+        "uz": "Yo'q, o'tgan safar sen to'lagansan!"
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, okay. Let's split it, then.",
+        "uz": "Xo'p, xo'p. Unda teng bo'lamiz."
+      },
+      {
+        "speaker": "B",
+        "en": "Deal. And let's leave a good tip, the service was great.",
+        "uz": "Kelishdik. Choychaqani ham yaxshi qoldiraylik, xizmat zo'r edi."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Could we get the check?",
+        "uz": "Hisobni olib kelsangiz"
+      },
+      {
+        "en": "Let's split it",
+        "uz": "Teng bo'lamiz"
+      },
+      {
+        "en": "Leave a good tip",
+        "uz": "Yaxshi choychaqa qoldirmoq"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "c'mon",
+        "full": "come on",
+        "example": "C'mon, let me pay!",
+        "uz": "\"come on\" — \"kəmon\": \"qo'ysang-chi\", \"qani\"."
+      },
+      {
+        "form": "lemme",
+        "full": "let me",
+        "example": "Lemme pay this time.",
+        "uz": "\"let me\" — \"lemmi\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Ular hisobni qanday to'lashdi?",
+        "options": [
+          "Ilhom to'ladi",
+          "Teng bo'lishdi",
+          "Gulnora to'ladi"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Nega yaxshi choychaqa qoldirishmoqchi?",
+        "options": [
+          "Xizmat zo'r bo'lgani uchun",
+          "Ovqat arzon bo'lgani uchun",
+          "Ofitsiant tanish bo'lgani uchun"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "gym-first-day",
+    "title": "Sport zalda birinchi kun",
+    "emoji": "🏋️",
+    "place": "Sport zali",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Trainer",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Davron",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Is this your first time here?",
+        "uz": "Bu yerga birinchi marta kelishingizmi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah. I wanna get in shape, but I don't know where to start.",
+        "uz": "Ha. Formaga kirmoqchiman, lekin nimadan boshlashni bilmayman."
+      },
+      {
+        "speaker": "A",
+        "en": "No problem. Let's start with ten minutes on the bike.",
+        "uz": "Muammo yo'q. Velotrenajyorda o'n daqiqadan boshlaymiz."
+      },
+      {
+        "speaker": "B",
+        "en": "Just ten? Okay, that sounds easy.",
+        "uz": "Atigi o'nmi? Xo'p, oson eshitiladi."
+      },
+      {
+        "speaker": "A",
+        "en": "Then some light weights. Don't push too hard on day one.",
+        "uz": "Keyin yengil og'irliklar. Birinchi kuni o'zingizni haddan tashqari zo'riqtirmang."
+      },
+      {
+        "speaker": "B",
+        "en": "How often should I come?",
+        "uz": "Qanchalik tez-tez kelishim kerak?"
+      },
+      {
+        "speaker": "A",
+        "en": "Three times a week is perfect for now.",
+        "uz": "Hozircha haftada uch marta ayni muddao."
+      },
+      {
+        "speaker": "B",
+        "en": "Got it. I'm kinda excited!",
+        "uz": "Tushundim. Biroz hayajondaman!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Get in shape",
+        "uz": "Formaga kirmoq"
+      },
+      {
+        "en": "Don't push too hard",
+        "uz": "O'zingizni zo'riqtirmang"
+      },
+      {
+        "en": "How often should I come?",
+        "uz": "Qanchalik tez-tez kelishim kerak?"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "wanna",
+        "full": "want to",
+        "example": "I wanna get in shape.",
+        "uz": "Maqsad aytishda \"wanna\"."
+      },
+      {
+        "form": "kinda",
+        "full": "kind of",
+        "example": "I'm kinda excited.",
+        "uz": "\"kind of\" — his-tuyg'uni yumshatadi."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Murabbiy nimadan boshlashni aytdi?",
+        "options": [
+          "Velotrenajyorda 10 daqiqa",
+          "Og'ir shtanga",
+          "5 km yugurish"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Haftada necha marta kelish kerak?",
+        "options": [
+          "Bir",
+          "Uch",
+          "Yetti"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "rainy-day",
+    "title": "Yomg'irli kun",
+    "emoji": "🌧️",
+    "place": "Uy, ertalab",
+    "level": 1,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Aziza",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Doniyor",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Ugh, look outside. It's pouring.",
+        "uz": "Uh, tashqariga qara. Chelaklab quyyapti."
+      },
+      {
+        "speaker": "B",
+        "en": "So much for our picnic.",
+        "uz": "Piknikimiz ham shu bilan tugadi."
+      },
+      {
+        "speaker": "A",
+        "en": "What should we do instead?",
+        "uz": "Uning o'rniga nima qilamiz?"
+      },
+      {
+        "speaker": "B",
+        "en": "We could stay in and watch a movie.",
+        "uz": "Uyda qolib, film ko'rsak bo'ladi."
+      },
+      {
+        "speaker": "A",
+        "en": "Good idea. I'll make some hot chocolate.",
+        "uz": "Yaxshi fikr. Men issiq shokolad tayyorlayman."
+      },
+      {
+        "speaker": "B",
+        "en": "And I'll order pizza.",
+        "uz": "Men esa pitsa buyurtma qilaman."
+      },
+      {
+        "speaker": "A",
+        "en": "Honestly, this might be better than a picnic.",
+        "uz": "Rostini aytsam, bu piknikdan ham yaxshiroq bo'lishi mumkin."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "It's pouring",
+        "uz": "Chelaklab quyyapti"
+      },
+      {
+        "en": "So much for our picnic",
+        "uz": "Piknikimiz ham shu bilan tugadi"
+      },
+      {
+        "en": "Stay in",
+        "uz": "Uyda qolmoq"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "gonna",
+        "full": "going to",
+        "example": "It's gonna rain all day.",
+        "uz": "Ob-havo bashoratida ham \"gonna\"."
+      },
+      {
+        "form": "whaddaya",
+        "full": "what do you",
+        "example": "Whaddaya wanna do?",
+        "uz": "\"What do you want to do?\" — \"vadəyə vannə du?\""
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Ular nima qilishni rejalashtirgan edi?",
+        "options": [
+          "Piknik",
+          "Kino",
+          "Bozor"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Doniyor nima qiladi?",
+        "options": [
+          "Pitsa buyurtma qiladi",
+          "Issiq shokolad qiladi",
+          "Uxlaydi"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "pharmacy",
+    "title": "Dorixonada",
+    "emoji": "💊",
+    "place": "Dorixona",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Pharmacist",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Bobur",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hi, do you have something for a headache?",
+        "uz": "Salom, bosh og'rig'iga biror narsa bormi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Sure. Are you allergic to anything?",
+        "uz": "Albatta. Biror narsaga allergiyangiz bormi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Not that I know of.",
+        "uz": "Bilishimcha, yo'q."
+      },
+      {
+        "speaker": "A",
+        "en": "Then try these. One pill every six hours.",
+        "uz": "Unda shularni sinab ko'ring. Har olti soatda bitta tabletka."
+      },
+      {
+        "speaker": "B",
+        "en": "Can I take them on an empty stomach?",
+        "uz": "Och qoringa ichsam bo'ladimi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Better with food. And drink lots of water.",
+        "uz": "Ovqat bilan ichgan yaxshi. Ko'p suv ham iching."
+      },
+      {
+        "speaker": "B",
+        "en": "Got it. How much are they?",
+        "uz": "Tushundim. Qancha turadi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Twelve thousand. Hope you feel better!",
+        "uz": "O'n ikki ming. Tezroq tuzalib keting!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Not that I know of",
+        "uz": "Bilishimcha, yo'q"
+      },
+      {
+        "en": "On an empty stomach",
+        "uz": "Och qoringa"
+      },
+      {
+        "en": "Hope you feel better",
+        "uz": "Tuzalib keting"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "d'you",
+        "full": "do you",
+        "example": "D'you have something for a headache?",
+        "uz": "\"Do you have\" — \"dyu hev\"."
+      },
+      {
+        "form": "s'pose",
+        "full": "suppose",
+        "example": "I s'pose I'll take them.",
+        "uz": "\"suppose\" ning birinchi bo'g'ini deyarli yo'qoladi."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Tabletkani qanchalik tez-tez ichish kerak?",
+        "options": [
+          "Har 2 soatda",
+          "Har 6 soatda",
+          "Kuniga bir marta"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Tabletkani qanday ichgan ma'qul?",
+        "options": [
+          "Ovqat bilan",
+          "Och qoringa",
+          "Choy bilan"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "movie-night",
+    "title": "Kino kechasi",
+    "emoji": "🍿",
+    "place": "Uy, mehmonxona",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Kamron",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Sevara",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Okay, what are we watching tonight?",
+        "uz": "Xo'sh, bugun kechqurun nima ko'ramiz?"
+      },
+      {
+        "speaker": "B",
+        "en": "How about that new comedy? Everyone's talking about it.",
+        "uz": "Anavi yangi komediya-chi? Hamma u haqda gapiryapti."
+      },
+      {
+        "speaker": "A",
+        "en": "I've heard it's kinda silly.",
+        "uz": "Eshitishimcha, biroz bema'ni ekan."
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, what about a thriller?",
+        "uz": "Xo'p, triller-chi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Sure, but nothing too scary. I wanna sleep tonight.",
+        "uz": "Mayli, lekin juda qo'rqinchli emasi. Bugun uxlamoqchiman."
+      },
+      {
+        "speaker": "B",
+        "en": "Ha! Fine. Whatcha want to eat?",
+        "uz": "Ha! Mayli. Nima yemoqchisan?"
+      },
+      {
+        "speaker": "A",
+        "en": "Popcorn, obviously. And no spoilers!",
+        "uz": "Popkorn, albatta. Va spoyler yo'q!"
+      },
+      {
+        "speaker": "B",
+        "en": "I haven't even seen it, silly.",
+        "uz": "Men o'zim ham ko'rmaganman-ku, ahmoqcha."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Everyone's talking about it",
+        "uz": "Hamma u haqda gapiryapti"
+      },
+      {
+        "en": "Nothing too scary",
+        "uz": "Juda qo'rqinchli emasi"
+      },
+      {
+        "en": "No spoilers",
+        "uz": "Spoyler yo'q"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "whatcha",
+        "full": "what do you / what are you",
+        "example": "Whatcha want to eat?",
+        "uz": "\"What do you\" yoki \"What are you\" — \"vatchə\"."
+      },
+      {
+        "form": "wanna",
+        "full": "want to",
+        "example": "I wanna sleep tonight.",
+        "uz": "\"want to\" — \"vannə\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Kamron qanday film ko'rishni xohlamaydi?",
+        "options": [
+          "Juda qo'rqinchlisini",
+          "Komediyani",
+          "Multfilmni"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Ular nima yeyishadi?",
+        "options": [
+          "Popkorn",
+          "Pitsa",
+          "Osh"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "meeting-late-colleague",
+    "title": "Yig'ilishga kechikkan hamkasb",
+    "emoji": "⏰",
+    "place": "Ofis, yig'ilish",
+    "level": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Manager",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Ravshan",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Sorry I'm late. The metro was outta service.",
+        "uz": "Kechikkanim uchun uzr. Metro ishlamay qoldi."
+      },
+      {
+        "speaker": "A",
+        "en": "No worries. We just started.",
+        "uz": "Hechqisi yo'q. Hozirgina boshladik."
+      },
+      {
+        "speaker": "A",
+        "en": "We're talking about the new app launch.",
+        "uz": "Yangi ilovani ishga tushirish haqida gaplashyapmiz."
+      },
+      {
+        "speaker": "B",
+        "en": "Got it. Did I miss anything important?",
+        "uz": "Tushundim. Biror muhim narsani o'tkazib yubormadimmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Just the timeline. We wanna launch in March.",
+        "uz": "Faqat muddatlarni. Martda ishga tushirmoqchimiz."
+      },
+      {
+        "speaker": "B",
+        "en": "March? That's tight, but doable.",
+        "uz": "Martdami? Tig'iz, lekin uddalasa bo'ladi."
+      },
+      {
+        "speaker": "A",
+        "en": "Can your team finish the payment page by February?",
+        "uz": "Jamoangiz to'lov sahifasini fevralgacha tugata oladimi?"
+      },
+      {
+        "speaker": "B",
+        "en": "I think so. I'll check with them and get back to you.",
+        "uz": "Menimcha, ha. Ular bilan gaplashib, sizga javob beraman."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Did I miss anything important?",
+        "uz": "Biror muhim narsani o'tkazib yubormadimmi?"
+      },
+      {
+        "en": "That's tight, but doable",
+        "uz": "Tig'iz, lekin uddalasa bo'ladi"
+      },
+      {
+        "en": "get back to you",
+        "uz": "sizga keyinroq javob beraman"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "outta",
+        "full": "out of",
+        "example": "The metro was outta service.",
+        "uz": "\"out of\" — \"autə\"."
+      },
+      {
+        "form": "wanna",
+        "full": "want to",
+        "example": "We wanna launch in March.",
+        "uz": "Rejalarda \"wanna\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Ravshan nega kechikdi?",
+        "options": [
+          "Metro ishlamay qoldi",
+          "Uxlab qoldi",
+          "Kasal bo'ldi"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Ilova qachon ishga tushadi?",
+        "options": [
+          "Yanvarda",
+          "Martda",
+          "Mayda"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "\"I'll get back to you\" nima degani?",
+        "options": [
+          "Keyinroq javob beraman",
+          "Orqaga qaytaman",
+          "Sizni qaytaraman"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "apartment-viewing",
+    "title": "Kvartira ko'rish",
+    "emoji": "🏢",
+    "place": "Ijaraga kvartira",
+    "level": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Landlord",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Shahzod",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "So this is the living room. Lots of light in the morning.",
+        "uz": "Xo'sh, bu mehmonxona. Ertalab juda yorug' bo'ladi."
+      },
+      {
+        "speaker": "B",
+        "en": "It's nice. How big is the bedroom?",
+        "uz": "Yaxshi ekan. Yotoqxona qanchalik katta?"
+      },
+      {
+        "speaker": "A",
+        "en": "Big enough for a double bed and a desk.",
+        "uz": "Ikki kishilik karavot va stolga yetarli."
+      },
+      {
+        "speaker": "B",
+        "en": "And how much is the rent?",
+        "uz": "Ijara haqi qancha?"
+      },
+      {
+        "speaker": "A",
+        "en": "Four hundred a month, plus electricity.",
+        "uz": "Oyiga to'rt yuz, ustiga elektr."
+      },
+      {
+        "speaker": "B",
+        "en": "Is the heating included?",
+        "uz": "Isitish ham kiradimi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, heating and water are included.",
+        "uz": "Ha, isitish va suv kiradi."
+      },
+      {
+        "speaker": "B",
+        "en": "Okay. Can I think about it and call you tomorrow?",
+        "uz": "Xo'p. O'ylab ko'rib, ertaga qo'ng'iroq qilsam bo'ladimi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Sure, but I've got a lotta people interested.",
+        "uz": "Albatta, lekin qiziqqanlar ko'p."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Big enough for a double bed",
+        "uz": "Ikki kishilik karavotga yetarli"
+      },
+      {
+        "en": "Is the heating included?",
+        "uz": "Isitish ham kiradimi?"
+      },
+      {
+        "en": "Can I think about it?",
+        "uz": "O'ylab ko'rsam bo'ladimi?"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "lotta",
+        "full": "lot of",
+        "example": "I've got a lotta people interested.",
+        "uz": "\"a lot of\" — \"ə lattə\"."
+      },
+      {
+        "form": "gotta",
+        "full": "got to",
+        "example": "I gotta show it again at five.",
+        "uz": "\"got to\" — \"gatə\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Ijara haqi qancha?",
+        "options": [
+          "300",
+          "400",
+          "500"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Ijara haqiga nimalar kiradi?",
+        "options": [
+          "Isitish va suv",
+          "Elektr",
+          "Internet"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Shahzod qachon javob beradi?",
+        "options": [
+          "Bugun",
+          "Ertaga",
+          "Bir haftadan keyin"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "market-bargain",
+    "title": "Bozorda savdolashish",
+    "emoji": "🍉",
+    "place": "Dehqon bozori",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Seller",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Zuhra",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "How much are the tomatoes?",
+        "uz": "Pomidor qancha?"
+      },
+      {
+        "speaker": "A",
+        "en": "Fifteen thousand a kilo. They're fresh, from my garden.",
+        "uz": "Kilosi o'n besh ming. Yangi, o'zimning bog'imdan."
+      },
+      {
+        "speaker": "B",
+        "en": "Fifteen? That's a bit much. How about twelve?",
+        "uz": "O'n besh? Biroz qimmat-ku. O'n ikki bo'lsa-chi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Thirteen, and I'll add some herbs for free.",
+        "uz": "O'n uch, ustiga ko'kat bepul qo'shib beraman."
+      },
+      {
+        "speaker": "B",
+        "en": "Deal! Two kilos, please.",
+        "uz": "Kelishdik! Ikki kilo, iltimos."
+      },
+      {
+        "speaker": "A",
+        "en": "Here you go. Anything else?",
+        "uz": "Mana, oling. Yana biror narsa?"
+      },
+      {
+        "speaker": "B",
+        "en": "That's all for today, thanks.",
+        "uz": "Bugunga shu, rahmat."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "That's a bit much",
+        "uz": "Biroz qimmat-ku"
+      },
+      {
+        "en": "For free",
+        "uz": "Bepul"
+      },
+      {
+        "en": "That's all for today",
+        "uz": "Bugunga shu"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "y'know",
+        "full": "you know",
+        "example": "They're fresh, y'know.",
+        "uz": "\"you know\" — \"bilasizmi\" — \"yə nou\"."
+      },
+      {
+        "form": "gimme",
+        "full": "give me",
+        "example": "Gimme two kilos.",
+        "uz": "\"give me\" — \"gimmi\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Oxirgi narx qancha bo'ldi?",
+        "options": [
+          "12 ming",
+          "13 ming",
+          "15 ming"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Sotuvchi nimani bepul qo'shdi?",
+        "options": [
+          "Ko'kat",
+          "Piyoz",
+          "Paket"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "flight-delayed",
+    "title": "Reys kechikdi",
+    "emoji": "🛬",
+    "place": "Aeroport, kutish zali",
+    "level": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Agent",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Ulugbek",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Excuse me, is flight 284 delayed?",
+        "uz": "Kechirasiz, 284-reys kechikyaptimi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, sir. Because of the weather, it's delayed by two hours.",
+        "uz": "Ha. Ob-havo sababli ikki soatga kechikyapti."
+      },
+      {
+        "speaker": "B",
+        "en": "Two hours? I have a connecting flight in Dubai.",
+        "uz": "Ikki soat? Dubayda ulanadigan reysim bor."
+      },
+      {
+        "speaker": "A",
+        "en": "Let me check. Your next flight leaves at midnight, so you should make it.",
+        "uz": "Tekshirib ko'ray. Keyingi reysingiz yarim tunda, demak ulgurasiz."
+      },
+      {
+        "speaker": "B",
+        "en": "Okay, that's a relief. Is there anywhere to eat?",
+        "uz": "Xayriyat, yengil tortdim. Ovqatlanadigan joy bormi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Here's a meal voucher. The cafe is next to gate five.",
+        "uz": "Mana ovqat taloni. Kafe beshinchi yo'lak yonida."
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks. I betcha this happens a lot.",
+        "uz": "Rahmat. Bu tez-tez bo'lib tursa kerak."
+      },
+      {
+        "speaker": "A",
+        "en": "More than you think!",
+        "uz": "O'ylaganingizdan ham ko'p!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "It's delayed by two hours",
+        "uz": "Ikki soatga kechikyapti"
+      },
+      {
+        "en": "You should make it",
+        "uz": "Ulgurasiz"
+      },
+      {
+        "en": "That's a relief",
+        "uz": "Yengil tortdim"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "betcha",
+        "full": "bet you",
+        "example": "I betcha this happens a lot.",
+        "uz": "\"I bet you\" — \"ishonamanki\" — \"betchə\"."
+      },
+      {
+        "form": "lemme",
+        "full": "let me",
+        "example": "Lemme check.",
+        "uz": "\"let me check\" — \"lemmi chek\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Reys nega kechikdi?",
+        "options": [
+          "Ob-havo sabab",
+          "Uchuvchi kasal",
+          "Texnik nosozlik"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Ulug'bek Dubaydagi reysga ulguradimi?",
+        "options": [
+          "Ha",
+          "Yo'q",
+          "Noma'lum"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Agent Ulug'bekka nima berdi?",
+        "options": [
+          "Ovqat taloni",
+          "Yangi chipta",
+          "Mehmonxona kaliti"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "video-call-mute",
+    "title": "Video qo'ng'iroq",
+    "emoji": "🎥",
+    "place": "Onlayn yig'ilish",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Team Lead",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Akmal",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Akmal, are you there? We can't hear you.",
+        "uz": "Akmal, shu yerdamisan? Seni eshitmayapmiz."
+      },
+      {
+        "speaker": "B",
+        "en": "...Sorry! I was on mute. Can you hear me now?",
+        "uz": "...Uzr! Mikrofonim o'chiq ekan. Endi eshityapsizlarmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, loud and clear. Go ahead with your update.",
+        "uz": "Ha, aniq va tiniq. Yangiliklaringni aytaver."
+      },
+      {
+        "speaker": "B",
+        "en": "So, we fixed the login bug yesterday.",
+        "uz": "Xullas, kecha tizimga kirish xatosini tuzatdik."
+      },
+      {
+        "speaker": "A",
+        "en": "Great. Didja test it on iPhones too?",
+        "uz": "Zo'r. iPhone'larda ham sinab ko'rdingizmi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Not yet. I'm tryna get a test phone today.",
+        "uz": "Hali yo'q. Bugun sinov telefoni olishga harakat qilyapman."
+      },
+      {
+        "speaker": "A",
+        "en": "Okay. Your video is freezing a bit, by the way.",
+        "uz": "Xo'p. Aytgancha, videong biroz qotib qolyapti."
+      },
+      {
+        "speaker": "B",
+        "en": "Ugh, my Wi-Fi. I'll turn off my camera.",
+        "uz": "Uh, Wi-Fi'im. Kamerani o'chirib qo'yaman."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "I was on mute",
+        "uz": "Mikrofonim o'chiq ekan"
+      },
+      {
+        "en": "Loud and clear",
+        "uz": "Aniq va tiniq"
+      },
+      {
+        "en": "Your video is freezing",
+        "uz": "Videong qotib qolyapti"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "didja",
+        "full": "did you",
+        "example": "Didja test it?",
+        "uz": "\"Did you\" — \"didjə\"."
+      },
+      {
+        "form": "tryna",
+        "full": "trying to",
+        "example": "I'm tryna get a test phone.",
+        "uz": "\"trying to\" — juda norasmiy \"trayna\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Akmalni nega eshitishmadi?",
+        "options": [
+          "Mikrofoni o'chiq edi",
+          "Interneti yo'q edi",
+          "U uxlab qolgan"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Kecha qaysi xato tuzatildi?",
+        "options": [
+          "Tizimga kirish xatosi",
+          "To'lov xatosi",
+          "Dizayn xatosi"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "old-friend",
+    "title": "Eski do'st",
+    "emoji": "🫂",
+    "place": "Savdo markazi",
+    "level": 1,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Bahrom",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Elyor",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Elyor? Is that you?",
+        "uz": "Elyor? Senmisan?"
+      },
+      {
+        "speaker": "B",
+        "en": "Bahrom! No way! Long time no see!",
+        "uz": "Bahrom! Bo'lishi mumkin emas! Ko'rishmaganimizga ancha bo'ldi!"
+      },
+      {
+        "speaker": "A",
+        "en": "It's been like ten years! What are you up to these days?",
+        "uz": "O'n yilcha bo'ldi! Hozir nima qilyapsan?"
+      },
+      {
+        "speaker": "B",
+        "en": "I'm a teacher now. Can you believe it?",
+        "uz": "Hozir o'qituvchiman. Ishonasanmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Seriously? You used to hate school!",
+        "uz": "Rostdanmi? Maktabni yomon ko'rarding-ku!"
+      },
+      {
+        "speaker": "B",
+        "en": "I know! Life is funny. Hey, are you in a hurry?",
+        "uz": "Bilaman! Hayot qiziq. Aytgancha, shoshyapsanmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Not really. Let's grab a coffee and catch up.",
+        "uz": "Unchalik emas. Kofe ichib, bir gaplashib olaylik."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Long time no see",
+        "uz": "Ko'rishmaganimizga ancha bo'ldi"
+      },
+      {
+        "en": "What are you up to these days?",
+        "uz": "Hozir nima qilyapsan?"
+      },
+      {
+        "en": "Let's grab a coffee and catch up",
+        "uz": "Kofe ichib, gaplashib olaylik"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "useta",
+        "full": "used to",
+        "example": "You useta hate school!",
+        "uz": "\"used to\" — \"yustə\"."
+      },
+      {
+        "form": "'sup",
+        "full": "what's up",
+        "example": "'Sup, man?",
+        "uz": "Do'stlar orasida \"What's up?\" — \"sap?\""
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Ular necha yil ko'rishmagan?",
+        "options": [
+          "1",
+          "5",
+          "10"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Elyor hozir kim bo'lib ishlaydi?",
+        "options": [
+          "O'qituvchi",
+          "Shifokor",
+          "Haydovchi"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "cooking-together",
+    "title": "Birga ovqat pishirish",
+    "emoji": "🥘",
+    "place": "Uy, oshxona",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Mother",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Son",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Can you cut the onions for me?",
+        "uz": "Men uchun piyozni to'g'rab bera olasanmi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. How small?",
+        "uz": "Albatta. Qanchalik mayda?"
+      },
+      {
+        "speaker": "A",
+        "en": "Small pieces, like this. Careful, the knife's sharp.",
+        "uz": "Mana shunday mayda bo'laklar. Ehtiyot bo'l, pichoq o'tkir."
+      },
+      {
+        "speaker": "B",
+        "en": "My eyes! These onions are killing me.",
+        "uz": "Ko'zlarim! Bu piyoz meni o'ldiryapti."
+      },
+      {
+        "speaker": "A",
+        "en": "Ha! Now put them in the pan with some oil.",
+        "uz": "Ha! Endi ularni yog' bilan tovaga sol."
+      },
+      {
+        "speaker": "B",
+        "en": "Like this? It smells amazing already.",
+        "uz": "Shundaymi? Allaqachon ajoyib hid chiqyapti."
+      },
+      {
+        "speaker": "A",
+        "en": "You're a natural! Next time you can cook for us.",
+        "uz": "Senda tug'ma qobiliyat bor! Keyingi safar bizga sen ovqat qilasan."
+      },
+      {
+        "speaker": "B",
+        "en": "Let's not get carried away.",
+        "uz": "Keling, oshirib yubormaylik."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Careful, the knife's sharp",
+        "uz": "Ehtiyot bo'l, pichoq o'tkir"
+      },
+      {
+        "en": "You're a natural",
+        "uz": "Senda tug'ma qobiliyat bor"
+      },
+      {
+        "en": "Let's not get carried away",
+        "uz": "Oshirib yubormaylik"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "gonna",
+        "full": "going to",
+        "example": "You're gonna cook next time.",
+        "uz": "\"going to\" — \"gonna\"."
+      },
+      {
+        "form": "nothin'",
+        "full": "nothing (-ing tushishi)",
+        "example": "It's nothin', just onions.",
+        "uz": "So'z oxiridagi \"-ing\" ko'pincha \"-in'\" bo'lib eshitiladi."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "O'g'il nima qildi?",
+        "options": [
+          "Piyoz to'g'radi",
+          "Non yopdi",
+          "Idish yuvdi"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "\"You're a natural\" nima degani?",
+        "options": [
+          "Senda tug'ma qobiliyat bor",
+          "Sen tabiatni sevasan",
+          "Sen charchading"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "car-breakdown",
+    "title": "Mashina buzildi",
+    "emoji": "🚙",
+    "place": "Shahar tashqarisidagi yo'l",
+    "level": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Javohir",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Mechanic",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi, my car broke down on the highway near the gas station.",
+        "uz": "Salom, mashinam zapravka yaqinidagi katta yo'lda buzilib qoldi."
+      },
+      {
+        "speaker": "B",
+        "en": "What happened exactly?",
+        "uz": "Aniq nima bo'ldi?"
+      },
+      {
+        "speaker": "A",
+        "en": "It started making a weird noise, and then it just stopped.",
+        "uz": "G'alati ovoz chiqara boshladi, keyin shunchaki to'xtab qoldi."
+      },
+      {
+        "speaker": "B",
+        "en": "Okay. Can you send me your location?",
+        "uz": "Xo'p. Joylashuvingizni yubora olasizmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Sure, sending it now. How long will it take you to get here?",
+        "uz": "Albatta, hozir yuboraman. Bu yerga qancha vaqtda yetib kelasiz?"
+      },
+      {
+        "speaker": "B",
+        "en": "About forty minutes. Stay in the car and turn on your hazard lights.",
+        "uz": "Taxminan qirq daqiqa. Mashinada qoling va avariya chiroqlarini yoqing."
+      },
+      {
+        "speaker": "A",
+        "en": "Will do. I shoulda checked the engine before the trip.",
+        "uz": "Xo'p. Safardan oldin dvigatelni tekshirishim kerak edi."
+      },
+      {
+        "speaker": "B",
+        "en": "Don't worry, it happens to everyone.",
+        "uz": "Xavotir olmang, hammada bo'ladi."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "My car broke down",
+        "uz": "Mashinam buzilib qoldi"
+      },
+      {
+        "en": "Send me your location",
+        "uz": "Joylashuvingizni yuboring"
+      },
+      {
+        "en": "It happens to everyone",
+        "uz": "Hammada bo'ladi"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "shoulda",
+        "full": "should have",
+        "example": "I shoulda checked the engine.",
+        "uz": "\"should have\" — \"shudə\": afsus bildiradi."
+      },
+      {
+        "form": "'cause",
+        "full": "because",
+        "example": "It stopped 'cause of the engine.",
+        "uz": "\"because\" — \"koz\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Usta qancha vaqtda yetib keladi?",
+        "options": [
+          "14 daqiqa",
+          "40 daqiqa",
+          "4 soat"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Javohir nimadan afsuslanadi?",
+        "options": [
+          "Dvigatelni oldin tekshirmaganidan",
+          "Yolg'iz ketganidan",
+          "Kech chiqqanidan"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "deadline-stress",
+    "title": "Muddat yaqin",
+    "emoji": "📅",
+    "place": "Ofis, kechqurun",
+    "level": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Feruza",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Mansur",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "You're still here? It's almost eight.",
+        "uz": "Hali ham shu yerdamisan? Soat sakkiz bo'lay deb qoldi."
+      },
+      {
+        "speaker": "A",
+        "en": "The report is due tomorrow morning, and I'm only halfway done.",
+        "uz": "Hisobotni ertaga ertalab topshirishim kerak, men esa faqat yarmini qildim."
+      },
+      {
+        "speaker": "B",
+        "en": "Want some help? I can do the charts.",
+        "uz": "Yordam kerakmi? Diagrammalarni men qila olaman."
+      },
+      {
+        "speaker": "A",
+        "en": "Are you sure? That would save me so much time.",
+        "uz": "Ishonchingiz komilmi? Bu menga juda ko'p vaqtni tejardi."
+      },
+      {
+        "speaker": "B",
+        "en": "Totally. Just send me the data.",
+        "uz": "Albatta. Faqat menga ma'lumotlarni yubor."
+      },
+      {
+        "speaker": "A",
+        "en": "Thank you! I owe you one.",
+        "uz": "Rahmat! Senga qarzdorman."
+      },
+      {
+        "speaker": "B",
+        "en": "No problem. But next time, start a bit earlier, okay?",
+        "uz": "Arzimaydi. Lekin keyingi safar ertaroq boshla, xo'pmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yeah, I coulda started last week. Lesson learned.",
+        "uz": "Ha, o'tgan hafta boshlasam bo'lardi. Saboq bo'ldi."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "due tomorrow morning",
+        "uz": "ertaga ertalab topshirilishi kerak"
+      },
+      {
+        "en": "I owe you one",
+        "uz": "Senga qarzdorman"
+      },
+      {
+        "en": "Lesson learned",
+        "uz": "Saboq bo'ldi"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "coulda",
+        "full": "could have",
+        "example": "I coulda started last week.",
+        "uz": "\"could have\" — \"kudə\": qilsa bo'lardi."
+      },
+      {
+        "form": "wanna",
+        "full": "want to",
+        "example": "Wanna help?",
+        "uz": "\"Do you want...?\" — shunchaki \"Wanna...?\""
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Hisobot qachon topshirilishi kerak?",
+        "options": [
+          "Bugun kechqurun",
+          "Ertaga ertalab",
+          "Kelasi hafta"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Mansur nimaga yordam beradi?",
+        "options": [
+          "Diagrammalarga",
+          "Xatga",
+          "Taqdimotga"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "wrong-order",
+    "title": "Noto'g'ri buyurtma",
+    "emoji": "🛵",
+    "place": "Telefon qo'ng'irog'i",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Restaurant",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Saida",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hello, Pizza Corner, how can I help?",
+        "uz": "Allo, \"Pizza Corner\", qanday yordam bera olaman?"
+      },
+      {
+        "speaker": "B",
+        "en": "Hi, I just got my order, but it's the wrong pizza.",
+        "uz": "Salom, buyurtmamni hozirgina oldim, lekin pitsa boshqa."
+      },
+      {
+        "speaker": "A",
+        "en": "Oh, I'm sorry about that. What did you order?",
+        "uz": "Voy, uzr. Nima buyurtma qilgan edingiz?"
+      },
+      {
+        "speaker": "B",
+        "en": "A vegetarian pizza. This one has meat.",
+        "uz": "Vegetarian pitsa. Bunisida go'sht bor."
+      },
+      {
+        "speaker": "A",
+        "en": "I'm so sorry. We'll send the right one right away.",
+        "uz": "Juda uzr. To'g'risini hoziroq yuboramiz."
+      },
+      {
+        "speaker": "B",
+        "en": "How long will it take?",
+        "uz": "Qancha vaqt ketadi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Twenty minutes, and this one's on us.",
+        "uz": "Yigirma daqiqa, va bunisi biz tomondan sovg'a."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, that's very kind. Thank you.",
+        "uz": "Voy, juda mehribonlik. Rahmat."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "It's the wrong pizza",
+        "uz": "Pitsa boshqa (noto'g'ri)"
+      },
+      {
+        "en": "Right away",
+        "uz": "Hoziroq"
+      },
+      {
+        "en": "This one's on us",
+        "uz": "Bunisi biz tomondan (bepul)"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "wouldja",
+        "full": "would you",
+        "example": "Wouldja like the same pizza?",
+        "uz": "\"Would you\" — \"vudjə\"."
+      },
+      {
+        "form": "'cause",
+        "full": "because",
+        "example": "I called 'cause it's the wrong one.",
+        "uz": "\"because\" — \"koz\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Saida qanday pitsa buyurtma qilgan edi?",
+        "options": [
+          "Go'shtli",
+          "Vegetarian",
+          "Pishloqli"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "\"This one's on us\" nima degani?",
+        "options": [
+          "Bunisi bepul",
+          "Bunisi bizniki",
+          "Buni qaytaring"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "parents-call",
+    "title": "Oyimga qo'ng'iroq",
+    "emoji": "📱",
+    "place": "Telefon qo'ng'irog'i",
+    "level": 1,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Mom",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Sanjar",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hello, son! Are you eating well?",
+        "uz": "Allo, o'g'lim! Yaxshi ovqatlanyapsanmi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Hi, Mom! Yes, don't worry. How's everyone?",
+        "uz": "Salom, oyi! Ha, xavotir olmang. Hamma qalay?"
+      },
+      {
+        "speaker": "A",
+        "en": "Everyone's fine. Your dad says hi.",
+        "uz": "Hamma yaxshi. Dadang salom aytyapti."
+      },
+      {
+        "speaker": "B",
+        "en": "Tell him I say hi too. How's his back?",
+        "uz": "Unga mendan ham salom ayting. Beli qalay?"
+      },
+      {
+        "speaker": "A",
+        "en": "Much better. When are you coming home?",
+        "uz": "Ancha yaxshi. Uyga qachon kelasan?"
+      },
+      {
+        "speaker": "B",
+        "en": "Next month, for the holiday. I miss your cooking!",
+        "uz": "Kelasi oy, bayramga. Ovqatlaringizni sog'indim!"
+      },
+      {
+        "speaker": "A",
+        "en": "I'll make your favorite plov. Take care of yourself!",
+        "uz": "Sevimli oshingni qilaman. O'zingni ehtiyot qil!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Your dad says hi",
+        "uz": "Dadang salom aytyapti"
+      },
+      {
+        "en": "I miss your cooking",
+        "uz": "Ovqatlaringizni sog'indim"
+      },
+      {
+        "en": "Take care of yourself",
+        "uz": "O'zingni ehtiyot qil"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "hasta",
+        "full": "has to",
+        "example": "Dad hasta rest a lot.",
+        "uz": "\"has to\" — \"hæstə\"."
+      },
+      {
+        "form": "gonna",
+        "full": "going to",
+        "example": "I'm gonna come next month.",
+        "uz": "\"going to\" — \"gonna\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Sanjar uyga qachon keladi?",
+        "options": [
+          "Shu hafta",
+          "Kelasi oy",
+          "Yozda"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Oyisi nima qilishga va'da berdi?",
+        "options": [
+          "Sevimli oshini qilishga",
+          "Pul yuborishga",
+          "Sovg'a olishga"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "lost-tourist",
+    "title": "Adashgan sayyoh",
+    "emoji": "🗺️",
+    "place": "Eski shahar",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Tourist",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Gulbahor",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Excuse me, sorry. I think I'm lost.",
+        "uz": "Kechirasiz. Menimcha, adashib qoldim."
+      },
+      {
+        "speaker": "B",
+        "en": "No problem. Where are you trying to go?",
+        "uz": "Muammo yo'q. Qayerga bormoqchisiz?"
+      },
+      {
+        "speaker": "A",
+        "en": "The old mosque. My map app isn't working.",
+        "uz": "Qadimiy masjidga. Xarita ilovam ishlamayapti."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, it's not far. Go straight and turn left at the bakery.",
+        "uz": "E, uzoq emas. To'g'riga yuring va novvoyxonadan chapga buriling."
+      },
+      {
+        "speaker": "A",
+        "en": "Straight, then left at the bakery. Got it.",
+        "uz": "To'g'riga, keyin novvoyxonadan chapga. Tushundim."
+      },
+      {
+        "speaker": "B",
+        "en": "Then it's right across from the square. You can't miss it.",
+        "uz": "Keyin u aynan maydonning ro'parasida. Adashmaysiz."
+      },
+      {
+        "speaker": "A",
+        "en": "You've been so helpful. Thank you!",
+        "uz": "Juda katta yordam berdingiz. Rahmat!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "I think I'm lost",
+        "uz": "Menimcha, adashib qoldim"
+      },
+      {
+        "en": "Go straight and turn left",
+        "uz": "To'g'riga yuring va chapga buriling"
+      },
+      {
+        "en": "You can't miss it",
+        "uz": "Adashmaysiz (ko'rmasdan o'tib ketolmaysiz)"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "tryna",
+        "full": "trying to",
+        "example": "Where are you tryna go?",
+        "uz": "\"trying to\" — \"trayna\"."
+      },
+      {
+        "form": "c'mon",
+        "full": "come on",
+        "example": "C'mon, I'll show you.",
+        "uz": "\"come on\" — \"kəmon\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Sayyoh qayerga bormoqchi?",
+        "options": [
+          "Qadimiy masjidga",
+          "Vokzalga",
+          "Mehmonxonaga"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Qayerdan chapga burilish kerak?",
+        "options": [
+          "Banka yonidan",
+          "Novvoyxonadan",
+          "Maydondan"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "haircut",
+    "title": "Sartaroshxonada",
+    "emoji": "💈",
+    "place": "Sartaroshxona",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Barber",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Aziz",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hey, have a seat. What are we doing today?",
+        "uz": "Salom, o'tiring. Bugun nima qilamiz?"
+      },
+      {
+        "speaker": "B",
+        "en": "Just a trim, please. Not too short.",
+        "uz": "Shunchaki biroz qisqartiring. Juda kalta emas."
+      },
+      {
+        "speaker": "A",
+        "en": "Shorter on the sides?",
+        "uz": "Yonlari qisqaroqmi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, and a little off the top.",
+        "uz": "Ha, tepasidan ham ozgina oling."
+      },
+      {
+        "speaker": "A",
+        "en": "Got it. Going anywhere special?",
+        "uz": "Tushundim. Biror maxsus joyga ketyapsizmi?"
+      },
+      {
+        "speaker": "B",
+        "en": "My brother's wedding is on Saturday.",
+        "uz": "Shanba kuni akamning to'yi."
+      },
+      {
+        "speaker": "A",
+        "en": "Congrats! Don't worry, you'll look great.",
+        "uz": "Tabriklayman! Xavotir olmang, zo'r ko'rinasiz."
+      },
+      {
+        "speaker": "B",
+        "en": "Thanks. That looks perfect!",
+        "uz": "Rahmat. Juda zo'r bo'ldi!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Have a seat",
+        "uz": "O'tiring"
+      },
+      {
+        "en": "Just a trim",
+        "uz": "Shunchaki biroz qisqartiring"
+      },
+      {
+        "en": "You'll look great",
+        "uz": "Zo'r ko'rinasiz"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "gonna",
+        "full": "going to",
+        "example": "You're gonna look great.",
+        "uz": "\"going to\" — \"gonna\"."
+      },
+      {
+        "form": "whatcha",
+        "full": "what are you",
+        "example": "Whatcha doing this weekend?",
+        "uz": "\"What are you\" — \"vatchə\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Aziz qanday soch turmagini xohlaydi?",
+        "options": [
+          "Juda kalta",
+          "Biroz qisqartirish",
+          "Butunlay qirdirish"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Shanba kuni nima bo'ladi?",
+        "options": [
+          "Akasining to'yi",
+          "Ish suhbati",
+          "Futbol o'yini"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "new-neighbor",
+    "title": "Yangi qo'shni",
+    "emoji": "🏘️",
+    "place": "Zinapoya",
+    "level": 1,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Laylo",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Mark",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Hi! You must be the new neighbor. I'm Laylo, from 4B.",
+        "uz": "Salom! Siz yangi qo'shni bo'lsangiz kerak. Men Laylo, 4B'danman."
+      },
+      {
+        "speaker": "B",
+        "en": "Hi, Laylo! I'm Mark. Nice to meet you.",
+        "uz": "Salom, Laylo! Men Markman. Tanishganimdan xursandman."
+      },
+      {
+        "speaker": "A",
+        "en": "Welcome to the building! When did you move in?",
+        "uz": "Binoga xush kelibsiz! Qachon ko'chib keldingiz?"
+      },
+      {
+        "speaker": "B",
+        "en": "Just yesterday. Everything's still in boxes.",
+        "uz": "Kechagina. Hamma narsa hali qutilarda."
+      },
+      {
+        "speaker": "A",
+        "en": "If you need anything, just knock on my door.",
+        "uz": "Biror narsa kerak bo'lsa, eshigimni taqillatavering."
+      },
+      {
+        "speaker": "B",
+        "en": "That's so kind. Actually, where's the nearest supermarket?",
+        "uz": "Juda mehribonsiz. Aytgancha, eng yaqin supermarket qayerda?"
+      },
+      {
+        "speaker": "A",
+        "en": "Around the corner, next to the pharmacy.",
+        "uz": "Muyulishda, dorixona yonida."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "You must be the new neighbor",
+        "uz": "Siz yangi qo'shni bo'lsangiz kerak"
+      },
+      {
+        "en": "When did you move in?",
+        "uz": "Qachon ko'chib keldingiz?"
+      },
+      {
+        "en": "Just knock on my door",
+        "uz": "Eshigimni taqillatavering"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "d'you",
+        "full": "do you",
+        "example": "D'you need anything?",
+        "uz": "\"Do you\" — \"dyu\"."
+      },
+      {
+        "form": "ya",
+        "full": "you",
+        "example": "Nice to meet ya!",
+        "uz": "\"you\" — \"ya\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Mark qachon ko'chib keldi?",
+        "options": [
+          "Bugun",
+          "Kecha",
+          "O'tgan hafta"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Eng yaqin supermarket qayerda?",
+        "options": [
+          "Muyulishda, dorixona yonida",
+          "Shahar markazida",
+          "Ko'prik ortida"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "football-match",
+    "title": "Futbol tomosha",
+    "emoji": "⚽",
+    "place": "Uy, televizor oldida",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Behruz",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Islom",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Come on, shoot! Shoot!",
+        "uz": "Qani, ur! Ur!"
+      },
+      {
+        "speaker": "B",
+        "en": "Oh no, he missed again!",
+        "uz": "Voy, yana o'tkazib yubordi!"
+      },
+      {
+        "speaker": "A",
+        "en": "Unbelievable. He coulda scored easily.",
+        "uz": "Ishonib bo'lmaydi. Osongina gol ursa bo'lardi."
+      },
+      {
+        "speaker": "B",
+        "en": "Relax, there's still twenty minutes left.",
+        "uz": "Tinchlan, hali yigirma daqiqa bor."
+      },
+      {
+        "speaker": "A",
+        "en": "I know, but we really need this win.",
+        "uz": "Bilaman, lekin bizga bu g'alaba juda kerak."
+      },
+      {
+        "speaker": "B",
+        "en": "Goal! Yes! I told you, didn't I?",
+        "uz": "Gol! Ha! Aytdim-ku senga, a?"
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, okay, you were right. Best game ever!",
+        "uz": "Xo'p, xo'p, sen haq ekansan. Eng zo'r o'yin!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "He missed again",
+        "uz": "Yana o'tkazib yubordi"
+      },
+      {
+        "en": "There's still twenty minutes left",
+        "uz": "Hali yigirma daqiqa bor"
+      },
+      {
+        "en": "I told you",
+        "uz": "Aytdim-ku senga"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "coulda",
+        "full": "could have",
+        "example": "He coulda scored easily.",
+        "uz": "\"could have\" — \"kudə\"."
+      },
+      {
+        "form": "c'mon",
+        "full": "come on",
+        "example": "C'mon, shoot!",
+        "uz": "Hayajonda \"come on\" — \"kəmon\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "O'yin oxirigacha qancha vaqt qolgan edi?",
+        "options": [
+          "2 daqiqa",
+          "20 daqiqa",
+          "1 soat"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Oxirida nima bo'ldi?",
+        "options": [
+          "Gol urildi",
+          "O'yin to'xtatildi",
+          "Ular uxlab qolishdi"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "bank-card",
+    "title": "Bankda karta muammosi",
+    "emoji": "🏦",
+    "place": "Bank",
+    "level": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Bank Clerk",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Dilshod",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Hi, my card isn't working. The ATM keeps saying \"error\".",
+        "uz": "Salom, kartam ishlamayapti. Bankomat \"xato\" deyaveryapti."
+      },
+      {
+        "speaker": "A",
+        "en": "I'm sorry to hear that. Can I see your ID, please?",
+        "uz": "Afsus. Shaxsingizni tasdiqlovchi hujjatni ko'rsam bo'ladimi?"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure, here you go.",
+        "uz": "Albatta, mana."
+      },
+      {
+        "speaker": "A",
+        "en": "Thank you. It looks like your card was blocked.",
+        "uz": "Rahmat. Kartangiz bloklanganga o'xshaydi."
+      },
+      {
+        "speaker": "B",
+        "en": "Blocked? Why?",
+        "uz": "Bloklangan? Nega?"
+      },
+      {
+        "speaker": "A",
+        "en": "Someone entered the wrong PIN three times.",
+        "uz": "Kimdir PIN kodni uch marta noto'g'ri kiritgan."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, that was probably me. I woulda remembered it...",
+        "uz": "E, ehtimol bu men edim. Esimda qolardi deb o'ylagandim..."
+      },
+      {
+        "speaker": "A",
+        "en": "No problem. I can unblock it now, but please set a new PIN.",
+        "uz": "Muammo yo'q. Hozir blokdan chiqaraman, lekin yangi PIN o'rnating."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "My card isn't working",
+        "uz": "Kartam ishlamayapti"
+      },
+      {
+        "en": "It looks like your card was blocked",
+        "uz": "Kartangiz bloklanganga o'xshaydi"
+      },
+      {
+        "en": "Set a new PIN",
+        "uz": "Yangi PIN o'rnating"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "woulda",
+        "full": "would have",
+        "example": "I woulda remembered it.",
+        "uz": "\"would have\" — \"vudə\"."
+      },
+      {
+        "form": "gonna",
+        "full": "going to",
+        "example": "I'm gonna set a new one.",
+        "uz": "\"going to\" — \"gonna\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Karta nega bloklangan?",
+        "options": [
+          "PIN 3 marta noto'g'ri kiritilgan",
+          "Muddati tugagan",
+          "Pul yo'q"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Xodim nima qilishni so'radi?",
+        "options": [
+          "Yangi PIN o'rnatishni",
+          "Yangi karta olishni",
+          "Ertaga kelishni"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "kids-morning",
+    "title": "Ertalabki shoshilinch",
+    "emoji": "🎒",
+    "place": "Uy, ertalab",
+    "level": 1,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Dad",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Kid",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Time to get up! We're gonna be late for school.",
+        "uz": "Turish vaqti! Maktabga kechikamiz."
+      },
+      {
+        "speaker": "B",
+        "en": "Five more minutes, please...",
+        "uz": "Yana besh daqiqa, iltimos..."
+      },
+      {
+        "speaker": "A",
+        "en": "No more minutes. Brush your teeth and get dressed.",
+        "uz": "Boshqa daqiqa yo'q. Tishingni yuv va kiyin."
+      },
+      {
+        "speaker": "B",
+        "en": "Where are my socks?",
+        "uz": "Paypoqlarim qayerda?"
+      },
+      {
+        "speaker": "A",
+        "en": "On your chair, where you left them.",
+        "uz": "O'zing qoldirgan joyda, stulingda."
+      },
+      {
+        "speaker": "B",
+        "en": "Found them! Can I have cereal for breakfast?",
+        "uz": "Topdim! Nonushtaga yorma yesam bo'ladimi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Sure, but eat fast. Don't forget your backpack!",
+        "uz": "Mayli, lekin tez ye. Ryukzagingni unutma!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Time to get up",
+        "uz": "Turish vaqti"
+      },
+      {
+        "en": "Five more minutes",
+        "uz": "Yana besh daqiqa"
+      },
+      {
+        "en": "Don't forget your backpack",
+        "uz": "Ryukzagingni unutma"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "gonna",
+        "full": "going to",
+        "example": "We're gonna be late.",
+        "uz": "\"going to be late\" — \"gonna be late\"."
+      },
+      {
+        "form": "gimme",
+        "full": "give me",
+        "example": "Gimme five more minutes.",
+        "uz": "\"give me\" — \"gimmi\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Paypoqlar qayerda ekan?",
+        "options": [
+          "Stulda",
+          "Karavot ostida",
+          "Shkafda"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Bola nonushtaga nima so'radi?",
+        "options": [
+          "Yorma",
+          "Tuxum",
+          "Non"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "hiking-trip",
+    "title": "Tog'ga sayohat",
+    "emoji": "🥾",
+    "place": "Tog' yo'li",
+    "level": 2,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Nargiza",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Akbar",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "A",
+        "en": "Wait, I need a break. My legs are killing me.",
+        "uz": "To'xta, dam olishim kerak. Oyoqlarim og'rib ketdi."
+      },
+      {
+        "speaker": "B",
+        "en": "Sure, let's sit for a bit. Want some water?",
+        "uz": "Mayli, biroz o'tiraylik. Suv ichasanmi?"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, please. How far is the top?",
+        "uz": "Ha, iltimos. Cho'qqi qancha uzoqlikda?"
+      },
+      {
+        "speaker": "B",
+        "en": "About thirty minutes. The view is worth it, trust me.",
+        "uz": "Taxminan o'ttiz daqiqa. Manzara bunga arziydi, ishon."
+      },
+      {
+        "speaker": "A",
+        "en": "You said that an hour ago!",
+        "uz": "Buni bir soat oldin ham aytgan eding!"
+      },
+      {
+        "speaker": "B",
+        "en": "Ha, I know. But this time I mean it.",
+        "uz": "Ha, bilaman. Lekin bu safar rostdan."
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, let's keep going. But you're carrying the snacks.",
+        "uz": "Xo'p, davom etamiz. Lekin yeguliklarni sen ko'tarasan."
+      }
+    ],
+    "phrases": [
+      {
+        "en": "My legs are killing me",
+        "uz": "Oyoqlarim og'rib ketdi"
+      },
+      {
+        "en": "The view is worth it",
+        "uz": "Manzara bunga arziydi"
+      },
+      {
+        "en": "Let's keep going",
+        "uz": "Davom etamiz"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "'til",
+        "full": "until",
+        "example": "Let's rest 'til you're ready.",
+        "uz": "\"until\" — boshidagi \"un\" tushib, \"til\" qoladi."
+      },
+      {
+        "form": "'bout",
+        "full": "about",
+        "example": "'Bout thirty minutes.",
+        "uz": "\"about\" — \"baut\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Cho'qqigacha qancha vaqt qoldi?",
+        "options": [
+          "3 daqiqa",
+          "30 daqiqa",
+          "3 soat"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Nargiza Akbarga nima vazifa berdi?",
+        "options": [
+          "Yeguliklarni ko'tarishni",
+          "Suratga olishni",
+          "Yo'l ko'rsatishni"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "farewell-party",
+    "title": "Xayrlashuv ziyofati",
+    "emoji": "🎈",
+    "place": "Ofis ziyofati",
+    "level": 3,
+    "speakers": [
+      {
+        "id": "A",
+        "name": "Maryam",
+        "voice": "a"
+      },
+      {
+        "id": "B",
+        "name": "Colleagues",
+        "voice": "b"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "B",
+        "en": "Speech! Speech!",
+        "uz": "Nutq! Nutq!"
+      },
+      {
+        "speaker": "A",
+        "en": "Okay, okay. I'm not great at this, but here goes.",
+        "uz": "Xo'p, xo'p. Bunga unchalik usta emasman, lekin mana."
+      },
+      {
+        "speaker": "A",
+        "en": "I've worked here for six years, and I've learned so much from all of you.",
+        "uz": "Bu yerda olti yil ishladim va hammangizdan juda ko'p narsa o'rgandim."
+      },
+      {
+        "speaker": "A",
+        "en": "I'm gonna miss our coffee breaks and the Friday lunches.",
+        "uz": "Kofe tanaffuslarimiz va juma tushliklarini sog'inaman."
+      },
+      {
+        "speaker": "B",
+        "en": "We're gonna miss you too!",
+        "uz": "Biz ham seni sog'inamiz!"
+      },
+      {
+        "speaker": "A",
+        "en": "Please keep in touch. And come visit me in Seoul!",
+        "uz": "Iltimos, aloqada bo'laylik. Seulga meni ko'rgani kelinglar!"
+      },
+      {
+        "speaker": "B",
+        "en": "We will! Good luck with everything!",
+        "uz": "Kelamiz! Hamma ishingda omad!"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Here goes",
+        "uz": "Mana, boshladim"
+      },
+      {
+        "en": "Keep in touch",
+        "uz": "Aloqada bo'laylik"
+      },
+      {
+        "en": "Good luck with everything",
+        "uz": "Hamma ishingda omad"
+      }
+    ],
+    "reduced": [
+      {
+        "form": "gonna",
+        "full": "going to",
+        "example": "I'm gonna miss you.",
+        "uz": "Xayrlashuvda eng ko'p eshitiladigan ibora."
+      },
+      {
+        "form": "y'know",
+        "full": "you know",
+        "example": "I've learned so much, y'know?",
+        "uz": "Gap orasidagi \"you know\" — \"yə nou\"."
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Maryam bu yerda necha yil ishlagan?",
+        "options": [
+          "3",
+          "6",
+          "10"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Maryam qayerga ketyapti?",
+        "options": [
+          "Seulga",
+          "Tokioga",
+          "Londonga"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "U nimani sog'inishini aytdi?",
+        "options": [
+          "Kofe tanaffuslari va juma tushliklarini",
+          "Uzun yig'ilishlarni",
+          "Tirbandlikni"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+]

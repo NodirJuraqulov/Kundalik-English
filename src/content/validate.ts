@@ -1,3 +1,4 @@
+import { matchesCheck } from '../core/studio'
 import { containsTarget } from '../core/text'
 import { PARTS_OF_SPEECH, TOPIC_IDS, type DailyPhrase, type Fact, type LessonDef, type Pattern, type Scene, type TopicId, type Word } from './types'
 
@@ -84,8 +85,7 @@ export function validatePatterns(patterns: Pattern[], strict = true): Report {
     if (p.explanation && p.explanation.length > 360) warnings.push(`${at} izoh uzun (${p.explanation.length})`)
     p.examples?.forEach((e, j) => {
       if (!e.en?.trim() || !e.uz?.trim()) errors.push(`${at} misol ${j + 1} bo‘sh`)
-      const s = ` ${e.en.toLowerCase().replace(/[.,!?]/g, ' ')} `
-      if (!p.check.some((c) => s.includes(` ${c.toLowerCase()}`))) errors.push(`${at} misol ${j + 1} andozaga mos emas: "${e.en}"`)
+      if (!matchesCheck(e.en, p.check)) errors.push(`${at} misol ${j + 1} andozaga mos emas: "${e.en}"`)
       const wc = wordCount(e.en)
       if (wc < 3 || wc > 11) warnings.push(`${at} misol ${j + 1} uzunligi ${wc}`)
     })

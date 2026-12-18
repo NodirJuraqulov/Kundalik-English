@@ -1,0 +1,827 @@
+[
+  {
+    "n": 1,
+    "title": "Salom-alik sehri",
+    "emoji": "👋",
+    "topic": "basics",
+    "chunk": 0,
+    "patternId": "im-adj"
+  },
+  {
+    "n": 2,
+    "title": "Tushundim, kelishdik!",
+    "emoji": "👌",
+    "topic": "chunks",
+    "chunk": 0,
+    "patternId": "this-is"
+  },
+  {
+    "n": 3,
+    "title": "Oilam — qo'rg'onim",
+    "emoji": "👨‍👩‍👧",
+    "topic": "people",
+    "chunk": 0,
+    "patternId": "i-like"
+  },
+  {
+    "n": 4,
+    "title": "Uyim — o'z uyim",
+    "emoji": "🏠",
+    "topic": "home",
+    "chunk": 0,
+    "patternId": "i-want"
+  },
+  {
+    "n": 5,
+    "title": "Non, choy, osh",
+    "emoji": "🍞",
+    "topic": "food",
+    "chunk": 0,
+    "patternId": "i-need-to"
+  },
+  {
+    "n": 6,
+    "title": "Tong otdi!",
+    "emoji": "⏰",
+    "topic": "routine",
+    "chunk": 0,
+    "patternId": "can-you"
+  },
+  {
+    "n": 7,
+    "title": "Bugun, ertaga, kecha",
+    "emoji": "📅",
+    "topic": "time",
+    "chunk": 0,
+    "patternId": "can-i"
+  },
+  {
+    "n": 8,
+    "title": "Do'kon va narx",
+    "emoji": "🏪",
+    "topic": "shopping",
+    "chunk": 0,
+    "patternId": "do-you-have"
+  },
+  {
+    "n": 9,
+    "title": "Mashina, avtobus, metro",
+    "emoji": "🚌",
+    "topic": "transport",
+    "chunk": 0,
+    "patternId": "where-is"
+  },
+  {
+    "n": 10,
+    "title": "Ofisga xush kelibsiz",
+    "emoji": "💼",
+    "topic": "work",
+    "chunk": 0,
+    "patternId": "lets"
+  },
+  {
+    "n": 11,
+    "title": "Telefon va Wi-Fi",
+    "emoji": "📱",
+    "topic": "tech",
+    "chunk": 0,
+    "patternId": "let-me"
+  },
+  {
+    "n": 12,
+    "title": "Kayfiyat palitrasi",
+    "emoji": "🎨",
+    "topic": "feelings",
+    "chunk": 0,
+    "patternId": "there-is"
+  },
+  {
+    "n": 13,
+    "title": "Doktor, boshim og'riyapti",
+    "emoji": "🩺",
+    "topic": "health",
+    "chunk": 0,
+    "patternId": "is-there-near"
+  },
+  {
+    "n": 14,
+    "title": "Bugun havo qanday?",
+    "emoji": "🌤️",
+    "topic": "weather",
+    "chunk": 0,
+    "patternId": "how-much"
+  },
+  {
+    "n": 15,
+    "title": "Shahar bo'ylab",
+    "emoji": "🏙️",
+    "topic": "city",
+    "chunk": 0,
+    "patternId": "i-have"
+  },
+  {
+    "n": 16,
+    "title": "Bo'shmisiz?",
+    "emoji": "🗓️",
+    "topic": "plans",
+    "chunk": 0,
+    "patternId": "im-ing"
+  },
+  {
+    "n": 17,
+    "title": "Olib ket, bilib ol",
+    "emoji": "🚗",
+    "topic": "phrasal",
+    "chunk": 0,
+    "patternId": "what-are-you-doing"
+  },
+  {
+    "n": 18,
+    "title": "Katta-kichik",
+    "emoji": "🐘",
+    "topic": "describing",
+    "chunk": 0,
+    "patternId": "i-dont"
+  },
+  {
+    "n": 19,
+    "title": "Chamadonni yig'ing",
+    "emoji": "🧳",
+    "topic": "travel",
+    "chunk": 0,
+    "patternId": "do-you"
+  },
+  {
+    "n": 20,
+    "title": "Bo'sh vaqt",
+    "emoji": "🕰️",
+    "topic": "freetime",
+    "chunk": 0,
+    "patternId": "i-usually"
+  },
+  {
+    "n": 21,
+    "title": "Eng kuchli o'nta fe'l",
+    "emoji": "💪",
+    "topic": "basics",
+    "chunk": 1,
+    "patternId": "how-often"
+  },
+  {
+    "n": 22,
+    "title": "Ishlar qalay?",
+    "emoji": "🙂",
+    "topic": "chunks",
+    "chunk": 1,
+    "patternId": "i-can-cant"
+  },
+  {
+    "n": 23,
+    "title": "Bolalar, buvilar, do'stlar",
+    "emoji": "🧒",
+    "topic": "people",
+    "chunk": 1,
+    "patternId": "going-to"
+  },
+  {
+    "n": 24,
+    "title": "Zinadan balkongacha",
+    "emoji": "🪜",
+    "topic": "home",
+    "chunk": 1,
+    "patternId": "ill"
+  },
+  {
+    "n": 25,
+    "title": "Bozor savatchasi",
+    "emoji": "🧺",
+    "topic": "food",
+    "chunk": 1,
+    "patternId": "i-was"
+  },
+  {
+    "n": 26,
+    "title": "Kechqurun va uyqu",
+    "emoji": "🌙",
+    "topic": "routine",
+    "chunk": 1,
+    "patternId": "past-simple"
+  },
+  {
+    "n": 27,
+    "title": "Soat necha bo'ldi?",
+    "emoji": "🕗",
+    "topic": "time",
+    "chunk": 1,
+    "patternId": "did-you"
+  },
+  {
+    "n": 28,
+    "title": "Naqd yoki karta?",
+    "emoji": "💳",
+    "topic": "shopping",
+    "chunk": 1,
+    "patternId": "i-didnt"
+  },
+  {
+    "n": 29,
+    "title": "Bekatda kutib",
+    "emoji": "🚏",
+    "topic": "transport",
+    "chunk": 1,
+    "patternId": "have-to"
+  },
+  {
+    "n": 30,
+    "title": "Maosh va suhbat",
+    "emoji": "💰",
+    "topic": "work",
+    "chunk": 1,
+    "patternId": "dont-have-to"
+  },
+  {
+    "n": 31,
+    "title": "Xabar, qo'ng'iroq, zaryad",
+    "emoji": "🔋",
+    "topic": "tech",
+    "chunk": 1,
+    "patternId": "should"
+  },
+  {
+    "n": 32,
+    "title": "Hayron va xijolat",
+    "emoji": "😳",
+    "topic": "feelings",
+    "chunk": 1,
+    "patternId": "could-you"
+  },
+  {
+    "n": 33,
+    "title": "Dorixona va kasalxona",
+    "emoji": "💊",
+    "topic": "health",
+    "chunk": 1,
+    "patternId": "would-you-like"
+  },
+  {
+    "n": 34,
+    "title": "Yomg'ir, qor va bo'ron",
+    "emoji": "⛈️",
+    "topic": "weather",
+    "chunk": 1,
+    "patternId": "id-like"
+  },
+  {
+    "n": 35,
+    "title": "Muzey, kafe, masjid",
+    "emoji": "🕌",
+    "topic": "city",
+    "chunk": 1,
+    "patternId": "how-about"
+  },
+  {
+    "n": 36,
+    "title": "Bajonidil!",
+    "emoji": "😍",
+    "topic": "plans",
+    "chunk": 1,
+    "patternId": "why-dont-we"
+  },
+  {
+    "n": 37,
+    "title": "Chiq, qayt, kir",
+    "emoji": "🚪",
+    "topic": "phrasal",
+    "chunk": 1,
+    "patternId": "what-time"
+  },
+  {
+    "n": 38,
+    "title": "Oson-qiyin",
+    "emoji": "🧗",
+    "topic": "describing",
+    "chunk": 1,
+    "patternId": "how-long-take"
+  },
+  {
+    "n": 39,
+    "title": "Aeroportda",
+    "emoji": "🛫",
+    "topic": "travel",
+    "chunk": 1,
+    "patternId": "it-takes"
+  },
+  {
+    "n": 40,
+    "title": "Spoylersiz!",
+    "emoji": "🤐",
+    "topic": "freetime",
+    "chunk": 1,
+    "patternId": "im-looking-for"
+  },
+  {
+    "n": 41,
+    "title": "Ber, kel, ko'r, ayt",
+    "emoji": "🗣️",
+    "topic": "basics",
+    "chunk": 2,
+    "patternId": "is-it-okay"
+  },
+  {
+    "n": 42,
+    "title": "Bir daqiqa, marhamat",
+    "emoji": "⏱️",
+    "topic": "chunks",
+    "chunk": 2,
+    "patternId": "do-you-mind"
+  },
+  {
+    "n": 43,
+    "title": "Qo'shni, hamkasb, mehmon",
+    "emoji": "🏘️",
+    "topic": "people",
+    "chunk": 2,
+    "patternId": "i-think"
+  },
+  {
+    "n": 44,
+    "title": "Divan, yostiq, chiroq",
+    "emoji": "🛋️",
+    "topic": "home",
+    "chunk": 2,
+    "patternId": "i-dont-think"
+  },
+  {
+    "n": 45,
+    "title": "Sho'rva va nonushta",
+    "emoji": "🍜",
+    "topic": "food",
+    "chunk": 2,
+    "patternId": "thanks-for"
+  },
+  {
+    "n": 46,
+    "title": "Budilnik va odatlar",
+    "emoji": "📱",
+    "topic": "routine",
+    "chunk": 2,
+    "patternId": "sorry-for"
+  },
+  {
+    "n": 47,
+    "title": "Oldin, keyin, o'z vaqtida",
+    "emoji": "⏳",
+    "topic": "time",
+    "chunk": 2,
+    "patternId": "forgot-to"
+  },
+  {
+    "n": 48,
+    "title": "Kassada navbat",
+    "emoji": "🧾",
+    "topic": "shopping",
+    "chunk": 2,
+    "patternId": "too-adj"
+  },
+  {
+    "n": 49,
+    "title": "Chapga, o'ngga, to'g'riga",
+    "emoji": "🧭",
+    "topic": "transport",
+    "chunk": 2,
+    "patternId": "not-enough"
+  },
+  {
+    "n": 50,
+    "title": "Taqdimot va shartnoma",
+    "emoji": "📽️",
+    "topic": "work",
+    "chunk": 2,
+    "patternId": "comparative"
+  },
+  {
+    "n": 51,
+    "title": "Kirish va ro'yxatdan o'tish",
+    "emoji": "🔑",
+    "topic": "tech",
+    "chunk": 2,
+    "patternId": "superlative"
+  },
+  {
+    "n": 52,
+    "title": "Yengil tortdim!",
+    "emoji": "😮‍💨",
+    "topic": "feelings",
+    "chunk": 2,
+    "patternId": "just-done"
+  },
+  {
+    "n": 53,
+    "title": "Sport va parhez",
+    "emoji": "🏃",
+    "topic": "health",
+    "chunk": 2,
+    "patternId": "already-yet"
+  },
+  {
+    "n": 54,
+    "title": "To'rt fasl",
+    "emoji": "🍁",
+    "topic": "weather",
+    "chunk": 2,
+    "patternId": "ever"
+  },
+  {
+    "n": 55,
+    "title": "Manzilni toping",
+    "emoji": "📬",
+    "topic": "city",
+    "chunk": 2,
+    "patternId": "never-done"
+  },
+  {
+    "n": 56,
+    "title": "To'y va bayram",
+    "emoji": "💒",
+    "topic": "plans",
+    "chunk": 2,
+    "patternId": "used-to"
+  },
+  {
+    "n": 57,
+    "title": "Kutib turing!",
+    "emoji": "✋",
+    "topic": "phrasal",
+    "chunk": 2,
+    "patternId": "when-i-was"
+  },
+  {
+    "n": 58,
+    "title": "Samimiy va kulgili",
+    "emoji": "😄",
+    "topic": "describing",
+    "chunk": 2,
+    "patternId": "im-thinking-about"
+  },
+  {
+    "n": 59,
+    "title": "Chet elda",
+    "emoji": "🌍",
+    "topic": "travel",
+    "chunk": 2,
+    "patternId": "feel-like"
+  },
+  {
+    "n": 60,
+    "title": "Konsert va o'yin",
+    "emoji": "🎸",
+    "topic": "freetime",
+    "chunk": 2,
+    "patternId": "id-rather"
+  },
+  {
+    "n": 61,
+    "title": "Tushunish va bog'lash",
+    "emoji": "🔗",
+    "topic": "basics",
+    "chunk": 3,
+    "patternId": "if-will"
+  },
+  {
+    "n": 62,
+    "title": "Aybim, tabriklayman!",
+    "emoji": "🎉",
+    "topic": "chunks",
+    "chunk": 3,
+    "patternId": "if-i-were-you"
+  },
+  {
+    "n": 63,
+    "title": "Ism, yosh va tanishuv",
+    "emoji": "📛",
+    "topic": "people",
+    "chunk": 3,
+    "patternId": "wish-could"
+  },
+  {
+    "n": 64,
+    "title": "Oshxona va hammom",
+    "emoji": "🚿",
+    "topic": "home",
+    "chunk": 3,
+    "patternId": "do-you-know-where"
+  },
+  {
+    "n": 65,
+    "title": "Qorin och, taom mazali!",
+    "emoji": "😋",
+    "topic": "food",
+    "chunk": 3,
+    "patternId": "how-to"
+  },
+  {
+    "n": 66,
+    "title": "Sayr, it va yumushlar",
+    "emoji": "🐕",
+    "topic": "routine",
+    "chunk": 3,
+    "patternId": "not-sure-if"
+  },
+  {
+    "n": 67,
+    "title": "Haftada bir marta",
+    "emoji": "🗓️",
+    "topic": "time",
+    "chunk": 3,
+    "patternId": "what-do-you-think"
+  },
+  {
+    "n": 68,
+    "title": "Tejash va sovg'a",
+    "emoji": "🎁",
+    "topic": "shopping",
+    "chunk": 3,
+    "patternId": "whats-it-like"
+  },
+  {
+    "n": 69,
+    "title": "Uzoqmi, yaqinmi?",
+    "emoji": "🗺️",
+    "topic": "transport",
+    "chunk": 3,
+    "patternId": "it-depends"
+  },
+  {
+    "n": 70,
+    "title": "Fikr, muammo, yechim",
+    "emoji": "🧩",
+    "topic": "work",
+    "chunk": 3,
+    "patternId": "im-about-to"
+  },
+  {
+    "n": 71,
+    "title": "Ulash va video qo'ng'iroq",
+    "emoji": "🎥",
+    "topic": "tech",
+    "chunk": 3,
+    "patternId": "been-ing"
+  },
+  {
+    "n": 72,
+    "title": "Sevaman, yomon ko'raman",
+    "emoji": "❤️",
+    "topic": "feelings",
+    "chunk": 3,
+    "patternId": "make-sure"
+  },
+  {
+    "n": 73,
+    "title": "Tana a'zolari",
+    "emoji": "🦵",
+    "topic": "health",
+    "chunk": 3,
+    "patternId": "worth"
+  },
+  {
+    "n": 74,
+    "title": "Tog', daryo, dengiz",
+    "emoji": "⛰️",
+    "topic": "weather",
+    "chunk": 3,
+    "patternId": "ended-up"
+  },
+  {
+    "n": 75,
+    "title": "Oldida, orqasida, orasida",
+    "emoji": "↔️",
+    "topic": "city",
+    "chunk": 3,
+    "patternId": "supposed-to"
+  },
+  {
+    "n": 76,
+    "title": "Kechikyapman!",
+    "emoji": "🏃",
+    "topic": "plans",
+    "chunk": 3,
+    "patternId": "how-to",
+    "sceneId": "broken-laptop"
+  },
+  {
+    "n": 77,
+    "title": "Sekinroq, tezroq",
+    "emoji": "🐢",
+    "topic": "phrasal",
+    "chunk": 3,
+    "patternId": "id-like",
+    "sceneId": "restaurant-bill"
+  },
+  {
+    "n": 78,
+    "title": "Muhim va mukammal",
+    "emoji": "⭐",
+    "topic": "describing",
+    "chunk": 3,
+    "patternId": "how-often",
+    "sceneId": "gym-first-day"
+  },
+  {
+    "n": 79,
+    "title": "Plyaj va sarguzasht",
+    "emoji": "🏖️",
+    "topic": "travel",
+    "chunk": 3,
+    "patternId": "why-dont-we",
+    "sceneId": "rainy-day"
+  },
+  {
+    "n": 80,
+    "title": "Tog', baliq va shaxmat",
+    "emoji": "♟️",
+    "topic": "freetime",
+    "chunk": 3,
+    "patternId": "should",
+    "sceneId": "pharmacy"
+  },
+  {
+    "n": 81,
+    "title": "Doim, hech qachon, ba'zan",
+    "emoji": "🔁",
+    "topic": "basics",
+    "chunk": 4,
+    "patternId": "how-about",
+    "sceneId": "movie-night"
+  },
+  {
+    "n": 82,
+    "title": "Katta gap emas",
+    "emoji": "🤏",
+    "topic": "chunks",
+    "chunk": 4,
+    "patternId": "sorry-for",
+    "sceneId": "meeting-late-colleague"
+  },
+  {
+    "n": 83,
+    "title": "Uchrashuv va munosabat",
+    "emoji": "🤝",
+    "topic": "people",
+    "chunk": 4,
+    "patternId": "whats-it-like",
+    "sceneId": "apartment-viewing"
+  },
+  {
+    "n": 84,
+    "title": "Uy yumushlari va ijara",
+    "emoji": "🧹",
+    "topic": "home",
+    "chunk": 4,
+    "patternId": "how-much",
+    "sceneId": "market-bargain"
+  },
+  {
+    "n": 85,
+    "title": "Restoranda buyurtma",
+    "emoji": "🍽️",
+    "topic": "food",
+    "chunk": 4,
+    "patternId": "been-ing",
+    "sceneId": "flight-delayed"
+  },
+  {
+    "n": 86,
+    "title": "Kiyin, yech, almashtir",
+    "emoji": "👕",
+    "topic": "routine",
+    "chunk": 4,
+    "patternId": "already-yet",
+    "sceneId": "video-call-mute"
+  },
+  {
+    "n": 87,
+    "title": "Indinga va yarim tun",
+    "emoji": "🕛",
+    "topic": "time",
+    "chunk": 4,
+    "patternId": "used-to",
+    "sceneId": "old-friend"
+  },
+  {
+    "n": 88,
+    "title": "Qarz va bankomat",
+    "emoji": "🏧",
+    "topic": "shopping",
+    "chunk": 4,
+    "patternId": "make-sure",
+    "sceneId": "cooking-together"
+  },
+  {
+    "n": 89,
+    "title": "Yo'lda nima bo'ldi?",
+    "emoji": "🛞",
+    "topic": "transport",
+    "chunk": 4,
+    "patternId": "if-i-were-you",
+    "sceneId": "car-breakdown"
+  },
+  {
+    "n": 90,
+    "title": "Martaba zinapoyasi",
+    "emoji": "📈",
+    "topic": "work",
+    "chunk": 4,
+    "patternId": "have-to",
+    "sceneId": "deadline-stress"
+  },
+  {
+    "n": 91,
+    "title": "Bug, kod va dasturchi",
+    "emoji": "🐛",
+    "topic": "tech",
+    "chunk": 4,
+    "patternId": "could-you",
+    "sceneId": "wrong-order"
+  },
+  {
+    "n": 92,
+    "title": "Rostini aytsam...",
+    "emoji": "🫡",
+    "topic": "feelings",
+    "chunk": 4,
+    "patternId": "going-to",
+    "sceneId": "parents-call"
+  },
+  {
+    "n": 93,
+    "title": "Tez yordam va ko'rik",
+    "emoji": "🚑",
+    "topic": "health",
+    "chunk": 4,
+    "patternId": "do-you-know-where",
+    "sceneId": "lost-tourist"
+  },
+  {
+    "n": 94,
+    "title": "Qahraton va jazirama",
+    "emoji": "🧊",
+    "topic": "weather",
+    "chunk": 4,
+    "patternId": "would-you-like",
+    "sceneId": "haircut"
+  },
+  {
+    "n": 95,
+    "title": "Novvoyxona va poytaxt",
+    "emoji": "🥐",
+    "topic": "city",
+    "chunk": 4,
+    "patternId": "is-there-near",
+    "sceneId": "new-neighbor"
+  },
+  {
+    "n": 96,
+    "title": "So'nggi daqiqa",
+    "emoji": "⏱️",
+    "topic": "plans",
+    "chunk": 4,
+    "patternId": "comparative",
+    "sceneId": "football-match"
+  },
+  {
+    "n": 97,
+    "title": "Kirib o'ting, hal qilamiz",
+    "emoji": "🛠️",
+    "topic": "phrasal",
+    "chunk": 4,
+    "patternId": "forgot-to",
+    "sceneId": "bank-card"
+  },
+  {
+    "n": 98,
+    "title": "Ranglar olami",
+    "emoji": "🎨",
+    "topic": "describing",
+    "chunk": 4,
+    "patternId": "i-need-to",
+    "sceneId": "kids-morning"
+  },
+  {
+    "n": 99,
+    "title": "Oq yo'l!",
+    "emoji": "🛣️",
+    "topic": "travel",
+    "chunk": 4,
+    "patternId": "worth",
+    "sceneId": "hiking-trip"
+  },
+  {
+    "n": 100,
+    "title": "Popkorn tayyor",
+    "emoji": "🍿",
+    "topic": "freetime",
+    "chunk": 4,
+    "patternId": "thanks-for",
+    "sceneId": "farewell-party"
+  }
+]

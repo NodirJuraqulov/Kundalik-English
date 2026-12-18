@@ -1,0 +1,322 @@
+[
+  {
+    "id": "f01",
+    "emoji": "👌",
+    "text": "\"OK\" — dunyodagi eng tanilgan so'zlardan biri. U 1839-yilda Boston gazetasida hazil qisqartma sifatida paydo bo'lgan."
+  },
+  {
+    "id": "f02",
+    "emoji": "🔤",
+    "text": "Ingliz tilida eng ko'p ishlatiladigan so'z — \"the\". Ikkinchi o'rinlarda \"be\", \"to\", \"of\" va \"and\" turadi."
+  },
+  {
+    "id": "f03",
+    "emoji": "🗣️",
+    "text": "Kundalik og'zaki suhbatlarning katta qismi bor-yo'g'i mingga yaqin eng ko'p ishlatiladigan so'z bilan quriladi. Shuning uchun bu ilovada aynan 1000 so'z bor."
+  },
+  {
+    "id": "f04",
+    "emoji": "⌨️",
+    "text": "\"The quick brown fox jumps over the lazy dog\" gapida alifboning barcha 26 harfi bor. Shrift va klaviaturani sinashda ishlatiladi."
+  },
+  {
+    "id": "f05",
+    "emoji": "🙋",
+    "text": "\"I\" (men) — ingliz tilida doim bosh harf bilan yoziladigan yagona olmosh."
+  },
+  {
+    "id": "f06",
+    "emoji": "🧩",
+    "text": "\"Run\" va \"set\" — lug'atlardagi eng ko'p ma'noli so'zlar. Ularning har biri yuzlab ma'noga ega!"
+  },
+  {
+    "id": "f07",
+    "emoji": "📞",
+    "text": "Telefon ixtiro qilinganda \"Hello\" bilan javob berishni Tomas Edison ommalashtirgan. Aleksandr Bell esa \"Ahoy!\" deyishni taklif qilgan edi."
+  },
+  {
+    "id": "f08",
+    "emoji": "🎬",
+    "text": "Filmlardagi \"gonna\", \"wanna\" — xato emas, oddiy tez nutq. Rasmiy yozuvda esa \"going to\", \"want to\" deb yoziladi."
+  },
+  {
+    "id": "f09",
+    "emoji": "🏢",
+    "text": "Britaniyada kvartira — \"flat\", Amerikada — \"apartment\". Ikkalasini ham hamma tushunadi."
+  },
+  {
+    "id": "f10",
+    "emoji": "🍟",
+    "text": "Britaniyada \"chips\" — kartoshka fri, Amerikada esa paketdagi qarsildoq chips. Britaniyaliklar chipsni \"crisps\" deydi."
+  },
+  {
+    "id": "f11",
+    "emoji": "☔",
+    "text": "Inglizlar ob-havo haqida gapirishni yaxshi ko'radi. \"Lovely day, isn't it?\" — notanish odam bilan suhbat boshlashning eng xavfsiz yo'li."
+  },
+  {
+    "id": "f12",
+    "emoji": "🙏",
+    "text": "Ingliz tilida \"please\" juda muhim: usiz so'rov buyruqdek, hatto qo'pol eshitilishi mumkin."
+  },
+  {
+    "id": "f13",
+    "emoji": "🕐",
+    "text": "\"O'clock\" — \"of the clock\" (soat bo'yicha) iborasining qisqargan shakli."
+  },
+  {
+    "id": "f14",
+    "emoji": "👋",
+    "text": "\"Goodbye\" so'zi \"God be with you\" (Xudo yor bo'lsin) iborasining asrlar davomida qisqarishidan paydo bo'lgan."
+  },
+  {
+    "id": "f15",
+    "emoji": "💬",
+    "text": "\"How are you?\" ko'pincha shunchaki salomlashish. \"Good, thanks. You?\" degan qisqa javob yetarli."
+  },
+  {
+    "id": "f16",
+    "emoji": "🔁",
+    "text": "Ingliz tilida eng ko'p ishlatiladigan fe'llar: be, have, do, say, get, make, go, know, take, see. Ularni yaxshi bilsangiz, gaplarning yarmini qura olasiz."
+  },
+  {
+    "id": "f17",
+    "emoji": "🐛",
+    "text": "1947-yilda Garvard kompyuteri ichidan haqiqiy kuya topilgani haqida mashhur hikoya bor. Lekin muhandislar xatoni \"bug\" deb undan oldin ham atashgan."
+  },
+  {
+    "id": "f18",
+    "emoji": "🌍",
+    "text": "Ingliz tilida gaplashadiganlarning ko'pchiligi uni ona tili sifatida emas, ikkinchi til sifatida o'rgangan. Siz yolg'iz emassiz!"
+  },
+  {
+    "id": "f19",
+    "emoji": "🔊",
+    "text": "\"Read\" so'zi ikki xil o'qiladi: \"I read every day\" (rid) va \"I read it yesterday\" (red). Yozilishi bir xil!"
+  },
+  {
+    "id": "f20",
+    "emoji": "🧠",
+    "text": "Yangi so'zni bir necha kun oralab takrorlash, bir kunda o'n marta takrorlashdan samaraliroq. Bu usul \"spaced repetition\" deyiladi va bu ilova shu asosda ishlaydi."
+  },
+  {
+    "id": "f21",
+    "emoji": "😄",
+    "text": "\"LOL\" — \"laughing out loud\" (baland ovozda kulyapman). Hozir esa ko'pincha shunchaki gapni yumshatish uchun yoziladi."
+  },
+  {
+    "id": "f22",
+    "emoji": "🌞",
+    "text": "Hafta kunlari nomlari osmon jismlaridan: Sunday — quyosh kuni, Monday — oy kuni, Saturday — Saturn kuni."
+  },
+  {
+    "id": "f23",
+    "emoji": "🛍️",
+    "text": "Do'konda sotuvchi \"Can I help you?\" desa, \"I'm just looking, thanks\" — juda xushmuomala javob."
+  },
+  {
+    "id": "f24",
+    "emoji": "🧾",
+    "text": "Restoranda hisobni so'rash: AQShda \"Check, please\", Britaniyada \"Could we have the bill, please?\""
+  },
+  {
+    "id": "f25",
+    "emoji": "🍵",
+    "text": "Britaniyada \"Fancy a cuppa?\" — \"Bir piyola choy ichasizmi?\" degani. \"Cuppa\" — \"cup of tea\"ning qisqasi."
+  },
+  {
+    "id": "f26",
+    "emoji": "🌡️",
+    "text": "AQShda harorat Farengeytda o'lchanadi: 30°C taxminan 86°F. Amerikalik \"It's 90 degrees!\" desa — bu jazirama."
+  },
+  {
+    "id": "f27",
+    "emoji": "🔢",
+    "text": "Inglizlar telefon raqamida nolni ko'pincha \"oh\" deb aytadi: 505 — \"five-oh-five\"."
+  },
+  {
+    "id": "f28",
+    "emoji": "🫵",
+    "text": "Ingliz tilida \"you\" — ham \"sen\", ham \"siz\". Hurmat ohang, \"please\" va \"could you\" orqali bildiriladi."
+  },
+  {
+    "id": "f29",
+    "emoji": "🍽️",
+    "text": "\"Yoqimli ishtaha!\" ga eng yaqin ibora — \"Enjoy your meal!\". Ofitsiantlar ko'pincha qisqa qilib \"Enjoy!\" deyishadi."
+  },
+  {
+    "id": "f30",
+    "emoji": "👫",
+    "text": "\"Guys\" faqat erkaklar uchun emas: \"Hi guys!\" — aralash guruhga ham murojaat."
+  },
+  {
+    "id": "f31",
+    "emoji": "🏠",
+    "text": "\"House\" — bino, \"home\" — o'zingizni uydagidek his qiladigan joy. Shuning uchun \"I'm going home\" deyiladi, \"to my house\" emas."
+  },
+  {
+    "id": "f32",
+    "emoji": "🤧",
+    "text": "Kimdir aksirsa, \"Bless you!\" deyiladi — o'zbekchadagi \"Sog' bo'ling!\" kabi. Javob: \"Thank you!\""
+  },
+  {
+    "id": "f33",
+    "emoji": "🕰️",
+    "text": "\"a.m.\" va \"p.m.\" lotincha: ante meridiem (tushdan oldin) va post meridiem (tushdan keyin)."
+  },
+  {
+    "id": "f34",
+    "emoji": "✉️",
+    "text": "Xat oxiridagi \"P.S.\" — lotincha \"post scriptum\", ya'ni \"yozilgandan keyin\"."
+  },
+  {
+    "id": "f35",
+    "emoji": "🧩",
+    "text": "Ona tilida gaplashadiganlar rasmiy so'zlar o'rniga phrasal fe'llarni afzal ko'radi: \"find out\" — \"discover\" dan, \"give up\" — \"surrender\" dan ancha tabiiyroq."
+  },
+  {
+    "id": "f36",
+    "emoji": "📺",
+    "text": "Inglizcha subtitr bilan film ko'rish tinglab tushunishni tez yaxshilaydi: ko'z va quloq bir vaqtda ishlaydi."
+  },
+  {
+    "id": "f37",
+    "emoji": "🗺️",
+    "text": "\"Downtown\" — AQShda shahar markazi. Britaniyada buni \"city centre\" deyishadi."
+  },
+  {
+    "id": "f38",
+    "emoji": "🚇",
+    "text": "London metrosi — \"the Tube\", Nyu-York metrosi — \"the subway\". Toshkentdagidek oddiy \"metro\" ham tushuniladi."
+  },
+  {
+    "id": "f39",
+    "emoji": "🥤",
+    "text": "AQShning turli hududlarida gazli ichimlik turlicha ataladi: \"soda\", \"pop\" yoki \"coke\"."
+  },
+  {
+    "id": "f40",
+    "emoji": "🧊",
+    "text": "\"Break the ice\" — \"muzni sindirish\", ya'ni tanishuvdagi noqulaylikni yo'qotish. Bu ibora Shekspir asarlarida ham uchraydi."
+  },
+  {
+    "id": "f41",
+    "emoji": "🐈",
+    "text": "\"It's raining cats and dogs\" — darsliklarda bor, lekin hozir kam ishlatiladi. Kundalik nutqda \"It's pouring\" deyiladi."
+  },
+  {
+    "id": "f42",
+    "emoji": "🎤",
+    "text": "Inglizlar urg'uni muhim so'zlarga beradi, kichik so'zlar (to, of, and) esa \"yutib yuboriladi\". Tez nutq qiyin eshitilishining sababi shu."
+  },
+  {
+    "id": "f43",
+    "emoji": "🔡",
+    "text": "Ingliz alifbosida 26 harf bor, lekin tovushlar soni 40 dan ortiq. Shuning uchun yozilish va o'qilish ko'pincha farq qiladi."
+  },
+  {
+    "id": "f44",
+    "emoji": "🙊",
+    "text": "\"Sorry?\" — kechirim so'rash emas, \"nima dedingiz?\" ma'nosida ham ishlatiladi. Gapni eshitmay qolsangiz, shunday deng."
+  },
+  {
+    "id": "f45",
+    "emoji": "🦘",
+    "text": "\"No worries\" Avstraliyada juda mashhur va hatto \"rahmat\"ga javob sifatida ishlatiladi."
+  },
+  {
+    "id": "f46",
+    "emoji": "📲",
+    "text": "\"Text\" endi fe'l ham: \"I'll text you\" — \"sizga yozaman\". Bu messenjerdagi xabarlarga ham tegishli."
+  },
+  {
+    "id": "f47",
+    "emoji": "🍳",
+    "text": "\"Cook\" — oshpaz ham, ovqat pishirmoq ham. Britaniyada \"cooker\" esa oshpaz emas, plita!"
+  },
+  {
+    "id": "f48",
+    "emoji": "🎯",
+    "text": "\"Actually\" — \"aslida, haqiqatda\" degani. Ruschadagi \"aktualno\" (dolzarb) bilan adashtirmang."
+  },
+  {
+    "id": "f49",
+    "emoji": "📰",
+    "text": "\"Magazine\" — jurnal, do'kon emas. Do'kon — \"shop\" yoki \"store\"."
+  },
+  {
+    "id": "f50",
+    "emoji": "💗",
+    "text": "\"Sympathetic\" — \"hamdard, achinadigan\", chiroyli emas. Chiroyli odam — \"good-looking\" yoki \"attractive\"."
+  },
+  {
+    "id": "f51",
+    "emoji": "🏭",
+    "text": "\"Fabric\" — mato. Zavod esa \"factory\". Bu \"yolg'on do'stlar\" ko'pchilikni chalg'itadi."
+  },
+  {
+    "id": "f52",
+    "emoji": "🎯",
+    "text": "\"Accurate\" — \"aniq, xatosiz\". Ozoda, tartibli odam esa \"neat\" yoki \"tidy\"."
+  },
+  {
+    "id": "f53",
+    "emoji": "⏳",
+    "text": "\"Deadline\" so'zi dastlab qamoqxona atrofidagi chiziqni bildirgan. Endi esa ishdagi oxirgi muddatni."
+  },
+  {
+    "id": "f54",
+    "emoji": "🤳",
+    "text": "\"Selfie\" so'zi 2013-yilda Oxford lug'atlari tomonidan \"yil so'zi\" deb e'lon qilingan."
+  },
+  {
+    "id": "f55",
+    "emoji": "🥂",
+    "text": "Britaniyada \"Cheers!\" uch xil ma'noda: rahmat, xayr va qadah ko'targanda \"salomatlik uchun\"."
+  },
+  {
+    "id": "f56",
+    "emoji": "✈️",
+    "text": "\"Jet lag\" so'zi 1960-yillarda, reaktiv samolyotlar uzoq parvozlarni boshlaganda paydo bo'lgan."
+  },
+  {
+    "id": "f57",
+    "emoji": "👨‍👩‍👧",
+    "text": "Ingliz tilida amakivachcha, xolavachcha, ammavachcha va tog'avachcha — barchasi bitta so'z: \"cousin\"."
+  },
+  {
+    "id": "f58",
+    "emoji": "🗨️",
+    "text": "Ingliz tilida qisqa javoblar juda tabiiy: \"Do you like it?\" — \"Yes, I do.\" Shunchaki \"Yes\" ham bo'ladi, lekin \"Yes, I do\" iliqroq."
+  },
+  {
+    "id": "f59",
+    "emoji": "🙂",
+    "text": "\"I'm good\" va \"I'm well\" — kundalik nutqda ikkalasi ham \"yaxshiman\" degani. \"I'm good\" ancha keng tarqalgan."
+  },
+  {
+    "id": "f60",
+    "emoji": "🔁",
+    "text": "Yangi so'zni o'z hayotingizga bog'lab gap tuzsangiz, u xotirada ancha uzoq qoladi. Shuning uchun \"Mening gaplarim\" bo'limi bor."
+  },
+  {
+    "id": "f61",
+    "emoji": "🎙️",
+    "text": "Ovoz chiqarib gapirish so'zni eslab qolishga yordam beradi: og'iz, quloq va miya birga ishlaydi."
+  },
+  {
+    "id": "f62",
+    "emoji": "📅",
+    "text": "Amerikada sana oy bilan boshlanadi: 03/04 — 4-mart. Britaniyada esa 3-aprel. Chalkashmaslik uchun oy nomini so'z bilan yozing."
+  },
+  {
+    "id": "f63",
+    "emoji": "🧑‍🏫",
+    "text": "Ingliz tilida \"teacher\" deb murojaat qilinmaydi. O'qituvchiga ismi yoki \"Mr./Ms. + familiya\" bilan murojaat qilinadi."
+  },
+  {
+    "id": "f64",
+    "emoji": "⏰",
+    "text": "\"Half nine\" — Britaniyada \"soat to'qqiz yarim\" degani (half past nine). Amerikaliklar buni tushunmasligi mumkin!"
+  }
+]

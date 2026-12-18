@@ -116,7 +116,7 @@
     "uz": "keyinga qoldirmoq",
     "partOfSpeech": "verb",
     "topic": "plans",
-    "level": 3,
+    "level": 4,
     "emoji": "⏸️",
     "exampleEn": "Can we postpone it until next week?",
     "exampleUz": "Buni kelasi haftaga qoldirsak bo'ladimi?"
@@ -393,7 +393,7 @@
     "uz": "rejalar o'zgardi",
     "partOfSpeech": "phrase",
     "topic": "plans",
-    "level": 3,
+    "level": 4,
     "emoji": "🔀",
     "exampleEn": "Change of plans, we're meeting at six.",
     "exampleUz": "Rejalar o'zgardi, soat oltida uchrashamiz."
@@ -448,7 +448,7 @@
     "uz": "meni ham qo'shing",
     "partOfSpeech": "phrase",
     "topic": "plans",
-    "level": 3,
+    "level": 4,
     "emoji": "✋",
     "exampleEn": "A football game on Sunday? Count me in!",
     "exampleUz": "Yakshanba futbolmi? Meni ham qo'shinglar!"
@@ -481,7 +481,7 @@
     "uz": "...ga tayyor, xohishi bor",
     "partOfSpeech": "phrase",
     "topic": "plans",
-    "level": 3,
+    "level": 4,
     "emoji": "👊",
     "exampleEn": "Are you up for a walk later?",
     "exampleUz": "Keyinroq sayr qilishga xohishingiz bormi?"

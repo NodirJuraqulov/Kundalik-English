@@ -55,9 +55,17 @@ export function slotMatches(slot: SlotType, w: Word): boolean {
 }
 
 /** Foydalanuvchi o'zi yozgan gap andozaga mosmi? */
-export function usesPattern(sentence: string, pattern: Pattern): boolean {
+export function matchesCheck(sentence: string, checks: readonly string[]): boolean {
   const s = ` ${normalize(sentence)} `
-  return pattern.check.some((frag) => s.includes(` ${normalize(frag)} `) || s.includes(` ${normalize(frag)}`))
+  return checks.some((frag) => {
+    if (frag.startsWith('re:')) return new RegExp(frag.slice(3), 'i').test(s)
+    const f = normalize(frag)
+    return s.includes(` ${f} `) || s.includes(` ${f}`)
+  })
+}
+
+export function usesPattern(sentence: string, pattern: Pattern): boolean {
+  return matchesCheck(sentence, pattern.check)
 }
 
 export function capitalize(s: string): string {
