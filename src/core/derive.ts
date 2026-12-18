@@ -22,6 +22,7 @@ export interface Derived {
   level: LevelInfo
   coverage: number
   today: DayStats
+  todayKey: DayKey
 }
 
 export function lessonComplete(lesson: Lesson, cards: Record<string, SrsCard>, explicit: Set<number>): boolean {
@@ -121,5 +122,6 @@ export function derive(items: Record<string, Item>, course: Course, today: DayKe
     level: levelForXp(totalXp),
     coverage: coveragePercent(ranks, course.totalWords),
     today: days[today] ?? EMPTY_DAY,
+    todayKey: today,
   }
 }

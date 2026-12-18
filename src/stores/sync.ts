@@ -1,0 +1,70 @@
+import { create } from 'zustand'
+import { getLocal, LOCAL, setLocal } from '../data/db'
+import { isSyncConfigured } from '../data/sync/config'
+import type { SyncMeta } from '../data/sync/supabase'
+import { useProgress } from './progress'
+
+type Status = 'off' | 'signed-out' | 'idle' | 'syncing' | 'error'
+
+interface SyncStore {
+  status: Status
+  email: string | null
+  lastSyncAt: number | null
+  error: string | null
+  init: () => Promise<void>
+  syncNow: () => Promise<void>
+  signIn: (email: string) => Promise<void>
+  signOut: () => Promise<void>
+}
+
+const loadSync = () => import('../data/sync/supabase')
+
+/** Ixtiyoriy Supabase sinxronizatsiyasi. Sozlanmagan bo'lsa — butunlay o'chiq, kod ham yuklanmaydi. */
+export const useSync = create<SyncStore>((set, get) => ({
+  status: isSyncConfigured ? 'signed-out' : 'off',
+  email: null,
+  lastSyncAt: null,
+  error: null,
+  init: async () => {
+    if (!isSyncConfigured) return
+    try {
+      const m = await loadSync()
+      const session = await m.currentSession()
+      const meta = await getLocal<SyncMeta>(LOCAL.syncMeta)
+      set({ email: session?.user.email ?? null, status: session ? 'idle' : 'signed-out', lastSyncAt: meta?.lastSyncAt ?? null })
+      const client = await m.getClient()
+      client.auth.onAuthStateChange((_e, s) => {
+        set({ email: s?.user.email ?? null, status: s ? (get().status === 'syncing' ? 'syncing' : 'idle') : 'signed-out' })
+      })
+      if (session) await get().syncNow()
+    } catch (e) {
+      set({ status: 'error', error: e instanceof Error ? e.message : String(e) })
+    }
+  },
+  syncNow: async () => {
+    const st = get().status
+    if (!isSyncConfigured || st === 'syncing' || st === 'signed-out' || st === 'off' || !navigator.onLine) return
+    set({ status: 'syncing', error: null })
+    try {
+      const m = await loadSync()
+      const meta = (await getLocal<SyncMeta>(LOCAL.syncMeta)) ?? m.EMPTY_SYNC_META
+      const local = Object.values(useProgress.getState().items)
+      const res = await m.runSync(local, meta)
+      if (res.toLocal.length) await useProgress.getState().mergeIn(res.toLocal)
+      await setLocal(LOCAL.syncMeta, res.meta)
+      set({ status: 'idle', lastSyncAt: res.meta.lastSyncAt })
+    } catch (e) {
+      set({ status: 'error', error: e instanceof Error ? e.message : String(e) })
+    }
+  },
+  signIn: async (email) => {
+    const m = await loadSync()
+    await m.sendMagicLink(email)
+  },
+  signOut: async () => {
+    const m = await loadSync()
+    await m.signOut()
+    await setLocal(LOCAL.syncMeta, m.EMPTY_SYNC_META)
+    set({ status: 'signed-out', email: null, lastSyncAt: null })
+  },
+}))

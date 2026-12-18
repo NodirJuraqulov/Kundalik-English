@@ -48,6 +48,9 @@ export type Step =
 
 export type StepKind = Step['kind']
 
+/** Qadam id va bo'limsiz (qurish paytida). Union bo'yicha taqsimlanadi. */
+export type StepDraft = Step extends infer S ? (S extends Step ? Omit<S, 'id' | 'section'> : never) : never
+
 export interface StepResult {
   stepId: string
   correct: boolean | null

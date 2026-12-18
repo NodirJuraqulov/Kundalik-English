@@ -60,7 +60,8 @@ export function review(card: SrsCard | undefined, grade: Grade, now: number): Sr
     }
   }
 
-  let { ease, interval, reps, lapses } = card
+  const { lapses } = card
+  let { ease, interval, reps } = card
 
   if (grade === 0) {
     const wasLearned = reps > 0

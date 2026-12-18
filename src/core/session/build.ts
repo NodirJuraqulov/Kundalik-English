@@ -2,7 +2,7 @@ import type { Course, Lesson, Pattern, Scene, TopicId, Word } from '../../conten
 import { createRng, hashString, sample, shuffle, type Rng } from '../rng'
 import { isLearned, sortByUrgency, type SrsCard } from '../srs'
 import { blankTarget, tokenize } from '../text'
-import { SESSION_VERSION, type SessionMode, type SessionState, type Section, type Step } from './types'
+import { SESSION_VERSION, type SessionMode, type SessionState, type Section, type Step, type StepDraft } from './types'
 
 /** Sessiya qurish uchun kerak bo'lgan hamma narsa — sof funksiya, test qilinadi. */
 export interface BuildContext {
@@ -31,7 +31,7 @@ class Builder {
   steps: Step[] = []
   private n = 0
   constructor(private prefix: string) {}
-  add(section: Section, step: Omit<Step, 'id' | 'section'>) {
+  add(section: Section, step: StepDraft) {
     this.n += 1
     this.steps.push({ ...step, id: `${this.prefix}${this.n}`, section } as Step)
   }
@@ -137,7 +137,7 @@ function extraChips(ctx: BuildContext, sentence: string, n: number, rng: Rng): s
   return sample(Array.from(new Set(pool)), n, rng)
 }
 
-function uzOptionsFor(ctx: BuildContext, correctUz: string, rng: Rng, from: string[]): { options: string[]; answer: number } {
+function uzOptionsFor(_ctx: BuildContext, correctUz: string, rng: Rng, from: string[]): { options: string[]; answer: number } {
   const pool = Array.from(new Set(from.filter((u) => u !== correctUz)))
   const wrong = sample(pool, 2, rng)
   const options = shuffle([correctUz, ...wrong], rng)
@@ -195,7 +195,7 @@ function addBuilderGame(b: Builder, ctx: BuildContext, wordIds: string[], rng: R
   })
 }
 
-function gapStepFor(ctx: BuildContext, w: Word, rng: Rng): Omit<Step, 'id' | 'section'> | null {
+function gapStepFor(ctx: BuildContext, w: Word, rng: Rng): StepDraft | null {
   const blank = blankTarget(w.exampleEn, w.en)
   if (!blank) return null
   const wrong = distractorWords(ctx, w, 6, rng)
@@ -216,7 +216,7 @@ function pickScene(ctx: BuildContext, rng: Rng, preferId?: string): Scene | unde
   return fresh[0] ?? ctx.scenes[Math.floor(rng() * ctx.scenes.length)]
 }
 
-export function dialogueStepFor(ctx: BuildContext, scene: Scene, rng: Rng): Omit<Step, 'id' | 'section'> | null {
+export function dialogueStepFor(ctx: BuildContext, scene: Scene, rng: Rng): StepDraft | null {
   if (!ctx.scenes || scene.lines.length < 3) return null
   const i = 1 + Math.floor(rng() * (scene.lines.length - 2))
   const context = scene.lines.slice(Math.max(0, i - 2), i + 1).map((l) => ({ speaker: speakerName(scene, l.speaker), en: l.en, uz: l.uz }))

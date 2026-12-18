@@ -30,5 +30,6 @@ export function challengeForWeek(today: DayKey): ChallengeDef {
 export function challengeProgress(def: ChallengeDef, days: Record<DayKey, DayStats | undefined>, today: DayKey): number {
   const week = weekDays(today)
   if (def.metric === 'activeDays') return week.filter((d) => (days[d]?.xp ?? 0) > 0).length
-  return week.reduce((sum, d) => sum + (days[d]?.[def.metric] ?? 0), 0)
+  const metric = def.metric
+  return week.reduce((sum, d) => sum + (days[d]?.[metric] ?? 0), 0)
 }
