@@ -7,17 +7,42 @@ import { Splash, RouteFallback } from './Splash'
 import { UpdatePrompt } from './UpdatePrompt'
 import { useBootstrap } from './useBootstrap'
 
-const TodayPage = lazy(() => import('../features/today/TodayPage'))
-const LearnPage = lazy(() => import('../features/learn/LearnPage'))
-const TopicPage = lazy(() => import('../features/learn/TopicPage'))
-const PatternsPage = lazy(() => import('../features/patterns/PatternsPage'))
-const StudioPage = lazy(() => import('../features/patterns/StudioPage'))
-const NotebookPage = lazy(() => import('../features/patterns/NotebookPage'))
-const KinoPage = lazy(() => import('../features/kino/KinoPage'))
-const ScenePage = lazy(() => import('../features/kino/ScenePage'))
-const MePage = lazy(() => import('../features/me/MePage'))
-const SettingsPage = lazy(() => import('../features/me/SettingsPage'))
-const SessionPage = lazy(() => import('../features/session/SessionPage'))
+// Har bir sahifa alohida chunk. Joriy manzilning chunki IndexedDB ochilishi bilan parallel yuklanadi —
+// shunda birinchi ekran "IDB → keyin JS" zanjirini kutmaydi.
+const routes = {
+  today: () => import('../features/today/TodayPage'),
+  learn: () => import('../features/learn/LearnPage'),
+  topic: () => import('../features/learn/TopicPage'),
+  patterns: () => import('../features/patterns/PatternsPage'),
+  studio: () => import('../features/patterns/StudioPage'),
+  notebook: () => import('../features/patterns/NotebookPage'),
+  kino: () => import('../features/kino/KinoPage'),
+  scene: () => import('../features/kino/ScenePage'),
+  me: () => import('../features/me/MePage'),
+  settings: () => import('../features/me/SettingsPage'),
+  session: () => import('../features/session/SessionPage'),
+}
+
+function routeFor(path: string): keyof typeof routes {
+  const [first = '', second] = path.split('/').filter(Boolean)
+  if (first === 'learn') return second === 'topic' ? 'topic' : 'learn'
+  if (first === 'kino') return second ? 'scene' : 'kino'
+  if (first in routes && first !== 'today') return first as keyof typeof routes
+  return 'today'
+}
+if (typeof window !== 'undefined') void routes[routeFor(window.location.pathname)]()
+
+const TodayPage = lazy(routes.today)
+const LearnPage = lazy(routes.learn)
+const TopicPage = lazy(routes.topic)
+const PatternsPage = lazy(routes.patterns)
+const StudioPage = lazy(routes.studio)
+const NotebookPage = lazy(routes.notebook)
+const KinoPage = lazy(routes.kino)
+const ScenePage = lazy(routes.scene)
+const MePage = lazy(routes.me)
+const SettingsPage = lazy(routes.settings)
+const SessionPage = lazy(routes.session)
 
 export function App() {
   const ready = useBootstrap()
