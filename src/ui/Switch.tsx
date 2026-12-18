@@ -50,7 +50,7 @@ export function Segmented<T extends string | number>({
           onClick={() => onChange(o.value)}
           className={cn(
             'min-h-11 rounded-[11px] px-3 text-sm font-bold transition-colors',
-            o.value === value ? 'bg-surface text-ink shadow-sm' : 'text-ink-3 hover:text-ink',
+            o.value === value ? 'bg-white text-[#0c3a22] shadow-sm' : 'text-ink-3 hover:text-ink',
           )}
         >
           {o.label}

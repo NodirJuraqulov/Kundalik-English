@@ -5,29 +5,28 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /* ---------- Dizayn tokenlari ----------
- * Fon hamma joyda bir xil to'q yashil (1-rang). Kartalar — oq (2-rang), aksent/CTA — mandarin (3-rang).
- * Fon ustidagi matn tokenlari oq; karta va "soft" yuzalar ichida tokenlar avtomatik to'q rangga o'tadi
- * (pastdagi "yuzalar" bloki) — shu sabab komponentlar bir xil klasslardan foydalanadi.
+ * 1-rang — to'q yashil: fon hamma joyda bir xil (#0C3A22), kartalar biroz ochroq yashil.
+ * 2-rang — oq: matn va faol tanlovlar. 3-rang — mandarin: asosiy tugmalar, aksent va faol menyu.
  */
 :root {
-  color-scheme: light;
+  color-scheme: dark;
   --bg: #0c3a22;
   --bg-deep: #082c19;
-  --surface: #ffffff;
-  --surface-2: rgb(255 255 255 / 0.1);
-  --surface-3: rgb(255 255 255 / 0.18);
+  --surface: #155232;
+  --surface-2: rgb(255 255 255 / 0.08);
+  --surface-3: rgb(255 255 255 / 0.16);
   --ink: #ffffff;
   --ink-2: rgb(255 255 255 / 0.88);
-  --ink-3: rgb(255 255 255 / 0.74);
-  --line: rgb(255 255 255 / 0.16);
-  --line-strong: rgb(255 255 255 / 0.3);
+  --ink-3: rgb(255 255 255 / 0.72);
+  --line: rgb(255 255 255 / 0.13);
+  --line-strong: rgb(255 255 255 / 0.26);
 
-  --brand: #166534;
-  --brand-hover: #14532d;
-  --brand-soft: rgb(255 255 255 / 0.14);
-  --brand-ink: #ffd3a3;
-  --on-brand: #ffffff;
-  --brand-edge: #0b3b1e;
+  --brand: #f28c28;
+  --brand-hover: #f79a3e;
+  --brand-soft: rgb(242 140 40 / 0.18);
+  --brand-ink: #ffcf9e;
+  --on-brand: #2a1400;
+  --brand-edge: #b35a0c;
   --frame: #0c3a22;
   --frame-ink: #ffffff;
   --frame-ink-2: rgb(255 255 255 / 0.8);
@@ -37,79 +36,34 @@
   --cta-ink: #2a1400;
   --cta-edge: #b35a0c;
 
-  --leaf: #1f8a4c;
-  --leaf-soft: #dcf3e4;
-  --leaf-ink: #166534;
-  --sun: #f28c28;
-  --sun-soft: #ffead5;
-  --sun-ink: #8a4300;
-  --sky: #2563a8;
-  --sky-soft: #dde9f9;
-  --sky-ink: #1d4f86;
-  --berry: #be2f49;
-  --berry-soft: #fbe1e6;
-  --berry-ink: #9a2239;
-  --plum: #6c3fa3;
-  --plum-soft: #ece2f8;
-  --plum-ink: #55307f;
+  --leaf: #46c97f;
+  --leaf-soft: #1f6b42;
+  --leaf-ink: #c2f5d6;
+  --sun: #f7a04b;
+  --sun-soft: #5c3812;
+  --sun-ink: #ffd3a8;
+  --sky: #86baf5;
+  --sky-soft: #1d4a6b;
+  --sky-ink: #cfe4fb;
+  --berry: #ff8a9e;
+  --berry-soft: #6b2635;
+  --berry-ink: #ffd0d8;
+  --plum: #c3a2f5;
+  --plum-soft: #46315f;
+  --plum-ink: #e6d7fc;
 
-  --shadow-sm: 0 1px 2px rgb(4 30 16 / 0.18), 0 1px 1px rgb(4 30 16 / 0.12);
-  --shadow-md: 0 1px 2px rgb(4 30 16 / 0.16), 0 10px 26px -10px rgb(4 30 16 / 0.45);
-  --shadow-lg: 0 2px 6px rgb(4 30 16 / 0.2), 0 26px 50px -16px rgb(4 30 16 / 0.6);
+  --shadow-sm: 0 1px 2px rgb(2 20 10 / 0.3);
+  --shadow-md: 0 1px 2px rgb(2 20 10 / 0.25), 0 10px 26px -10px rgb(2 20 10 / 0.55);
+  --shadow-lg: 0 2px 6px rgb(2 20 10 / 0.3), 0 26px 50px -16px rgb(2 20 10 / 0.7);
   --ring: #ffb15c;
 }
 
+/* Tungi rejim — xuddi shu uslub, biroz xiraroq */
 .dark {
-  color-scheme: dark;
-  --surface: #222b28;
-  --sun-soft: #4a2c0e;
-  --sun-ink: #ffc08a;
-  --leaf-soft: #145c35;
-  --leaf-ink: #a6efc4;
-  --sky-soft: #173a5c;
-  --sky-ink: #b9d6f8;
-  --berry-soft: #5a1f2b;
-  --berry-ink: #ffc0cb;
-  --plum-soft: #3b2a55;
-  --plum-ink: #dcc8fa;
-}
-
-/* Yuzalar bazaviy qatlamda: utilita klasslari (text-*) ustun turadi, ichidagi matn esa to'q rangni meros oladi */
-@layer base {
-/* Yuzalar (oq kartalar va yumshoq rangli bloklar) ichida — to'q matn */
-.bg-surface,
-[class*='bg-surface/'],
-[class*='-soft'] {
-  --surface-2: #f2f7f4;
-  --surface-3: #e1eae4;
-  --ink: #13201a;
-  --ink-2: #3f5248;
-  --ink-3: #5a6b61;
-  --line: #dfe8e2;
-  --line-strong: #c5d3ca;
-  --brand-soft: #dcefe3;
-  --brand-ink: #14532d;
-  --ring: #166534;
-  color: var(--ink);
-}
-
-/* Tungi rejim: fon o'sha to'q yashil, kartalar esa grafit-kulrang va matn och */
-.dark .bg-surface,
-.dark [class*='bg-surface/'],
-.dark [class*='-soft'] {
-  --surface-2: #2c3733;
-  --surface-3: #37443f;
-  --ink: #f1f5f3;
-  --ink-2: #ccd6d1;
-  --ink-3: #a3b1aa;
-  --line: #34403b;
-  --line-strong: #46534d;
-  --brand-soft: #1e4a33;
-  --brand-ink: #9ee6b9;
-  --ring: #ffb15c;
-  color: var(--ink);
-}
-
+  --bg: #082d1a;
+  --bg-deep: #062313;
+  --surface: #0f4428;
+  --frame: #082d1a;
 }
 
 @theme inline {

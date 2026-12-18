@@ -36,7 +36,7 @@ export function useBootstrap(): boolean {
   useEffect(() => {
     const dark = theme === 'dark' || (theme === 'system' && systemDark)
     document.documentElement.classList.toggle('dark', dark)
-    document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute('content', '#0C3A22'))
+    document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute('content', dark ? '#082D1A' : '#0C3A22'))
   }, [theme, systemDark])
 
   useEffect(() => configureFeedback({ sound, haptics }), [sound, haptics])

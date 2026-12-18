@@ -110,7 +110,7 @@ function TopBar({ pathname }: { pathname: string }) {
 
 function BottomBar({ pathname }: { pathname: string }) {
   return (
-    <nav aria-label="Asosiy navigatsiya" className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-surface/95 pb-safe backdrop-blur-md sm:hidden">
+    <nav aria-label="Asosiy navigatsiya" className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-bg/95 pb-safe backdrop-blur-md sm:hidden">
       <ul className="mx-auto grid max-w-lg grid-cols-5">
         {NAV.map((item) => {
           const active = item.match(pathname)

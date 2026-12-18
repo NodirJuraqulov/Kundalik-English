@@ -17,7 +17,7 @@ export function GaplarNav() {
           to={l.to}
           end={l.end}
           className={({ isActive }) =>
-            cn('flex min-h-11 items-center justify-center rounded-[12px] px-2 text-center text-sm font-bold transition-colors sm:text-[0.9375rem]', isActive ? 'bg-surface text-ink shadow-sm' : 'text-ink-3 hover:text-ink')
+            cn('flex min-h-11 items-center justify-center rounded-[12px] px-2 text-center text-sm font-bold transition-colors sm:text-[0.9375rem]', isActive ? 'bg-white text-[#0c3a22] shadow-sm' : 'text-ink-3 hover:text-ink')
           }
         >
           {l.label}

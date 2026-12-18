@@ -23,7 +23,7 @@ export function WeeklyChart({ days, today, goalXp = 40 }: { days: Record<DayKey,
             <div key={d} className="flex h-full flex-1 flex-col items-center justify-end gap-1.5">
               <span className={cn('text-[0.6875rem] font-bold tabular', v ? 'text-ink-2' : 'text-transparent')}>{v}</span>
               <div
-                className={cn('w-full max-w-9 rounded-t-[8px] rounded-b-[4px] transition-[height] duration-700', v ? (isToday ? 'bg-brand' : 'bg-sun') : future ? 'bg-surface-2' : 'bg-surface-3')}
+                className={cn('w-full max-w-9 rounded-t-[8px] rounded-b-[4px] transition-[height] duration-700', v ? (isToday ? 'bg-brand' : 'bg-white/65') : future ? 'bg-surface-2' : 'bg-surface-3')}
                 style={{ height: `${h}%` }}
               />
               <span className={cn('text-xs font-bold', isToday ? 'text-brand-ink' : 'text-ink-3')}>{LABELS[i]}</span>
