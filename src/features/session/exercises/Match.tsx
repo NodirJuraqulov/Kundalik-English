@@ -52,6 +52,8 @@ export function Match({ step, submit, locked }: ExerciseProps<MatchStep>) {
     return (
       <button
         key={`${side}-${id}`}
+        data-pair={id}
+        data-side={side}
         type="button"
         disabled={isDone || locked}
         lang={side === 'l' ? 'en' : undefined}

@@ -18,13 +18,11 @@ export function Switch({ checked, onChange, label, description, disabled }: { ch
         aria-checked={checked}
         disabled={disabled}
         onClick={() => onChange(!checked)}
-        className={cn(
-          'relative inline-flex h-8 w-[3.25rem] shrink-0 items-center rounded-full p-1 transition-colors duration-200 disabled:opacity-40',
-          'after:absolute after:-inset-2 after:content-[""]',
-          checked ? 'bg-leaf' : 'bg-surface-3',
-        )}
+        className="group inline-flex min-h-11 min-w-14 shrink-0 items-center justify-center rounded-full disabled:opacity-40"
       >
-        <span className={cn('size-6 rounded-full bg-white shadow-sm transition-transform duration-200', checked && 'translate-x-5')} />
+        <span className={cn('inline-flex h-8 w-[3.25rem] items-center rounded-full p-1 transition-colors duration-200', checked ? 'bg-brand' : 'bg-surface-3')}>
+          <span className={cn('size-6 rounded-full bg-white shadow-sm transition-transform duration-200', checked && 'translate-x-5')} />
+        </span>
       </button>
     </div>
   )

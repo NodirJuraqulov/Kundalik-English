@@ -10,8 +10,8 @@ mkdirSync(join(root, 'public/icons'), { recursive: true })
 const targets = [
   { file: 'public/icons/icon-192.png', size: 192, pad: 0, bg: 'transparent' },
   { file: 'public/icons/icon-512.png', size: 512, pad: 0, bg: 'transparent' },
-  { file: 'public/icons/icon-maskable-512.png', size: 512, pad: 0.12, bg: '#C8441C' },
-  { file: 'public/apple-touch-icon.png', size: 180, pad: 0.06, bg: '#C8441C' },
+  { file: 'public/icons/icon-maskable-512.png', size: 512, pad: 0.12, bg: '#0C3A22' },
+  { file: 'public/apple-touch-icon.png', size: 180, pad: 0.06, bg: '#0C3A22' },
 ]
 
 const browser = await chromium.launch()

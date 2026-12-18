@@ -48,7 +48,7 @@ export function Toaster() {
   )
 }
 
-const COLORS = ['#F06A3B', '#FFC94A', '#2FB57A', '#4D8FE0', '#E8577A', '#9C6BDB']
+const COLORS = ['#166534', '#F28C28', '#FFFFFF', '#3FBF73', '#FFB15C', '#0B3B1E']
 
 /** Yengil canvas konfetti — kutubxonasiz; harakat kamaytirilgan bo'lsa ko'rsatilmaydi. */
 export function ConfettiHost() {

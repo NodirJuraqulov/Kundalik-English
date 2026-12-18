@@ -101,7 +101,7 @@ export default function MePage() {
                   title={`${day}: ${xp} XP`}
                   className={cn(
                     'aspect-square rounded-[6px]',
-                    future ? 'bg-transparent' : frozen.has(day) ? 'bg-sky-soft ring-1 ring-sky/40' : xp >= 60 ? 'bg-brand' : xp >= 20 ? 'bg-brand/60' : xp > 0 ? 'bg-brand/30' : 'bg-surface-3',
+                    future ? 'bg-transparent' : frozen.has(day) ? 'bg-sky-soft ring-1 ring-sky/40' : xp >= 60 ? 'bg-brand' : xp >= 20 ? 'bg-brand/65' : xp > 0 ? 'bg-brand/35' : 'bg-surface-3',
                     day === d.todayKey && 'ring-2 ring-ink',
                   )}
                 />

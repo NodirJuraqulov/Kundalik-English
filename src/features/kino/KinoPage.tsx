@@ -50,7 +50,7 @@ export default function KinoPage() {
           <p className="mt-1 text-sm text-ink-2">gonna, wanna, gotta, lemme…</p>
         </Card>
         {next && (
-          <Link to={`/kino/${next.id}`} className="flex items-center gap-4 rounded-[20px] bg-gradient-to-br from-berry to-brand p-5 text-white shadow-md transition-transform hover:-translate-y-0.5 sm:col-span-2 lg:col-span-1 dark:text-[#1f1a15]">
+          <Link to={`/kino/${next.id}`} className="flex items-center gap-4 rounded-[20px] bg-cta p-5 text-cta-ink shadow-md transition-transform hover:-translate-y-0.5 sm:col-span-2 lg:col-span-1">
             <span className="text-5xl" aria-hidden>{next.emoji}</span>
             <span className="min-w-0">
               <span className="block text-sm font-bold opacity-90">Navbatdagi sahna</span>

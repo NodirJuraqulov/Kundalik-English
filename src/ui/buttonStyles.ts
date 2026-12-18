@@ -5,7 +5,7 @@ export type Size = 'md' | 'lg' | 'sm'
 
 const variants: Record<Variant, string> = {
   primary:
-    'bg-brand text-on-brand shadow-[0_3px_0_0_var(--brand-ink)] hover:bg-brand-hover active:translate-y-[2px] active:shadow-[0_1px_0_0_var(--brand-ink)]',
+    'bg-cta text-cta-ink shadow-[0_3px_0_0_var(--cta-edge)] hover:bg-cta-hover active:translate-y-[2px] active:shadow-[0_1px_0_0_var(--cta-edge)]',
   success:
     'bg-leaf text-white dark:text-[#0f1d15] shadow-[0_3px_0_0_var(--leaf-ink)] hover:brightness-105 active:translate-y-[2px] active:shadow-[0_1px_0_0_var(--leaf-ink)]',
   secondary:

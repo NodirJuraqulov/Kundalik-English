@@ -54,10 +54,6 @@ export default function TodayPage() {
           <p className="text-sm font-bold text-ink-3 sm:text-base">{GREETING(h)} 👋</p>
           <h1 className="mt-1 text-[2rem] font-extrabold leading-tight sm:text-[2.5rem]">Bugun nima qilamiz?</h1>
         </div>
-        <Link to="/me" className="flex shrink-0 items-center gap-1.5 rounded-full border border-line bg-surface px-3 py-2 shadow-sm lg:hidden" aria-label={`Streak: ${d.streak.current} kun`}>
-          <Flame className={cn('size-5', d.streak.status === 'done-today' ? 'animate-flame text-brand' : 'text-ink-3')} aria-hidden />
-          <span className="font-extrabold tabular">{d.streak.current}</span>
-        </Link>
       </header>
 
       <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-8 2xl:grid-cols-[minmax(0,1fr)_400px]">
@@ -92,10 +88,10 @@ export default function TodayPage() {
                     onClick={() => void start(mode)}
                     className={cn(
                       'group relative flex items-center gap-4 rounded-[22px] border-2 bg-surface p-4 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md active:translate-y-0 sm:flex-col sm:items-start sm:p-5',
-                      rec ? 'border-brand shadow-[0_4px_0_0_var(--brand-ink)]' : 'border-line',
+                      rec ? 'border-brand shadow-[0_4px_0_0_var(--brand-edge)]' : 'border-line',
                     )}
                   >
-                    {rec && <span className="absolute -top-3 right-4 rounded-full bg-brand px-2.5 py-0.5 text-xs font-extrabold text-on-brand">Hozir uchun</span>}
+                    {rec && <span className="absolute -top-3 right-4 rounded-full bg-sun px-2.5 py-0.5 text-xs font-extrabold text-[#2a1400]">Hozir uchun</span>}
                     <span className={cn('grid size-14 shrink-0 place-items-center rounded-[16px] text-3xl', tone)} aria-hidden>
                       {info.emoji}
                     </span>
@@ -189,7 +185,7 @@ export default function TodayPage() {
               </div>
             </div>
             <div className="mt-4 flex items-start gap-3 rounded-[16px] bg-surface-2 p-3">
-              <Flame className={cn('mt-0.5 size-6 shrink-0', d.streak.status === 'done-today' ? 'text-brand' : 'text-ink-3')} aria-hidden />
+              <Flame className={cn('mt-0.5 size-6 shrink-0', d.streak.status === 'done-today' ? 'text-sun' : 'text-ink-3')} aria-hidden />
               <div className="min-w-0 flex-1">
                 <p className="font-extrabold">{d.streak.current} kunlik streak</p>
                 <p className="text-sm text-ink-2">{streakMessage(d.streak)}</p>
@@ -215,7 +211,7 @@ export default function TodayPage() {
           </Card>
 
           <Card className="p-5">
-            <SectionTitle action={<Link to="/me" className="text-sm font-bold text-brand-ink hover:underline">Batafsil</Link>}>Bu hafta</SectionTitle>
+            <SectionTitle action={<Link to="/me" className="-my-2 inline-flex min-h-11 items-center px-1 text-sm font-bold text-brand-ink hover:underline">Batafsil</Link>}>Bu hafta</SectionTitle>
             <WeeklyChart days={d.days} today={d.todayKey} />
           </Card>
 

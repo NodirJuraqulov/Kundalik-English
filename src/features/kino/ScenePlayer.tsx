@@ -109,7 +109,7 @@ export function ScenePlayer({ scene, onComplete, embedded = false }: { scene: Sc
       <ol className="flex items-center gap-2" aria-label="Sahna bosqichlari">
         {steps.map((s, i) => (
           <li key={s.id} className="flex flex-1 items-center gap-2">
-            <span className={cn('h-1.5 flex-1 rounded-full', i <= phaseIndex ? 'bg-brand' : 'bg-surface-3')} />
+            <span className={cn('h-1.5 flex-1 rounded-full', i <= phaseIndex ? 'bg-sun' : 'bg-surface-3')} />
             <span className={cn('text-xs font-bold', i === phaseIndex ? 'text-brand-ink' : 'text-ink-3')} aria-current={i === phaseIndex ? 'step' : undefined}>
               {s.label}
             </span>

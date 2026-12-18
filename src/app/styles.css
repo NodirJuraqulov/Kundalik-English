@@ -4,32 +4,45 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* ---------- Dizayn tokenlari ---------- */
+/* ---------- Dizayn tokenlari ----------
+ * Fon hamma joyda bir xil to'q yashil (1-rang). Kartalar — oq (2-rang), aksent/CTA — mandarin (3-rang).
+ * Fon ustidagi matn tokenlari oq; karta va "soft" yuzalar ichida tokenlar avtomatik to'q rangga o'tadi
+ * (pastdagi "yuzalar" bloki) — shu sabab komponentlar bir xil klasslardan foydalanadi.
+ */
 :root {
   color-scheme: light;
-  --bg: #fbf6ee;
-  --bg-deep: #f3eadc;
+  --bg: #0c3a22;
+  --bg-deep: #082c19;
   --surface: #ffffff;
-  --surface-2: #f6efe4;
-  --surface-3: #ede3d4;
-  --ink: #1f1a15;
-  --ink-2: #554a40;
-  --ink-3: #6f6358;
-  --line: #e6dccd;
-  --line-strong: #d3c5b2;
+  --surface-2: rgb(255 255 255 / 0.1);
+  --surface-3: rgb(255 255 255 / 0.18);
+  --ink: #ffffff;
+  --ink-2: rgb(255 255 255 / 0.88);
+  --ink-3: rgb(255 255 255 / 0.74);
+  --line: rgb(255 255 255 / 0.16);
+  --line-strong: rgb(255 255 255 / 0.3);
 
-  --brand: #c8441c;
-  --brand-hover: #b23a15;
-  --brand-soft: #fde6da;
-  --brand-ink: #9a3412;
+  --brand: #166534;
+  --brand-hover: #14532d;
+  --brand-soft: rgb(255 255 255 / 0.14);
+  --brand-ink: #ffd3a3;
   --on-brand: #ffffff;
+  --brand-edge: #0b3b1e;
+  --frame: #0c3a22;
+  --frame-ink: #ffffff;
+  --frame-ink-2: rgb(255 255 255 / 0.8);
 
-  --leaf: #1d7a4b;
-  --leaf-soft: #dcf2e5;
-  --leaf-ink: #155c38;
-  --sun: #f2b01e;
-  --sun-soft: #fff0c4;
-  --sun-ink: #7a5300;
+  --cta: #f28c28;
+  --cta-hover: #f79a3e;
+  --cta-ink: #2a1400;
+  --cta-edge: #b35a0c;
+
+  --leaf: #1f8a4c;
+  --leaf-soft: #dcf3e4;
+  --leaf-ink: #166534;
+  --sun: #f28c28;
+  --sun-soft: #ffead5;
+  --sun-ink: #8a4300;
   --sky: #2563a8;
   --sky-soft: #dde9f9;
   --sky-ink: #1d4f86;
@@ -40,51 +53,63 @@
   --plum-soft: #ece2f8;
   --plum-ink: #55307f;
 
-  --shadow-sm: 0 1px 2px rgb(68 44 20 / 0.06), 0 1px 1px rgb(68 44 20 / 0.04);
-  --shadow-md: 0 1px 2px rgb(68 44 20 / 0.05), 0 8px 24px -10px rgb(68 44 20 / 0.18);
-  --shadow-lg: 0 2px 6px rgb(68 44 20 / 0.06), 0 24px 48px -16px rgb(68 44 20 / 0.28);
-  --ring: #c8441c;
+  --shadow-sm: 0 1px 2px rgb(4 30 16 / 0.18), 0 1px 1px rgb(4 30 16 / 0.12);
+  --shadow-md: 0 1px 2px rgb(4 30 16 / 0.16), 0 10px 26px -10px rgb(4 30 16 / 0.45);
+  --shadow-lg: 0 2px 6px rgb(4 30 16 / 0.2), 0 26px 50px -16px rgb(4 30 16 / 0.6);
+  --ring: #ffb15c;
 }
 
 .dark {
   color-scheme: dark;
-  --bg: #14100d;
-  --bg-deep: #0f0c0a;
-  --surface: #1e1915;
-  --surface-2: #27211c;
-  --surface-3: #332b25;
-  --ink: #f6eee4;
-  --ink-2: #d2c4b5;
-  --ink-3: #ad9f91;
-  --line: #3a3029;
-  --line-strong: #4b3f36;
+  --surface: #222b28;
+  --sun-soft: #4a2c0e;
+  --sun-ink: #ffc08a;
+  --leaf-soft: #145c35;
+  --leaf-ink: #a6efc4;
+  --sky-soft: #173a5c;
+  --sky-ink: #b9d6f8;
+  --berry-soft: #5a1f2b;
+  --berry-ink: #ffc0cb;
+  --plum-soft: #3b2a55;
+  --plum-ink: #dcc8fa;
+}
 
-  --brand: #ff7f50;
-  --brand-hover: #ff936b;
-  --brand-soft: #3d2117;
-  --brand-ink: #ffb393;
-  --on-brand: #1f1a15;
+/* Yuzalar bazaviy qatlamda: utilita klasslari (text-*) ustun turadi, ichidagi matn esa to'q rangni meros oladi */
+@layer base {
+/* Yuzalar (oq kartalar va yumshoq rangli bloklar) ichida — to'q matn */
+.bg-surface,
+[class*='bg-surface/'],
+[class*='-soft'] {
+  --surface-2: #f2f7f4;
+  --surface-3: #e1eae4;
+  --ink: #13201a;
+  --ink-2: #3f5248;
+  --ink-3: #5a6b61;
+  --line: #dfe8e2;
+  --line-strong: #c5d3ca;
+  --brand-soft: #dcefe3;
+  --brand-ink: #14532d;
+  --ring: #166534;
+  color: var(--ink);
+}
 
-  --leaf: #4fcf8f;
-  --leaf-soft: #153424;
-  --leaf-ink: #8ce5b6;
-  --sun: #ffc94a;
-  --sun-soft: #3a2d0c;
-  --sun-ink: #ffd877;
-  --sky: #7cb2f3;
-  --sky-soft: #142a44;
-  --sky-ink: #a9cdf7;
-  --berry: #ff8197;
-  --berry-soft: #3e1820;
-  --berry-ink: #ffadbb;
-  --plum: #b994f1;
-  --plum-soft: #2b1f3d;
-  --plum-ink: #d3bbf7;
+/* Tungi rejim: fon o'sha to'q yashil, kartalar esa grafit-kulrang va matn och */
+.dark .bg-surface,
+.dark [class*='bg-surface/'],
+.dark [class*='-soft'] {
+  --surface-2: #2c3733;
+  --surface-3: #37443f;
+  --ink: #f1f5f3;
+  --ink-2: #ccd6d1;
+  --ink-3: #a3b1aa;
+  --line: #34403b;
+  --line-strong: #46534d;
+  --brand-soft: #1e4a33;
+  --brand-ink: #9ee6b9;
+  --ring: #ffb15c;
+  color: var(--ink);
+}
 
-  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
-  --shadow-md: 0 1px 2px rgb(0 0 0 / 0.35), 0 10px 28px -12px rgb(0 0 0 / 0.6);
-  --shadow-lg: 0 2px 6px rgb(0 0 0 / 0.4), 0 28px 56px -18px rgb(0 0 0 / 0.75);
-  --ring: #ff9b74;
 }
 
 @theme inline {
@@ -92,6 +117,12 @@
   --font-display: 'Bricolage Grotesque Variable', 'Nunito Variable', system-ui, sans-serif;
 
   --color-bg: var(--bg);
+  --color-frame: var(--frame);
+  --color-cta: var(--cta);
+  --color-cta-hover: var(--cta-hover);
+  --color-cta-ink: var(--cta-ink);
+  --color-frame-ink: var(--frame-ink);
+  --color-frame-ink-2: var(--frame-ink-2);
   --color-bg-deep: var(--bg-deep);
   --color-surface: var(--surface);
   --color-surface-2: var(--surface-2);
@@ -175,10 +206,11 @@
   html {
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
-    background: var(--bg);
+    background: var(--frame);
   }
   body {
-    @apply bg-bg text-ink font-sans antialiased;
+    @apply text-ink font-sans antialiased;
+    background: var(--frame);
     font-size: 16px;
     line-height: 1.5;
     min-height: 100dvh;

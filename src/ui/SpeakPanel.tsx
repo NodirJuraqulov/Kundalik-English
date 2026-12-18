@@ -158,8 +158,8 @@ function MicButton({ active, onClick, label, stopIcon }: { active: boolean; onCl
       onClick={onClick}
       aria-label={label}
       className={cn(
-        'relative grid size-24 place-items-center rounded-full text-white shadow-lg transition-transform active:scale-95 dark:text-[#1f1a15]',
-        active ? 'bg-berry' : 'bg-brand',
+        'relative grid size-24 place-items-center rounded-full shadow-lg transition-transform active:scale-95',
+        active ? 'bg-berry text-white' : 'bg-cta text-cta-ink',
       )}
     >
       {active && <span className="absolute inset-0 animate-ping rounded-full bg-berry/40 motion-reduce:hidden" aria-hidden />}

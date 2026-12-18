@@ -114,7 +114,7 @@ function Player({ session, onFinished }: { session: SessionState; onFinished: (f
           <IconButton label="Chiqish" onClick={() => setConfirmExit(true)}>
             <X />
           </IconButton>
-          <ProgressBar value={pct} label="Sessiya jarayoni" className="h-3 flex-1" tone={session.bonus ? 'sun' : 'leaf'} />
+          <ProgressBar value={pct} label="Sessiya jarayoni" className="h-3 flex-1" tone="sun" />
           <span className="flex min-w-16 items-center justify-end gap-1 font-extrabold tabular text-sun-ink" aria-label={`${session.xp} XP`}>
             <Flame className="size-5 text-sun" aria-hidden /> {session.xp}
           </span>
@@ -126,7 +126,7 @@ function Player({ session, onFinished }: { session: SessionState; onFinished: (f
           {info.emoji} {SECTION_LABELS[step.section]}
           {session.bonus && <span className="ml-2 rounded-full bg-sun-soft px-2 py-0.5 text-sun-ink">2x XP</span>}
         </p>
-        <div key={step.id} className="flex flex-1 animate-rise flex-col">
+        <div key={step.id} className="flex flex-1 animate-rise flex-col" data-step-kind={step.kind} data-testid="step">
           <StepView step={step} submit={submit} locked={locked} />
         </div>
       </main>
