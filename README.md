@@ -4,6 +4,7 @@ Kundalik inglizchani qayta jonlantiruvchi shaxsiy PWA. Har kuni 3–30 daqiqa: s
 
 - **Kontent:** 1000 so‘z, 75 gap andozasi, 100 dars (4 bosqich), 40 ta original kino sahnasi, 35 ta tez nutq shakli (*gonna*, *wanna*, *lemme*…), 60 ta kun iborasi, 64 ta qiziqarli fakt.
 - **Mashg‘ulot rejimlari:** ⚡ Tezkor (3–5 daq), ☕ Tanaffus (10–15 daq), 🛋️ Uyda (25–30 daq). Har bir sessiyani yarmida qoldirib, keyin davom ettirish mumkin.
+- **Manzil:** https://kundalik-ingliz.vercel.app
 - **Ishlash tartibi:** internetsiz ishlaydi, ma’lumotlar faqat telefoningizda saqlanadi. Bulutga sinxronlash ixtiyoriy.
 
 ---
@@ -67,17 +68,22 @@ Bir nechta qurilmada (telefon + kompyuter) ishlatmoqchi bo‘lsangiz:
 
 Sinxronlash har bir yozuv bo‘yicha “oxirgi o‘zgartirish yutadi” (LWW) qoidasi bilan ishlaydi. Kunlik faollik esa maydonlar bo‘yicha birlashtiriladi, shuning uchun ikki qurilmada qilingan mashqlar yo‘qolmaydi. Supabase sozlanmagan bo‘lsa, bu bo‘lim umuman ko‘rinmaydi.
 
-## 6. Cloudflare Pages’ga joylash (o‘zingiz bajarasiz)
+## 6. Internetdagi manzil (Vercel)
 
-> Bu loyihada deploy avtomatik **ishga tushirilmagan**. Sinab ko‘rganingizdan keyin, xohlasangiz, o‘zingiz bajarasiz.
+Ilova joylangan: **https://kundalik-ingliz.vercel.app**
+
+Kodni o‘zgartirgandan keyin yangi versiyani chiqarish:
 
 ```bash
-npx wrangler login                     # bir marta, brauzer orqali
-npx wrangler pages project create kundalik-ingliz --production-branch main   # bir marta
-npm run deploy                         # build + wrangler pages deploy dist
+npx vercel login          # faqat birinchi marta yoki boshqa kompyuterda
+npm run deploy:vercel     # Vercel serverida build qilib, production'ga chiqaradi
 ```
 
-SPA marshrutlari uchun `public/_redirects` fayli tayyor (`/* /index.html 200`). Supabase ishlatilsa, env o‘zgaruvchilari build paytida kerak: `.env.local` kompyuteringizda bo‘lsa, `npm run deploy` ularni o‘zi oladi.
+- Sozlamalar `vercel.json` da: SPA marshrutlari, `assets/` uchun uzoq kesh, `sw.js` uchun `no-cache`.
+- Ochiq turgan ilovalarda pastda “Yangilash” tugmasi paydo bo‘ladi.
+- Supabase ishlatilsa, `VITE_SUPABASE_URL` va `VITE_SUPABASE_ANON_KEY` ni Vercel loyihasining **Settings → Environment Variables** bo‘limiga qo‘shing va qayta deploy qiling.
+
+Muqobil: Cloudflare Pages (`npx wrangler login`, keyin `npm run deploy`). SPA uchun `public/_redirects` tayyor.
 
 ## 7. Buyruqlar
 

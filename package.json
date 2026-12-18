@@ -24,7 +24,8 @@
     "predev": "npm run content:build",
     "prebuild": "npm run content:build",
     "pretest": "npm run content:build",
-    "pretypecheck": "npm run content:build"
+    "pretypecheck": "npm run content:build",
+    "deploy:vercel": "npx --yes vercel deploy --prod"
   },
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.3.2",

@@ -12,3 +12,5 @@ audit/*.png
 *.log
 .DS_Store
 node_modules/.tmp
+.vercel
+.env*
