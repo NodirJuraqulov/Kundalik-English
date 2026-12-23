@@ -5,7 +5,7 @@ Spetsifikatsiyada ochiq qolgan joylar bo‘yicha qabul qilingan qarorlar va ular
 ## Loyiha va jarayon
 
 1. **Papka.** Ishchi katalog (`/Users/admin`) bo‘sh emas edi, shuning uchun loyiha alohida `kundalik-ingliz/` papkasida yaratildi va o‘z git repozitoriysiga ega.
-2. **Deploy.** Dastlab deploy qilinmagan edi (talab bo‘yicha). Keyin foydalanuvchi so‘rovi bilan Vercel’ga joylandi: https://kundalik-ingliz.vercel.app. Netlify akkaunti bloklangani uchun Vercel tanlandi. Sozlamalar `vercel.json` da; Cloudflare uchun `npm run deploy` va `_redirects` ham saqlangan.
+2. **Deploy.** Dastlab deploy qilinmagan edi (talab bo‘yicha). Keyin foydalanuvchi so‘rovi bilan Vercel’ga joylandi: https://kundalik-ingliz.vercel.app. Netlify akkaunti bloklangani uchun Vercel tanlandi. Vercel GitHub repoga (`NodirJuraqulov/Kundalik-English`) ulangan: `main`ga push avtomatik production deploy. Sozlamalar `vercel.json` da; Cloudflare uchun `npm run deploy` va `_redirects` ham saqlangan.
 3. **Versiyalar.** Vite 8, React 19, TypeScript 5.9 (strict + `noUncheckedIndexedAccess`), Tailwind 4 (CSS tokenlari + `@theme inline`), vite-plugin-pwa 2 (`injectManifest`), Zustand 5, idb 8, React Router 7, Vitest, Playwright.
 
 ## Arxitektura (qatlamlar)

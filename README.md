@@ -72,12 +72,11 @@ Sinxronlash har bir yozuv bo‘yicha “oxirgi o‘zgartirish yutadi” (LWW) qo
 
 Ilova joylangan: **https://kundalik-ingliz.vercel.app**
 
-Kodni o‘zgartirgandan keyin yangi versiyani chiqarish:
+Vercel loyihasi GitHub repoga ulangan: **https://github.com/NodirJuraqulov/Kundalik-English**
 
-```bash
-npx vercel login          # faqat birinchi marta yoki boshqa kompyuterda
-npm run deploy:vercel     # Vercel serverida build qilib, production'ga chiqaradi
-```
+- `main` branch’ga har bir push → Vercel o‘zi build qilib, production’ga chiqaradi (1–2 daqiqa).
+- Boshqa branch’ga push → alohida sinov (preview) havolasi yaratiladi, asosiy sayt o‘zgarmaydi.
+- Qo‘lda chiqarish kerak bo‘lsa: `npx vercel login`, keyin `npm run deploy:vercel`.
 
 - Sozlamalar `vercel.json` da: SPA marshrutlari, `assets/` uchun uzoq kesh, `sw.js` uchun `no-cache`.
 - Ochiq turgan ilovalarda pastda “Yangilash” tugmasi paydo bo‘ladi.
