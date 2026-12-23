@@ -14,3 +14,4 @@ audit/*.png
 node_modules/.tmp
 .vercel
 .env*
+.idea
