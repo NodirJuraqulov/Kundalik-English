@@ -23,20 +23,51 @@ export async function currentSession(): Promise<Session | null> {
   return data.session
 }
 
-export async function sendMagicLink(email: string): Promise<void> {
-  const c = await getClient()
-  const { error } = await c.auth.signInWithOtp({ email, options: { emailRedirectTo: `${location.origin}/settings` } })
-  if (error) throw error
+/** Supabase xato kodlarini foydalanuvchiga tushunarli o'zbekcha matnga aylantiradi. */
+function authError(e: { code?: string; message: string; status?: number }): Error {
+  const map: Record<string, string> = {
+    invalid_credentials: 'Email yoki parol noto‘g‘ri.',
+    user_already_exists: 'Bu email bilan hisob allaqachon bor — “Kirish”ni tanlang.',
+    email_exists: 'Bu email bilan hisob allaqachon bor — “Kirish”ni tanlang.',
+    weak_password: 'Parol juda oddiy: kamida 8 belgi bo‘lsin.',
+    email_address_invalid: 'Email manzili noto‘g‘ri.',
+    over_email_send_rate_limit: 'Juda ko‘p xat so‘raldi. Birozdan keyin urinib ko‘ring.',
+    over_request_rate_limit: 'Juda ko‘p urinish. Birozdan keyin qayta urinib ko‘ring.',
+    same_password: 'Yangi parol eskisidan farq qilishi kerak.',
+  }
+  return new Error((e.code && map[e.code]) || 'Ulanib bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.')
 }
 
 /**
- * Emaildagi 6 xonali kod bilan kirish. iPhone'da o'rnatilgan PWA va Safari xotirasi alohida —
- * havola Safari'da ochilib qoladi, kod esa ilovaning o'zida kiritiladi.
+ * Kirish email + parol bilan: xat yoki havola shart emas, shuning uchun telefonga o'rnatilgan
+ * PWA ichida ham ishlaydi (iPhone'da PWA va Safari xotirasi alohida).
  */
-export async function verifyEmailCode(email: string, code: string): Promise<void> {
+export async function signInWithPassword(email: string, password: string): Promise<void> {
   const c = await getClient()
-  const { error } = await c.auth.verifyOtp({ email, token: code, type: 'email' })
-  if (error) throw error
+  const { error } = await c.auth.signInWithPassword({ email, password })
+  if (error) throw authError(error)
+}
+
+export async function signUpWithPassword(email: string, password: string): Promise<void> {
+  const c = await getClient()
+  const { data, error } = await c.auth.signUp({ email, password })
+  if (error) throw authError(error)
+  // Mavjud email uchun Supabase xato o'rniga identitisiz foydalanuvchi qaytaradi
+  if (data.user && data.user.identities?.length === 0) throw authError({ code: 'user_already_exists', message: '' })
+  if (!data.session) throw new Error('Hisob yaratildi, lekin kirib bo‘lmadi. “Kirish” orqali urinib ko‘ring.')
+}
+
+/** Parolni tiklash xati. Havola ochilgach PASSWORD_RECOVERY hodisasi keladi va yangi parol so'raladi. */
+export async function sendPasswordReset(email: string): Promise<void> {
+  const c = await getClient()
+  const { error } = await c.auth.resetPasswordForEmail(email, { redirectTo: `${location.origin}/settings` })
+  if (error) throw authError(error)
+}
+
+export async function updatePassword(password: string): Promise<void> {
+  const c = await getClient()
+  const { error } = await c.auth.updateUser({ password })
+  if (error) throw authError(error)
 }
 
 export async function signOut(): Promise<void> {

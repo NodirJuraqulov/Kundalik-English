@@ -18,11 +18,22 @@ Foydalanuvchi “professional arxitektura” so‘ragani uchun qatlamlar qat’i
 - `stores/`: Zustand. Progress yagona `items` ro‘yxatidan hosil qilinadi (`derive()`): streak, XP, daraja, statistika, qamrov — saqlanmaydi, hisoblanadi.
 - `features/`: har bir bo‘lim alohida chunk (code-split). Joriy manzil chunki IndexedDB ochilishi bilan parallel oldindan yuklanadi (LCP uchun).
 
+## Sinxronlash (Supabase)
+
+- **Kirish usuli — email + parol**, tasdiqlash xatisiz.
+  - Magic link iPhone’ga o‘rnatilgan PWA’da ishlamaydi: havola Safari’da ochiladi, xotira esa alohida.
+  - Bepul rejada standart email xizmati bilan xat shablonini (6 xonali kod) o‘zgartirib bo‘lmaydi.
+  - Parolni tiklash standart xat orqali ishlaydi: `PASSWORD_RECOVERY` hodisasidan keyin yangi parol so‘raladi.
+- **Loyiha:** bepul reja, Frankfurt (`eu-central-1`) — O‘zbekistonga eng yaqin hudud.
+- **Uxlab qolmaslik:** GitHub Actions har 3 kunda anonim so‘rov yuboradi. RLS tufayli bu so‘rov bo‘sh javob oladi, lekin baza faol hisoblanadi.
+- **Ommaviy kalit:** yangi `sb_publishable_` turidagi kalit ishlatiladi. Maxfiy kalit faqat testlarda va faqat muhit o‘zgaruvchisi orqali beriladi, repoga yozilmaydi.
+- **Server sozlamalari kodda:** `supabase/config.jsonc` (serverdan `config pull` bilan olingan, faqat auth maydonlari o‘zgartirilgan). Migratsiyalar `supabase/migrations/` da.
+
 ## Ma’lumot modeli
 
 - Butun progress `Item { key, kind, data, updatedAt, deleted? }` ko‘rinishida. Kalit prefikslari: `w:` (so‘z kartasi), `p:` (andoza), `s:` (o‘z gapingiz), `day:` (kunlik faollik), `scene:`, `boss:`, `lesson:`, `flag:`.
 - **Sabab:** bitta umumiy model eksport/import, sinxronlash va merge’ni bir xil qiladi. O‘chirish “tombstone” (`deleted: true`) orqali, shunda boshqa qurilmaga ham yetib boradi.
-- **Merge:** har bir yozuv uchun LWW (`updatedAt` katta bo‘lgani yutadi). `day:*` yozuvlari maydonlar bo‘yicha maksimum bilan birlashtiriladi (ikki qurilmadagi XP yo‘qolmaydi). Xuddi shu qoida serverda trigger bilan ham himoyalangan (`supabase/schema.sql`).
+- **Merge:** har bir yozuv uchun LWW (`updatedAt` katta bo‘lgani yutadi). `day:*` yozuvlari maydonlar bo‘yicha maksimum bilan birlashtiriladi (ikki qurilmadagi XP yo‘qolmaydi). Xuddi shu qoida serverda trigger bilan ham himoyalangan (`supabase/migrations/`).
 
 ## O‘rganish mantig‘i
 

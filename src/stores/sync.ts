@@ -13,8 +13,12 @@ interface SyncStore {
   error: string | null
   init: () => Promise<void>
   syncNow: () => Promise<void>
-  signIn: (email: string) => Promise<void>
-  verifyCode: (email: string, code: string) => Promise<void>
+  /** Parolni tiklash havolasi orqali kirildi — yangi parol so'raladi. */
+  recovery: boolean
+  signIn: (email: string, password: string) => Promise<void>
+  signUp: (email: string, password: string) => Promise<void>
+  resetPassword: (email: string) => Promise<void>
+  setNewPassword: (password: string) => Promise<void>
   signOut: () => Promise<void>
 }
 
@@ -26,6 +30,7 @@ export const useSync = create<SyncStore>((set, get) => ({
   email: null,
   lastSyncAt: null,
   error: null,
+  recovery: false,
   init: async () => {
     if (!isSyncConfigured) return
     try {
@@ -34,7 +39,8 @@ export const useSync = create<SyncStore>((set, get) => ({
       const meta = await getLocal<SyncMeta>(LOCAL.syncMeta)
       set({ email: session?.user.email ?? null, status: session ? 'idle' : 'signed-out', lastSyncAt: meta?.lastSyncAt ?? null })
       const client = await m.getClient()
-      client.auth.onAuthStateChange((_event, s) => {
+      client.auth.onAuthStateChange((event, s) => {
+        if (event === 'PASSWORD_RECOVERY') set({ recovery: true })
         const wasSignedOut = get().status === 'signed-out'
         set({ email: s?.user.email ?? null, status: s ? (get().status === 'syncing' ? 'syncing' : 'idle') : 'signed-out' })
         // Endigina kirildi — darhol birinchi sinxronlash (Supabase callback'i ichida emas, keyingi tikda)
@@ -61,18 +67,27 @@ export const useSync = create<SyncStore>((set, get) => ({
       set({ status: 'error', error: e instanceof Error ? e.message : String(e) })
     }
   },
-  signIn: async (email) => {
+  signIn: async (email, password) => {
     const m = await loadSync()
-    await m.sendMagicLink(email)
+    await m.signInWithPassword(email, password)
   },
-  verifyCode: async (email, code) => {
+  signUp: async (email, password) => {
     const m = await loadSync()
-    await m.verifyEmailCode(email, code)
+    await m.signUpWithPassword(email, password)
+  },
+  resetPassword: async (email) => {
+    const m = await loadSync()
+    await m.sendPasswordReset(email)
+  },
+  setNewPassword: async (password) => {
+    const m = await loadSync()
+    await m.updatePassword(password)
+    set({ recovery: false })
   },
   signOut: async () => {
     const m = await loadSync()
     await m.signOut()
     await setLocal(LOCAL.syncMeta, m.EMPTY_SYNC_META)
-    set({ status: 'signed-out', email: null, lastSyncAt: null })
+    set({ status: 'signed-out', email: null, lastSyncAt: null, recovery: false })
   },
 }))

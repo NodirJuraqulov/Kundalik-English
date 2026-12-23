@@ -52,22 +52,49 @@ O‘rnatilgandan keyin ilova internetsiz ham ochiladi. Yangi versiya chiqsa, pas
 
 Telefonni almashtirishdan oldin eksport qilib qo‘ying.
 
-## 5. Ixtiyoriy: Supabase bilan sinxronlash
+## 5. Qurilmalar o‘rtasida sinxronlash (Supabase)
 
-Bir nechta qurilmada (telefon + kompyuter) ishlatmoqchi bo‘lsangiz:
+Sinxronlash **sozlangan va yoqilgan**: Supabase loyihasi `kundalik-english`, Frankfurt, bepul reja.
 
-1. [supabase.com](https://supabase.com) da bepul loyiha oching.
-2. **SQL Editor** → `supabase/schema.sql` faylining mazmunini joylab, **Run** bosing. Bu jadval, RLS (har kim faqat o‘z yozuvlarini ko‘radi) va “eski yozuv yangisini bosib ketmasin” himoyasini yaratadi.
-3. **Authentication → URL Configuration:** “Site URL” va “Redirect URLs” ga sayt manzilini qo‘shing (masalan, `http://localhost:5173` va Cloudflare manzili).
-4. Loyiha ildizida `.env.local` faylini yarating (`.env.example` ga qarang):
-   ```
-   VITE_SUPABASE_URL=https://xxxx.supabase.co
-   VITE_SUPABASE_ANON_KEY=eyJ...
-   ```
-5. Ilovani qayta ishga tushiring. **Sozlamalar → Sinxronizatsiya** bo‘limida emailingizni kiriting va xatdagi **6 xonali kodni** ilovaga kiriting yoki havolani shu qurilmada bosing (parolsiz).
-   Xatda kod chiqishi uchun Supabase’da **Authentication → Email Templates → Magic Link** shabloniga `{{ .Token }}` qo‘shing. Kod iPhone’ga o‘rnatilgan ilova uchun muhim: u Safari’dan alohida xotiraga ega, havola esa Safari’da ochiladi.
+**Foydalanish:**
 
-Sinxronlash har bir yozuv bo‘yicha “oxirgi o‘zgartirish yutadi” (LWW) qoidasi bilan ishlaydi. Kunlik faollik esa maydonlar bo‘yicha birlashtiriladi, shuning uchun ikki qurilmada qilingan mashqlar yo‘qolmaydi. Supabase sozlanmagan bo‘lsa, bu bo‘lim umuman ko‘rinmaydi.
+1. **Men → Sozlamalar → Sinxronizatsiya** bo‘limini oching.
+2. Birinchi marta **“Yangi hisob”** ni tanlang, email va parol (kamida 8 belgi) kiriting.
+3. Boshqa qurilmalarda shu email va parol bilan **“Kirish”** ni bosing.
+
+Shundan keyin:
+
+- Progress ilova ochilganda, har 5 daqiqada va ilovaga qaytganda o‘zi sinxronlanadi.
+- Internet bo‘lmasa, ilova odatdagidek ishlayveradi va ulanganda sinxronlaydi.
+- **Parolni unutsangiz:** “Parolni unutdingizmi?” tugmasini bosing, emailga keladigan havolani oching va yangi parol o‘rnating.
+
+**Nega parol, emailga havola emas?** iPhone’ga o‘rnatilgan ilova Safari’dan alohida xotiraga ega. Emaildagi havola Safari’da ochiladi, shuning uchun o‘rnatilgan ilovada kirish amalga oshmay qoladi. Bepul rejada xatga kod qo‘shib bo‘lmaydi. Parol esa ilovaning o‘zida kiritiladi va hamma joyda ishlaydi.
+
+**Qanday ishlaydi:**
+
+- Har bir yozuv bo‘yicha “oxirgi o‘zgartirish yutadi” (LWW) qoidasi ishlaydi.
+- Kunlik faollik maydonlar bo‘yicha birlashtiriladi, shuning uchun ikki qurilmadagi mashqlar yo‘qolmaydi.
+- RLS himoyasi tufayli har bir foydalanuvchi faqat o‘z yozuvlarini ko‘radi.
+
+**Uxlab qolmasligi uchun:** bepul loyiha 7 kun so‘rovsiz qolsa uxlatiladi. GitHub Actions’dagi `Supabase keep-alive` vazifasi har 3 kunda bazaga kichik so‘rov yuboradi (`.github/workflows/supabase-keepalive.yml`). Shu sababli loyiha siz kirmasangiz ham uyg‘oq turadi.
+
+**Sozlamalar qayerda:**
+
+| Nima | Joyi |
+|---|---|
+| Baza sxemasi va sozlamalari | `supabase/` papkasi (batafsil: `supabase/README.md`) |
+| Ommaviy kalitlar | `.env.local` (lokal), Vercel Environment Variables, GitHub Secrets |
+| Baza paroli | faqat lokal `.env.local` |
+
+Ommaviy kalit brauzerga chiqadi, bu normal holat: ma’lumotlarni RLS himoya qiladi.
+
+**Sinxronlash testi** (haqiqiy serverda, ikki “qurilma” + RLS):
+
+```bash
+E2E_SUPABASE_SECRET=sb_secret_... npx playwright test e2e/sync.e2e.ts
+```
+
+Maxfiy kalit Supabase → Project Settings → API Keys bo‘limida. Test o‘zi yaratgan foydalanuvchilarni oxirida o‘chiradi.
 
 ## 6. Internetdagi manzil (Vercel)
 

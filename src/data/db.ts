@@ -11,6 +11,8 @@ export const DB_NAME = 'kundalik-ingliz'
 const DB_VERSION = 1
 
 let dbPromise: Promise<IDBPDatabase<KiSchema>> | null = null
+/** Ochilgan baza — yozish tranzaksiyasini kutmasdan, shu zahoti boshlash uchun. */
+let openDb: IDBPDatabase<KiSchema> | null = null
 
 export function getDb(): Promise<IDBPDatabase<KiSchema>> {
   if (!dbPromise) {
@@ -20,7 +22,7 @@ export function getDb(): Promise<IDBPDatabase<KiSchema>> {
         if (!db.objectStoreNames.contains('local')) db.createObjectStore('local')
         if (!db.objectStoreNames.contains('audio')) db.createObjectStore('audio')
       },
-    })
+    }).then((db) => (openDb = db))
   }
   return dbPromise
 }
@@ -31,9 +33,14 @@ export async function loadAllItems(): Promise<Item[]> {
 
 export async function putItems(items: readonly Item[]): Promise<void> {
   if (!items.length) return
-  const db = await getDb()
+  // Baza ochiq bo'lsa, tranzaksiya sinxron boshlanadi: foydalanuvchi darhol ilovani yopsa yoki
+  // sahifani yangilasa ham yozuv brauzerga allaqachon topshirilgan bo'ladi.
+  const db = openDb ?? (await getDb())
   const tx = db.transaction('items', 'readwrite')
-  await Promise.all([...items.map((i) => tx.store.put(i)), tx.done])
+  const writes = items.map((i) => tx.store.put(i))
+  // Darhol yakunlash: ilova shu zahoti yopilsa ham yozuv saqlanadi (eski brauzerlarda commit yo'q)
+  if (typeof tx.commit === 'function') tx.commit()
+  await Promise.all([...writes, tx.done])
 }
 
 export async function replaceAllItems(items: readonly Item[]): Promise<void> {
