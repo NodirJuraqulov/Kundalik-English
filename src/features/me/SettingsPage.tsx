@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { CloudUpload, Download, LogOut, RefreshCw, Trash2, Upload } from 'lucide-react'
+import { CloudUpload, Download, LogIn, LogOut, RefreshCw, Trash2, Upload } from 'lucide-react'
 import { buildBackup, backupFileName, BackupError, parseBackup } from '../../data/backup'
 import { wipeAll } from '../../data/db'
 import { isSyncConfigured } from '../../data/sync/config'
@@ -14,6 +14,7 @@ import { useSync } from '../../stores/sync'
 import { toast } from '../../stores/ui'
 import { resetSeenAchievements } from '../../app/achievements'
 import { Button } from '../../ui/Button'
+import { cn } from '../../ui/cn'
 import { Card } from '../../ui/Card'
 import { Page, PageHeader } from '../../ui/Page'
 import { Sheet } from '../../ui/Sheet'
@@ -251,35 +252,89 @@ export default function SettingsPage() {
 function SyncSection() {
   const sync = useSync()
   const [email, setEmail] = useState('')
-  const [sent, setSent] = useState(false)
+  const [sentTo, setSentTo] = useState<string | null>(null)
+  const [code, setCode] = useState('')
+  const [busy, setBusy] = useState(false)
+
+  const sendLink = async (e: FormEvent) => {
+    e.preventDefault()
+    const addr = email.trim()
+    if (!addr.includes('@')) return
+    setBusy(true)
+    try {
+      await sync.signIn(addr)
+      setSentTo(addr)
+      setCode('')
+    } catch {
+      toast('Xatni yuborib bo‘lmadi. Emailni tekshiring yoki birozdan keyin urinib ko‘ring.', 'error')
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  const verify = async (e: FormEvent) => {
+    e.preventDefault()
+    if (!sentTo || code.length < 6) return
+    setBusy(true)
+    try {
+      await sync.verifyCode(sentTo, code)
+      toast('Kirdingiz! Progress sinxronlanmoqda.', 'success')
+      setSentTo(null)
+    } catch {
+      toast('Kod noto‘g‘ri yoki eskirgan. Yangi xat so‘rang.', 'error')
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  const inputClass = 'min-h-12 flex-1 rounded-[14px] border-2 border-line bg-surface-2 px-3 font-semibold outline-none focus:border-sun'
+
   return (
-    <Section title="Sinxronizatsiya" description="Bir nechta qurilmada bir xil progress. Kirish — emailga keladigan havola orqali, parolsiz.">
+    <Section title="Sinxronizatsiya" description="Telefon, planshet va kompyuterda bir xil progress. Kirish — email orqali, parolsiz.">
       {sync.status === 'signed-out' ? (
-        <form
-          className="flex flex-col gap-2 py-3 sm:flex-row"
-          onSubmit={(e) => {
-            e.preventDefault()
-            if (!email.includes('@')) return
-            void sync
-              .signIn(email.trim())
-              .then(() => setSent(true))
-              .catch(() => toast('Havolani yuborib bo‘lmadi. Emailni tekshiring.', 'error'))
-          }}
-        >
-          <input
-            type="email"
-            required
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            placeholder="email@misol.uz"
-            aria-label="Email"
-            autoComplete="email"
-            className="min-h-12 flex-1 rounded-[14px] border-2 border-line bg-surface px-3 font-semibold outline-none focus:border-sky"
-          />
-          <Button type="submit" icon={<CloudUpload />}>
-            Havola yuborish
-          </Button>
-        </form>
+        sentTo ? (
+          <form className="flex flex-col gap-3 py-3" onSubmit={(e) => void verify(e)}>
+            <p className="text-sm text-ink-2">
+              <b>{sentTo}</b> manziliga xat yuborildi. Xatdagi <b>6 xonali kodni</b> shu yerga kiriting (yoki havolani shu qurilmada bosing).
+            </p>
+            <div className="flex flex-col gap-2 sm:flex-row">
+              <input
+                inputMode="numeric"
+                autoComplete="one-time-code"
+                pattern="[0-9]*"
+                maxLength={10}
+                required
+                value={code}
+                onChange={(e) => setCode(e.target.value.replace(/\D/g, ''))}
+                placeholder="123456"
+                aria-label="Emaildagi kod"
+                className={cn(inputClass, 'text-center text-xl tracking-[0.3em]')}
+              />
+              <Button type="submit" icon={<LogIn />} disabled={busy || code.length < 6}>
+                Kirish
+              </Button>
+            </div>
+            <button type="button" className="min-h-11 self-start text-sm font-bold text-brand-ink underline-offset-4 hover:underline" onClick={() => setSentTo(null)}>
+              Boshqa email / qayta yuborish
+            </button>
+          </form>
+        ) : (
+          <form className="flex flex-col gap-2 py-3 sm:flex-row" onSubmit={(e) => void sendLink(e)}>
+            <input
+              type="email"
+              required
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              placeholder="email@misol.uz"
+              aria-label="Email"
+              autoComplete="email"
+              className={inputClass}
+            />
+            <Button type="submit" icon={<CloudUpload />} disabled={busy}>
+              Kod yuborish
+            </Button>
+          </form>
+        )
       ) : (
         <div className="flex flex-col gap-3 py-3">
           <p className="font-semibold">
@@ -299,7 +354,6 @@ function SyncSection() {
           </div>
         </div>
       )}
-      {sent && sync.status === 'signed-out' && <p className="py-2 text-sm font-semibold text-leaf-ink">Havola yuborildi — emailingizni oching va havolani shu qurilmada bosing.</p>}
     </Section>
   )
 }

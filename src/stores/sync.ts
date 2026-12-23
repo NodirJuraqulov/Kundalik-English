@@ -14,6 +14,7 @@ interface SyncStore {
   init: () => Promise<void>
   syncNow: () => Promise<void>
   signIn: (email: string) => Promise<void>
+  verifyCode: (email: string, code: string) => Promise<void>
   signOut: () => Promise<void>
 }
 
@@ -33,8 +34,11 @@ export const useSync = create<SyncStore>((set, get) => ({
       const meta = await getLocal<SyncMeta>(LOCAL.syncMeta)
       set({ email: session?.user.email ?? null, status: session ? 'idle' : 'signed-out', lastSyncAt: meta?.lastSyncAt ?? null })
       const client = await m.getClient()
-      client.auth.onAuthStateChange((_e, s) => {
+      client.auth.onAuthStateChange((_event, s) => {
+        const wasSignedOut = get().status === 'signed-out'
         set({ email: s?.user.email ?? null, status: s ? (get().status === 'syncing' ? 'syncing' : 'idle') : 'signed-out' })
+        // Endigina kirildi — darhol birinchi sinxronlash (Supabase callback'i ichida emas, keyingi tikda)
+        if (s && wasSignedOut) setTimeout(() => void get().syncNow(), 0)
       })
       if (session) await get().syncNow()
     } catch (e) {
@@ -60,6 +64,10 @@ export const useSync = create<SyncStore>((set, get) => ({
   signIn: async (email) => {
     const m = await loadSync()
     await m.sendMagicLink(email)
+  },
+  verifyCode: async (email, code) => {
+    const m = await loadSync()
+    await m.verifyEmailCode(email, code)
   },
   signOut: async () => {
     const m = await loadSync()

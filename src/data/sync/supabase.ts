@@ -29,6 +29,16 @@ export async function sendMagicLink(email: string): Promise<void> {
   if (error) throw error
 }
 
+/**
+ * Emaildagi 6 xonali kod bilan kirish. iPhone'da o'rnatilgan PWA va Safari xotirasi alohida —
+ * havola Safari'da ochilib qoladi, kod esa ilovaning o'zida kiritiladi.
+ */
+export async function verifyEmailCode(email: string, code: string): Promise<void> {
+  const c = await getClient()
+  const { error } = await c.auth.verifyOtp({ email, token: code, type: 'email' })
+  if (error) throw error
+}
+
 export async function signOut(): Promise<void> {
   const c = await getClient()
   await c.auth.signOut()

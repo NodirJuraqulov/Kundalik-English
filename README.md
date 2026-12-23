@@ -64,7 +64,8 @@ Bir nechta qurilmada (telefon + kompyuter) ishlatmoqchi bo‘lsangiz:
    VITE_SUPABASE_URL=https://xxxx.supabase.co
    VITE_SUPABASE_ANON_KEY=eyJ...
    ```
-5. Ilovani qayta ishga tushiring. **Sozlamalar → Sinxronlash** bo‘limida emailingizni kiriting va kelgan havolani bosing (magic link, parolsiz).
+5. Ilovani qayta ishga tushiring. **Sozlamalar → Sinxronizatsiya** bo‘limida emailingizni kiriting va xatdagi **6 xonali kodni** ilovaga kiriting yoki havolani shu qurilmada bosing (parolsiz).
+   Xatda kod chiqishi uchun Supabase’da **Authentication → Email Templates → Magic Link** shabloniga `{{ .Token }}` qo‘shing. Kod iPhone’ga o‘rnatilgan ilova uchun muhim: u Safari’dan alohida xotiraga ega, havola esa Safari’da ochiladi.
 
 Sinxronlash har bir yozuv bo‘yicha “oxirgi o‘zgartirish yutadi” (LWW) qoidasi bilan ishlaydi. Kunlik faollik esa maydonlar bo‘yicha birlashtiriladi, shuning uchun ikki qurilmada qilingan mashqlar yo‘qolmaydi. Supabase sozlanmagan bo‘lsa, bu bo‘lim umuman ko‘rinmaydi.
 
